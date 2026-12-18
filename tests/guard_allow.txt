@@ -1,0 +1,4 @@
+# Allow-list for tests/test_repo_guard.sh. Format: path-regex:text-regex  # reason
+# path-regex matches the repo-relative path, text-regex matches the offending line.
+# Every entry needs a reason. Keep this list short.
+^models/emissions/[0-9]+/rate_v2/manifest\.json$:/opt/movesai-trai[n]/  # recorded training manifest
