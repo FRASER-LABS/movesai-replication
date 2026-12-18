@@ -1,0 +1,7 @@
+[16:24:57][+   0.0s][left  780.0s] P31 ok: 29.88 GB free; threads=16; deadline 13.0 min
+[16:25:05][+   7.8s][left  772.2s] corpus data1_v3.parquet: 29,918,081 rows after parser cleaning (7.8s); peak RSS 5.76 GB
+[16:25:13][+  16.4s][left  763.6s] split n_train=23,934,464 n_val=5,983,617 fp=0b570c8c5e33eec1 (emulated 0b570c8c5e33eec1)
+[16:25:19][+  22.3s][left  757.7s] exclude_from_training: dropped 75,399 train rows (199 county-years); 18,801 held-out rows scored separately
+[16:25:22][+  25.4s][left  754.6s] === --part B: Part A' loaded from /opt/movesai-train/runs/116/partA.txt (50 trees) ===
+[16:25:26][+  28.7s][left  751.3s] === Part B' = constant_zero (wear code or zero-sum target) ===
+[16:25:41][+  44.4s][left  735.6s] done -> /opt/movesai-train/runs/116

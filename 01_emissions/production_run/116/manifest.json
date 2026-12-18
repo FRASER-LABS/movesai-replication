@@ -1,0 +1,78 @@
+{
+  "schema": "movesai-rate-serving/1",
+  "version": "rate_v2.0",
+  "kind": "two-part-rate",
+  "pollutant": "116",
+  "source_run": "/opt/movesai-train/runs/116",
+  "smoke": false,
+  "subset": null,
+  "routing": "vmt>0 -> Part A (rate per mile); vmt==0 -> Part B (rate per vehicle)",
+  "clamp_nonneg": true,
+  "hardcoded_fueltype_output": {},
+  "partA": {
+    "role": "rate",
+    "file": "partA.txt",
+    "features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "categorical_features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "link": "identity",
+    "reconstruct": "yhat = vmt * max(0, rate_hat)",
+    "training_weight": "vmt",
+    "cat_smooth": 1.0,
+    "cat_l2": 1.0,
+    "target_scale": 1.0,
+    "year_feature": "categorical",
+    "budgets_scored": [
+      50,
+      100,
+      150,
+      200,
+      252
+    ],
+    "recommended_num_iteration": 50,
+    "file_contains_trees": 50
+  },
+  "partB": {
+    "role": "rate_per_vehicle",
+    "constant_zero": true,
+    "file": null,
+    "reconstruct": "population_x_rate"
+  },
+  "split": {
+    "seed": 42,
+    "ratio": 0.8,
+    "fingerprint": "0b570c8c5e33eec1",
+    "n_val": 5964816
+  },
+  "corpus": {
+    "path": "/opt/movesai-train/corpus/data1_v3.parquet",
+    "sha256": "31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844"
+  },
+  "sha256": {
+    "partA.txt": "3c67989445efc6c04f0b155f5bb0b4ec0a4563add9d6fb8576727863d8c229a1"
+  },
+  "gates_report": "report.json",
+  "gate_verdicts": {
+    "G1": "PASS",
+    "G2": "REPORTED (no threshold; plan D7)",
+    "G3": "n/a",
+    "G4": "PASS",
+    "G5": "PASS"
+  },
+  "generated_at": "2026-10-05T16:25:41.969900+00:00"
+}

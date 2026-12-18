@@ -1,0 +1,485 @@
+{
+  "card": "2026-10-04-225",
+  "part": "B",
+  "version": "rate_v2.0",
+  "pollutant": "116",
+  "driver": "lightGBM_demo/experiments/bench/train_rate_v2.py",
+  "plan": "docs/PLAN_OFF_NETWORK_MODEL_FIX_2026-10-03.md (v5) D5-D7",
+  "cli": {
+    "pollutant": "116",
+    "corpus": "/opt/movesai-train/corpus/data1_v3.parquet",
+    "threads": 16,
+    "deadline_min": 13.0,
+    "reserve_sec": 150.0,
+    "mpv": false,
+    "subset_frac": null,
+    "subset": null,
+    "gate_s": "/opt/movesai-train/corpus/gate_s.json",
+    "out_dir": "/opt/movesai-train/runs/116",
+    "served_dir": null,
+    "partA_max_trees": 500,
+    "partB_max_trees": 500,
+    "partA_time_share": 0.55,
+    "min_free_gb": 12.0,
+    "ram_wait_min": 30.0,
+    "skip_ram_guard": false,
+    "build_smoke_corpus": null,
+    "smoke_frac": 0.02,
+    "full_parquet": null,
+    "verify_fingerprint": null,
+    "json_out": null,
+    "card": "2026-10-04-225",
+    "part": "B",
+    "b2_k": 5,
+    "b2_r1_nostate": false,
+    "b2_r2_nogeoid": false,
+    "partA_from": "/opt/movesai-train/runs/116",
+    "reselect_from": null,
+    "timing_rows": "/opt/movesai-train/repo/lightGBM_demo/data/corpus_v3_sample.parquet"
+  },
+  "subset": null,
+  "smoke": false,
+  "deadline": {
+    "minutes": 13.0,
+    "reserve_sec": 150.0,
+    "hit": false,
+    "where": []
+  },
+  "stages": {
+    "done": "OK"
+  },
+  "gates": {
+    "G1_corpus_gate_s": {
+      "source": "/opt/movesai-train/corpus/gate_s.json",
+      "passed": true,
+      "gate_s_pass": 61558,
+      "kept_v2": 75,
+      "replaced_partial": 6,
+      "errors": 0,
+      "county_years": 61639,
+      "expected_county_years": 61639,
+      "pass_plus_kept_v2_plus_replaced": 61639,
+      "brief_rule_pass_plus_kept_v2": 61633,
+      "brief_rule_passed": false,
+      "gate_s_pass_share": 0.9986858969159136,
+      "exclude_from_training_county_years": 199,
+      "rule": "errors == 0 and gate_s_pass + kept_v2 + replaced_partial == county_years == 61639"
+    },
+    "G2_partA_prime": {
+      "trees": 50,
+      "rows": "held-out vmt > 0",
+      "n": 4602033,
+      "mae": 0.00016037757995815606,
+      "mae_pct_of_mean": 1.1211920741721326,
+      "rmse": 0.0017337777675266797,
+      "r2": 0.9999346538088011,
+      "totals_ratio": 0.9992168753100221,
+      "n_negative_preds": 0,
+      "two_part_all_rows": {
+        "n": 5964816,
+        "mae": 0.0001239728257164896,
+        "mae_pct_of_mean": 1.1233132187940127,
+        "r2": 0.9999347130873684,
+        "totals_ratio": 0.9991954401456463,
+        "n_negative_preds": 0
+      },
+      "targets": "full precision (corpus v3); held-out rows with exclude_from_training == 0",
+      "on_1dp_targets": {
+        "mae": 0.002851525466140727,
+        "mae_pct_of_mean": 22.417675921404644,
+        "r2": 0.9984456167819996,
+        "totals_ratio": 1.1236646772295984
+      },
+      "two_part_all_rows_on_1dp_targets": {
+        "mae": 0.002200036731312417,
+        "mae_pct_of_mean": 22.417675921404644,
+        "r2": 0.9984468626904225,
+        "totals_ratio": 1.1236646772295982
+      }
+    },
+    "G3_partB_prime_rt1": {
+      "rows": "held-out roadtype 1, vehicles > 0",
+      "n": 1149516,
+      "rt1_vehicles0_rows_val": 42589,
+      "partB_prime": {
+        "trees": null,
+        "mae": 0.0,
+        "totals_ratio": null,
+        "r2": null
+      },
+      "served_partB": {
+        "value": "no served Part B booster (constant zero or absent)"
+      },
+      "lookup_comparator": {
+        "mae": 0.0,
+        "totals_ratio": null,
+        "r2": null,
+        "rows_by_key_level": {
+          "geoid+sourcetype+fueltype+regclass": 1148597,
+          "sourcetype+fueltype+regclass": 918,
+          "sourcetype+fueltype": 1,
+          "global": 0
+        },
+        "source": "train-half roadtype-1 rows, median y/vehicles"
+      },
+      "leak_free_v2_heldout_subset": {
+        "n": 1149516,
+        "share_of_g3_rows": 1.0,
+        "partB_prime": {
+          "mae": 0.0,
+          "totals_ratio": null,
+          "r2": null
+        },
+        "lookup_comparator": {
+          "mae": 0.0,
+          "totals_ratio": null,
+          "r2": null
+        },
+        "note": "rows that were ALSO in the v2 held-out split: rate_v1 never trained on them; the full-row served numbers above are partly in-sample for rate_v1"
+      },
+      "comparisons": {
+        "mae_lt_served": null,
+        "totals_dev_le_served": null,
+        "mae_lt_lookup": false,
+        "totals_dev_le_lookup": null
+      },
+      "comparisons_basis": "full-precision targets; served Part B as trained (vehicles = 0); rows rt1, vehicles > 0, exclude_from_training == 0",
+      "passed": null,
+      "fairness": "corpus v3 reproduces the v2 split exactly (fingerprint 0b570c8c5e33eec1, n_val 5,983,617), so today's served Part B (trained on v2's train half) is OUT-OF-SAMPLE on every G3 row; all models are scored on the same held-out rt1 rows",
+      "on_1dp_targets": {
+        "targets": "round_half_away_1dp(full-precision target)",
+        "partB_prime": {
+          "mae": 0.0,
+          "totals_ratio": null,
+          "r2": null
+        },
+        "lookup_comparator": {
+          "mae": 0.0,
+          "totals_ratio": null,
+          "r2": null
+        }
+      },
+      "precision_dp_rows": {
+        "1": 1210,
+        "6": 1148306
+      }
+    },
+    "G4_direction": {
+      "n": 2000,
+      "ladder": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "monotone_share": 1.0,
+      "v0_exact_zero": true,
+      "v0_max_abs": 0.0,
+      "sum_by_multiplier": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_rhat_positive": 0,
+      "passed": true
+    },
+    "G5_predict_cost": {
+      "rows": 100000,
+      "threads": 16,
+      "caveat": "indicative: measured on Tim's workstation while it was in use (not a quiet machine); free physical RAM at measurement is recorded; the ratio B'/A' is the gate, absolute times are not",
+      "partA_prime": {
+        "trees": 50
+      },
+      "partB_prime": {
+        "trees": 0,
+        "value": "constant_zero: no booster to time"
+      },
+      "ratio_B_over_A": 0.0,
+      "le_2x": true,
+      "passed": true
+    }
+  },
+  "errors": [],
+  "lightgbm": "4.6.0",
+  "p31": {
+    "free_physical_gb_at_launch": 29.88,
+    "threshold_gb": 12.0,
+    "waited_s": 0.0,
+    "threads": 16,
+    "deadline_min": 13.0
+  },
+  "served": {
+    "dir": "/opt/movesai-train/repo/app/volume/params/116/rate_v1",
+    "version": "rate_v1.2",
+    "partA_trees": 300
+  },
+  "corpus_columns_read": [
+    "geoid",
+    "year",
+    "sourcetype",
+    "fueltype",
+    "regclass",
+    "roadtype",
+    "vmt",
+    "vehicles",
+    "emissions_116",
+    "mpv",
+    "v2_row",
+    "exclude_from_training",
+    "precision_dp"
+  ],
+  "memory": {
+    "peak_rss_gb_after_load": 5.76,
+    "peak_rss_gb_end": 5.78
+  },
+  "split": {
+    "seed": 42,
+    "ratio": 0.8,
+    "n_train": 23934464,
+    "n_val": 5983617,
+    "fingerprint": "0b570c8c5e33eec1",
+    "fingerprint_emulated_from_index": "0b570c8c5e33eec1",
+    "emulation_agrees": true,
+    "loader": "parquet via the same parser code (read_csv -> read_parquet)",
+    "env": {
+      "python": "3.12.14",
+      "lightgbm": "4.6.0",
+      "pandas": "2.3.3",
+      "numpy": "2.3.5",
+      "sklearn": "1.8.0"
+    },
+    "equals_v2_split": true
+  },
+  "corpus": {
+    "path": "/opt/movesai-train/corpus/data1_v3.parquet",
+    "sha256": "31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844",
+    "bytes": 2393436040,
+    "rows_clean": 29918081,
+    "target": "emissions_116",
+    "train_rows_used": 23859065,
+    "subset_frac": null
+  },
+  "electric": {
+    "ft9_rows": 6063295,
+    "ft9_nonzero": 4617702,
+    "ft9_identically_zero": false,
+    "hardzero_applied": false,
+    "rule": "served manifest hardcoded_fueltype_output {'9': 0}",
+    "conflict": false
+  },
+  "exclude_from_training": {
+    "present": true,
+    "dropped_train_rows": 75399,
+    "excluded_val_rows": 18801,
+    "dropped_train_y_sum": 736.3768844450121,
+    "dropped_train_county_years": 199,
+    "val_county_years": 199,
+    "excluded_val_y_sum": 183.37900672369966,
+    "rule": "split computed on all rows (fingerprint unchanged); rows with exclude_from_training == 1 dropped from the training half; on the held-out half they are scored separately and excluded from the gate metrics",
+    "heldout_scored_separately": {
+      "all_rows": {
+        "n": 18801,
+        "mae": 0.0001660469830818752,
+        "mae_pct_of_mean": 1.7024027911908586,
+        "r2": 0.9998141631319567,
+        "totals_ratio": 1.00225316536392,
+        "sum_y": 183.37900672369966,
+        "sum_yhat": 183.79218995011956
+      },
+      "rt1_pop_gt0": {
+        "n": 3369,
+        "mae": 0.0,
+        "r2": null,
+        "totals_ratio": null,
+        "sum_y": 0.0,
+        "sum_yhat": 0.0
+      },
+      "note": "partial MOVES orders (truth is a partial run): a totals ratio > 1 is expected and is NOT a model error; excluded from every gate"
+    }
+  },
+  "generated_at": "2026-10-05T16:25:41.970159+00:00",
+  "wall_seconds": 44.4,
+  "partA": {
+    "rows_train": 18404469,
+    "zero_inflation": 0.0011562952454645663,
+    "zero_inflation_bracket": "CO2e 'more is better' regime plausible (<30 %); verify",
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "sample_weight": "vmt",
+    "features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "num_leaves": 63,
+    "learning_rate": 0.1,
+    "max_bin": 3400,
+    "cat_smooth": 1.0,
+    "cat_l2": 1.0,
+    "max_trees": 500,
+    "budgets": [
+      50,
+      100,
+      150,
+      200,
+      300,
+      500
+    ],
+    "fit_cutoff_s_from_start": 630.0,
+    "fit_seconds": 57.8,
+    "trained_trees": 252,
+    "best_iteration": 252,
+    "deadline_stopped": false,
+    "budgets_not_reached": [
+      300,
+      500
+    ],
+    "peak_rss_gb_after_fit": 5.9,
+    "recommended": {
+      "trees": 50,
+      "largest_trees": 252,
+      "largest_r2": 0.9999899793637925,
+      "r2": 0.9999346538088011,
+      "rule": "smallest budget whose held-out R2 is within 0.001 of the largest trained budget's R2"
+    },
+    "curve": [
+      {
+        "n": 4602033,
+        "mae": 0.00016037757995815606,
+        "mae_pct_of_mean": 1.1211920741721326,
+        "rmse": 0.0017337777675266797,
+        "r2": 0.9999346538088011,
+        "totals_ratio": 0.9992168753100221,
+        "sum_y": 65828.40999590055,
+        "sum_yhat": 65776.85814273078,
+        "n_negative_preds": 0,
+        "trees": 50,
+        "mib": 0.498
+      },
+      {
+        "n": 4602033,
+        "mae": 7.065752415922407e-05,
+        "mae_pct_of_mean": 0.49396340865485916,
+        "rmse": 0.001073038100134624,
+        "r2": 0.9999749698354232,
+        "totals_ratio": 0.9999231880769127,
+        "sum_y": 65828.40999590055,
+        "sum_yhat": 65823.35358913499,
+        "n_negative_preds": 0,
+        "trees": 100,
+        "mib": 1.168
+      },
+      {
+        "n": 4602033,
+        "mae": 5.359633605365322e-05,
+        "mae_pct_of_mean": 0.37468944975788127,
+        "rmse": 0.0008164624551553655,
+        "r2": 0.9999855087497264,
+        "totals_ratio": 0.9999638871447856,
+        "sum_y": 65828.40999590055,
+        "sum_yhat": 65826.03274406138,
+        "n_negative_preds": 0,
+        "trees": 150,
+        "mib": 1.887
+      },
+      {
+        "n": 4602033,
+        "mae": 4.5910803245590334e-05,
+        "mae_pct_of_mean": 0.32096025349217977,
+        "rmse": 0.0007167393894913994,
+        "r2": 0.9999888324999073,
+        "totals_ratio": 0.9999744600695949,
+        "sum_y": 65828.40999590055,
+        "sum_yhat": 65826.72874289058,
+        "n_negative_preds": 0,
+        "trees": 200,
+        "mib": 2.542
+      },
+      {
+        "n": 4602033,
+        "mae": 3.925038615934061e-05,
+        "mae_pct_of_mean": 0.27439759274039505,
+        "rmse": 0.00067893928374359,
+        "r2": 0.9999899793637925,
+        "totals_ratio": 0.999971215264246,
+        "sum_y": 65828.40999590055,
+        "sum_yhat": 65826.51514251372,
+        "n_negative_preds": 0,
+        "trees": 252,
+        "mib": 3.217
+      }
+    ],
+    "loaded_from": {
+      "file": "/opt/movesai-train/runs/116/partA.txt",
+      "sha256": "3c67989445efc6c04f0b155f5bb0b4ec0a4563add9d6fb8576727863d8c229a1",
+      "trees": 50,
+      "report": "/opt/movesai-train/runs/116/report_partA.json"
+    }
+  },
+  "partB": {
+    "rows_train": 4601872,
+    "rows_train_rt1": 4601393,
+    "rows_train_road_zero_vmt": 479,
+    "rt1_rows_with_vmt_gt0_train": 0,
+    "excluded_no_activity_y_gt0": {
+      "train_rows": 36603,
+      "train_y_sum": 5.378822716172235,
+      "val_rows": 9193,
+      "val_y_sum": 1.4121789713560202,
+      "val_y_share_of_total": 2.145196393823872e-05,
+      "note": "vmt == 0, vehicles == 0, y > 0: no activity to carry a rate; predicted 0 by structure (plan R3)"
+    },
+    "no_activity_y0_train_rows": 816121,
+    "features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "sample_weight": "vehicles",
+    "target": "y / vehicles",
+    "reconstruct": "population_x_rate",
+    "budgets": [
+      25,
+      50,
+      100,
+      200,
+      300,
+      500
+    ],
+    "max_trees": 500,
+    "mpv": false,
+    "constant_zero": true,
+    "recommended": {
+      "trees": 0,
+      "rule": "constant_zero"
+    },
+    "curve": []
+  },
+  "offnetwork_share_heldout": {
+    "rows": "held-out, exclude_from_training == 0",
+    "rt1_y_sum": 0.0,
+    "all_y_sum": 65829.82217487192,
+    "rt1_share": 0.0,
+    "rt1_pop_gt0_share_of_rt1": null,
+    "rt1_rows": 1192105,
+    "rt1_rows_pop_gt0": 1149516
+  },
+  "gate_verdicts": {
+    "G1": "PASS",
+    "G2": "REPORTED (no threshold; plan D7)",
+    "G3": "n/a",
+    "G4": "PASS",
+    "G5": "PASS"
+  }
+}

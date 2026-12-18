@@ -76,17 +76,30 @@ for Part A, for both parts together, for Part B on road type 1, and for the held
 1e-9 and exits 1 on any difference. The comparison with the older `rate_v1` models is not
 reproduced because those models are not published.
 
-## Scoring check (run 2026-12-17)
+## Scoring check (runs 2026-12-17 and 2026-12-18)
 
-    python 01_emissions/score_models.py --pollutant 98 --corpus data1_v3.parquet \
+    python 01_emissions/score_models.py --all --corpus data1_v3.parquet \
         --models models/emissions --out out --compare
 
-| Pollutant | Result | Wall time | Peak memory |
-|---|---|---|---|
-| 98 | MATCH (exit 0, every field within 1e-9 of `production_run/98/report.json`) | 86 s | 11.6 GB |
-| the other ten | not yet run: their `report.json` records are not in `production_run/` yet | | |
+Every pollutant: exit 0, every field within 1e-9 of `production_run/<id>/report.json`.
 
-Timed with a small `psutil` wrapper (resident memory of the process and its children, sampled twice a second).
+| Pollutant | Result | Wall time |
+|---|---|---|
+| 98 | MATCH | 139 s |
+| 3 | MATCH | 141 s |
+| 110 | MATCH | 88 s |
+| 2 | MATCH | 173 s |
+| 31 | MATCH | 92 s |
+| 33 | MATCH | 134 s |
+| 100 | MATCH | 77 s |
+| 106 | MATCH | 69 s |
+| 107 | MATCH | 65 s |
+| 116 | MATCH | 61 s |
+| 117 | MATCH | 55 s |
+
+Wall times are from the 2026-12-18 `--all` run (time between successive `out/scores_<id>.json` files),
+18 minutes in all. Peak memory was 11.6 GB when pollutant 98 was scored alone on 2026-12-17,
+timed with a small `psutil` wrapper (resident memory of the process and its children, sampled twice a second).
 
 ## Checking the copy of the code
 

@@ -1,0 +1,17 @@
+[15:54:15][+   0.0s][left  780.0s] P31 ok: 29.92 GB free; threads=16; deadline 13.0 min
+[15:54:22][+   7.7s][left  772.3s] corpus data1_v3.parquet: 29,918,081 rows after parser cleaning (7.7s); peak RSS 5.75 GB
+[15:54:30][+  15.7s][left  764.3s] split n_train=23,934,464 n_val=5,983,617 fp=0b570c8c5e33eec1 (emulated 0b570c8c5e33eec1)
+[15:54:36][+  21.6s][left  758.4s] exclude_from_training: dropped 75,399 train rows (199 county-years); 18,801 held-out rows scored separately
+[15:54:42][+  27.9s][left  752.1s] === --part B: Part A' loaded from /opt/movesai-train/runs/3/partA.txt (100 trees) ===
+[15:54:46][+  31.4s][left  748.6s] === Part B' fit: 4,601,872 rows (rt1 4,601,393) ===
+[15:55:10][+  55.2s][left  724.8s]   Part B' trained 500 trees in 23.3s
+[15:55:10][+  55.6s][left  724.4s]   B' @25t MAE%=17.0519 R2=0.980635 tot=0.97919 rt1 MAE=0.2355 2.119 MiB
+[15:55:11][+  56.3s][left  723.7s]   B' @50t MAE%=13.3309 R2=0.987977 tot=0.99839 rt1 MAE=0.1841 5.293 MiB
+[15:55:12][+  57.5s][left  722.5s]   B' @100t MAE%=11.4539 R2=0.991677 tot=1.00018 rt1 MAE=0.1582 11.009 MiB
+[15:55:14][+  59.8s][left  720.2s]   B' @200t MAE%=10.3088 R2=0.993547 tot=1.00049 rt1 MAE=0.1424 20.07 MiB
+[15:55:18][+  63.0s][left  717.0s]   B' @300t MAE%=9.6428 R2=0.994249 tot=1.00070 rt1 MAE=0.1332 28.162 MiB
+[15:55:23][+  68.6s][left  711.4s]   B' @500t MAE%=8.4739 R2=0.995143 tot=1.00066 rt1 MAE=0.1170 48.142 MiB
+[15:55:33][+  78.2s][left  701.8s]   served Part B on G3 rows: MAE 0.2559 tot 0.98670 (9.6s)
+[15:55:47][+  92.8s][left  687.2s]   G5 per budget (B'/A'@100): @25 0.15x, @50 0.36x, @100 0.85x, @200 1.75x, @300 2.47x, @500 4.60x
+[15:55:50][+  95.1s][left  684.9s]   Part B' recommended 200 trees
+[15:55:56][+ 101.6s][left  678.4s] done -> /opt/movesai-train/runs/3
