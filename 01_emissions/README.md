@@ -76,6 +76,18 @@ for Part A, for both parts together, for Part B on road type 1, and for the held
 1e-9 and exits 1 on any difference. The comparison with the older `rate_v1` models is not
 reproduced because those models are not published.
 
+## Scoring check (run 2026-12-17)
+
+    python 01_emissions/score_models.py --pollutant 98 --corpus data1_v3.parquet \
+        --models models/emissions --out out --compare
+
+| Pollutant | Result | Wall time | Peak memory |
+|---|---|---|---|
+| 98 | MATCH (exit 0, every field within 1e-9 of `production_run/98/report.json`) | 86 s | 11.6 GB |
+| the other ten | not yet run: their `report.json` records are not in `production_run/` yet | | |
+
+Timed with a small `psutil` wrapper (resident memory of the process and its children, sampled twice a second).
+
 ## Checking the copy of the code
 
     python 01_emissions/tests/ast_equal.py <original file> 01_emissions/<file> --allow 01_emissions/tests/allow_<file>.txt
