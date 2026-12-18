@@ -1,0 +1,9 @@
+test,arch,reps,median_wall_s,min_wall_s,max_wall_s,median_server_s,median_activity_stage_s
+one_county_36109_activity,bands,7,1.25,1.11000000000001,3.30000000000001,,0.14
+one_county_36109_activity,legacy,7,1,0.47999999999999,1.13,,0.05
+tracts_los_angeles_06037,bands,7,6.90999999999997,5.48000000000002,11.53,,0.1
+tracts_tompkins_36109,bands,7,1.72999999999999,1.37,5.12000000000001,,0.13
+whole_country_activity,bands,7,26.44,19.64,34.7099999999999,,9.19
+whole_country_activity,legacy,7,17.83,16.04,19.59,,6.11
+whole_country_co2e_baseline,bands,7,30.67,25.39,38.1400000000001,29.92,7.54
+whole_country_co2e_baseline,legacy,7,27.91,26.03,31.83,27.34,7.65
