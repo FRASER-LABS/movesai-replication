@@ -1,0 +1,376 @@
+{
+  "geoid": "36109",
+  "year": 2026,
+  "pollutant_code": "110",
+  "pollutant_name": "PM25",
+  "total_emissions_pm25_tons": 9.5983007321,
+  "by_sourcetype": [
+    {
+      "sourcetype": "31",
+      "emissions": 3.5935
+    },
+    {
+      "sourcetype": "21",
+      "emissions": 1.5016
+    },
+    {
+      "sourcetype": "52",
+      "emissions": 1.3454
+    },
+    {
+      "sourcetype": "62",
+      "emissions": 1.1106
+    },
+    {
+      "sourcetype": "41",
+      "emissions": 0.5263041593
+    },
+    {
+      "sourcetype": "43",
+      "emissions": 0.334117664
+    },
+    {
+      "sourcetype": "61",
+      "emissions": 0.324809887
+    },
+    {
+      "sourcetype": "32",
+      "emissions": 0.3162
+    },
+    {
+      "sourcetype": "11",
+      "emissions": 0.1861
+    },
+    {
+      "sourcetype": "54",
+      "emissions": 0.1662031166
+    },
+    {
+      "sourcetype": "51",
+      "emissions": 0.09612434716
+    },
+    {
+      "sourcetype": "53",
+      "emissions": 0.0777176537
+    },
+    {
+      "sourcetype": "42",
+      "emissions": 0.01962390439
+    }
+  ],
+  "top_sourcetype": "31",
+  "top_sourcetype_share": 0.3743891862,
+  "by_pollutant": {
+    "98": {
+      "pollutant": "98",
+      "pollutant_label": "CO2e",
+      "total": 411235.8158,
+      "n_rows": 559,
+      "rmse": 281.7206842285,
+      "top_sourcetype": "31",
+      "top_sourcetype_name": "Passenger truck",
+      "top_sourcetype_share": 0.4383489129,
+      "by_sourcetype": [
+        {
+          "sourcetype": "31",
+          "name": "Passenger truck",
+          "emissions": 180264.7728,
+          "n_rows": 35,
+          "share": 0.4383489129
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger car",
+          "emissions": 102033.8679,
+          "n_rows": 20,
+          "share": 0.24811522727
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single-unit short-haul truck",
+          "emissions": 51379.6117,
+          "n_rows": 65,
+          "share": 0.12493953524
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination long-haul truck",
+          "emissions": 26960.112,
+          "n_rows": 30,
+          "share": 0.065558764495
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light commercial truck",
+          "emissions": 15184.1767,
+          "n_rows": 35,
+          "share": 0.036923283714
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination short-haul truck",
+          "emissions": 11290.6574,
+          "n_rows": 40,
+          "share": 0.027455433029
+        },
+        {
+          "sourcetype": "43",
+          "name": "School bus",
+          "emissions": 5983.4696,
+          "n_rows": 60,
+          "share": 0.014549971987
+        },
+        {
+          "sourcetype": "41",
+          "name": "Transit bus",
+          "emissions": 5097.867,
+          "n_rows": 50,
+          "share": 0.012396456739
+        },
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "emissions": 3552.555,
+          "n_rows": 5,
+          "share": 0.0086387295647
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse truck",
+          "emissions": 2665.2956,
+          "n_rows": 50,
+          "share": 0.0064811854843
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor home",
+          "emissions": 2531.2019,
+          "n_rows": 54,
+          "share": 0.0061551105297
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single-unit long-haul truck",
+          "emissions": 2353.2416,
+          "n_rows": 65,
+          "share": 0.0057223653913
+        },
+        {
+          "sourcetype": "42",
+          "name": "Intercity bus",
+          "emissions": 1938.9866,
+          "n_rows": 50,
+          "share": 0.0047150236568
+        }
+      ]
+    },
+    "3": {
+      "pollutant": "3",
+      "pollutant_label": "NOx",
+      "total": 351.6893,
+      "n_rows": 559,
+      "rmse": 1.1134374182,
+      "top_sourcetype": "31",
+      "top_sourcetype_name": "Passenger truck",
+      "top_sourcetype_share": 0.30155822199,
+      "by_sourcetype": [
+        {
+          "sourcetype": "31",
+          "name": "Passenger truck",
+          "emissions": 106.0548,
+          "n_rows": 35,
+          "share": 0.30155822199
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination long-haul truck",
+          "emissions": 61.8049,
+          "n_rows": 30,
+          "share": 0.17573722032
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single-unit short-haul truck",
+          "emissions": 57.4771,
+          "n_rows": 65,
+          "share": 0.16343147204
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger car",
+          "emissions": 39.5786,
+          "n_rows": 20,
+          "share": 0.11253853899
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination short-haul truck",
+          "emissions": 23.7938,
+          "n_rows": 40,
+          "share": 0.06765574045
+        },
+        {
+          "sourcetype": "41",
+          "name": "Transit bus",
+          "emissions": 19.0791,
+          "n_rows": 50,
+          "share": 0.054249873397
+        },
+        {
+          "sourcetype": "43",
+          "name": "School bus",
+          "emissions": 11.2789,
+          "n_rows": 60,
+          "share": 0.03207063735
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light commercial truck",
+          "emissions": 8.6872,
+          "n_rows": 35,
+          "share": 0.024701348605
+        },
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "emissions": 7.0179,
+          "n_rows": 5,
+          "share": 0.019954829447
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse truck",
+          "emissions": 6.6159,
+          "n_rows": 50,
+          "share": 0.018811775053
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor home",
+          "emissions": 5.0081,
+          "n_rows": 54,
+          "share": 0.014240126157
+        },
+        {
+          "sourcetype": "42",
+          "name": "Intercity bus",
+          "emissions": 2.8037,
+          "n_rows": 50,
+          "share": 0.0079720935496
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single-unit long-haul truck",
+          "emissions": 2.4893,
+          "n_rows": 65,
+          "share": 0.0070781226497
+        }
+      ]
+    },
+    "110": {
+      "pollutant": "110",
+      "pollutant_label": "PM25",
+      "total": 9.5983007321,
+      "n_rows": 559,
+      "rmse": 0.058249630692,
+      "top_sourcetype": "31",
+      "top_sourcetype_name": "Passenger truck",
+      "top_sourcetype_share": 0.3743891862,
+      "by_sourcetype": [
+        {
+          "sourcetype": "31",
+          "name": "Passenger truck",
+          "emissions": 3.5935,
+          "n_rows": 35,
+          "share": 0.3743891862
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger car",
+          "emissions": 1.5016,
+          "n_rows": 20,
+          "share": 0.15644435842
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single-unit short-haul truck",
+          "emissions": 1.3454,
+          "n_rows": 65,
+          "share": 0.14017064453
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination long-haul truck",
+          "emissions": 1.1106,
+          "n_rows": 30,
+          "share": 0.11570798113
+        },
+        {
+          "sourcetype": "41",
+          "name": "Transit bus",
+          "emissions": 0.5263041593,
+          "n_rows": 50,
+          "share": 0.054833055765
+        },
+        {
+          "sourcetype": "43",
+          "name": "School bus",
+          "emissions": 0.334117664,
+          "n_rows": 60,
+          "share": 0.034810084964
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination short-haul truck",
+          "emissions": 0.324809887,
+          "n_rows": 40,
+          "share": 0.033840353211
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light commercial truck",
+          "emissions": 0.3162,
+          "n_rows": 35,
+          "share": 0.032943331202
+        },
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "emissions": 0.1861,
+          "n_rows": 5,
+          "share": 0.01938884863
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor home",
+          "emissions": 0.1662031166,
+          "n_rows": 54,
+          "share": 0.017315889681
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse truck",
+          "emissions": 0.09612434716,
+          "n_rows": 50,
+          "share": 0.010014725506
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single-unit long-haul truck",
+          "emissions": 0.0777176537,
+          "n_rows": 65,
+          "share": 0.0080970221572
+        },
+        {
+          "sourcetype": "42",
+          "name": "Intercity bus",
+          "emissions": 0.01962390439,
+          "n_rows": 50,
+          "share": 0.0020445186015
+        }
+      ]
+    }
+  },
+  "interval_method": "served by the API at print time (99_write_macros.R, R2 h95_sum)",
+  "source": "POST /activity/predict + POST /predict/batch + GET /model/summary"
+}

@@ -1,0 +1,7201 @@
+{
+  "schema": "neighborhood/1",
+  "generated_at": "2026-12-15T20:16:30Z",
+  "generator": "results/16_neighborhood.R",
+  "api": {
+    "base_is_local": false,
+    "health_activity_arch": "bands",
+    "route_method": "activity_v3_bands_tracts_pulled_to_county",
+    "live_api_ok": true
+  },
+  "config": {
+    "county": "36109",
+    "year": 2024,
+    "trend_years": [2020, 2021, 2022, 2023, 2024],
+    "pollutants": ["98", "3", "110"],
+    "vmt_cut_pct": 10,
+    "tract_inputs": {
+      "path": "results/inputs/tompkins_tracts_2023.csv",
+      "sha256": "e0a1812f9c188224d9fc2a629af911715b58b73c3abe20c710d941ad8010e95b",
+      "acs_vintage": "ACS 5-year 2023",
+      "gazetteer_vintage": "2023",
+      "pop_year": 2023,
+      "n_tracts": 26
+    },
+    "roles": [
+      {
+        "role": "ref",
+        "tract_geoid": "36109001600",
+        "label": "16",
+        "word": "Sixteen",
+        "name": "West Hill"
+      },
+      {
+        "role": "high",
+        "tract_geoid": "36109001000",
+        "label": "10",
+        "word": "Ten",
+        "name": "Downtown/South Side"
+      },
+      {
+        "role": "low",
+        "tract_geoid": "36109002000",
+        "label": "20",
+        "word": "Twenty",
+        "name": "Cayuga Heights/Cornell"
+      }
+    ]
+  },
+  "activity": [
+    {
+      "year": 2020,
+      "vmt_county": 752814252.10260201,
+      "vehicles_county": 72237.6704522115,
+      "vmt_tract_sum_fitted": 752814252.10260189,
+      "vehicles_tract_sum_fitted": 72237.6704522115,
+      "overall_factor_vmt": 0.95456004762,
+      "overall_factor_vehicles": 0.99967330928,
+      "factor_min_vmt": 0.76743542447,
+      "factor_max_vmt": 1.1467769632,
+      "fallback_cells_vmt": 0,
+      "fallback_cells_vehicles": 0,
+      "n_excluded": 0,
+      "offnetwork_rows": 339,
+      "tracts": [
+        {
+          "tract_geoid": "36109000100",
+          "pop": 2006,
+          "vmt": 8580536.6072871499,
+          "vehicles": 1320.36693914
+        },
+        {
+          "tract_geoid": "36109000201",
+          "pop": 2417,
+          "vmt": 5361928.7754460499,
+          "vehicles": 1567.4615557833
+        },
+        {
+          "tract_geoid": "36109000202",
+          "pop": 1655,
+          "vmt": 3671490.3282429501,
+          "vehicles": 1073.2928733229
+        },
+        {
+          "tract_geoid": "36109000300",
+          "pop": 2958,
+          "vmt": 20277822.133492801,
+          "vehicles": 2075.5187321074
+        },
+        {
+          "tract_geoid": "36109000400",
+          "pop": 4857,
+          "vmt": 32796252.278503399,
+          "vehicles": 3584.5882566955
+        },
+        {
+          "tract_geoid": "36109000500",
+          "pop": 4359,
+          "vmt": 29882023.894487999,
+          "vehicles": 3058.548395286
+        },
+        {
+          "tract_geoid": "36109000600",
+          "pop": 4588,
+          "vmt": 34779029.748390302,
+          "vehicles": 3272.1409079811
+        },
+        {
+          "tract_geoid": "36109000700",
+          "pop": 4101,
+          "vmt": 18716991.217783201,
+          "vehicles": 2727.9547677467
+        },
+        {
+          "tract_geoid": "36109000800",
+          "pop": 2721,
+          "vmt": 12418662.0589095,
+          "vehicles": 1805.5023456062
+        },
+        {
+          "tract_geoid": "36109000900",
+          "pop": 4480,
+          "vmt": 36604281.421840601,
+          "vehicles": 3270.9270785563
+        },
+        {
+          "tract_geoid": "36109001000",
+          "pop": 4751,
+          "vmt": 38818513.623920597,
+          "vehicles": 3369.189916094
+        },
+        {
+          "tract_geoid": "36109001100",
+          "pop": 6314,
+          "vmt": 49918292.196521297,
+          "vehicles": 4630.5927178059
+        },
+        {
+          "tract_geoid": "36109001200",
+          "pop": 3266,
+          "vmt": 14906045.676000901,
+          "vehicles": 2170.0901439137
+        },
+        {
+          "tract_geoid": "36109001301",
+          "pop": 3385,
+          "vmt": 13652979.0860206,
+          "vehicles": 2252.5283645186
+        },
+        {
+          "tract_geoid": "36109001302",
+          "pop": 2972,
+          "vmt": 24283018.836096,
+          "vehicles": 2107.6052264011
+        },
+        {
+          "tract_geoid": "36109001400",
+          "pop": 3459,
+          "vmt": 25134944.405322298,
+          "vehicles": 2450.512553839
+        },
+        {
+          "tract_geoid": "36109001500",
+          "pop": 6219,
+          "vmt": 50812952.268398702,
+          "vehicles": 4410.2277600902
+        },
+        {
+          "tract_geoid": "36109001600",
+          "pop": 4269,
+          "vmt": 31020837.717930298,
+          "vehicles": 3024.36236752
+        },
+        {
+          "tract_geoid": "36109001700",
+          "pop": 4125,
+          "vmt": 37713623.544375703,
+          "vehicles": 2908.8666583083
+        },
+        {
+          "tract_geoid": "36109001800",
+          "pop": 4809,
+          "vmt": 44694804.188849598,
+          "vehicles": 3385.4041416841
+        },
+        {
+          "tract_geoid": "36109001901",
+          "pop": 3055,
+          "vmt": 30311581.748888399,
+          "vehicles": 2163.016703954
+        },
+        {
+          "tract_geoid": "36109001902",
+          "pop": 3284,
+          "vmt": 30350750.859311301,
+          "vehicles": 2311.8459557685
+        },
+        {
+          "tract_geoid": "36109002000",
+          "pop": 4312,
+          "vmt": 35097313.175652303,
+          "vehicles": 3043.2524293285
+        },
+        {
+          "tract_geoid": "36109002100",
+          "pop": 4631,
+          "vmt": 37097856.527869999,
+          "vehicles": 3274.4953345397
+        },
+        {
+          "tract_geoid": "36109002200",
+          "pop": 4191,
+          "vmt": 33573119.565602101,
+          "vehicles": 2963.3793882651
+        },
+        {
+          "tract_geoid": "36109002300",
+          "pop": 5695,
+          "vmt": 52338600.217457801,
+          "vehicles": 4015.9989379553
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "vmt_county": 788943010.20696795,
+      "vehicles_county": 75182.8939620777,
+      "vmt_tract_sum_fitted": 788943010.20696795,
+      "vehicles_tract_sum_fitted": 75182.8939620776,
+      "overall_factor_vmt": 0.96093086788,
+      "overall_factor_vehicles": 0.99994493473,
+      "factor_min_vmt": 0.76828514228,
+      "factor_max_vmt": 1.1460654138,
+      "fallback_cells_vmt": 0,
+      "fallback_cells_vehicles": 0,
+      "n_excluded": 0,
+      "offnetwork_rows": 339,
+      "tracts": [
+        {
+          "tract_geoid": "36109000100",
+          "pop": 2006,
+          "vmt": 8917317.9973189496,
+          "vehicles": 1398.3316010779
+        },
+        {
+          "tract_geoid": "36109000201",
+          "pop": 2417,
+          "vmt": 5624558.3866935698,
+          "vehicles": 1604.8417385527
+        },
+        {
+          "tract_geoid": "36109000202",
+          "pop": 1655,
+          "vmt": 3851321.5266768201,
+          "vehicles": 1098.8883232539
+        },
+        {
+          "tract_geoid": "36109000300",
+          "pop": 2958,
+          "vmt": 21131951.4546712,
+          "vehicles": 2186.7709161683
+        },
+        {
+          "tract_geoid": "36109000400",
+          "pop": 4857,
+          "vmt": 34169127.557289302,
+          "vehicles": 3769.4064695097
+        },
+        {
+          "tract_geoid": "36109000500",
+          "pop": 4359,
+          "vmt": 31140695.196386799,
+          "vehicles": 3222.4930438058
+        },
+        {
+          "tract_geoid": "36109000600",
+          "pop": 4588,
+          "vmt": 36148354.871138997,
+          "vehicles": 3399.267091461
+        },
+        {
+          "tract_geoid": "36109000700",
+          "pop": 4101,
+          "vmt": 19458920.131454099,
+          "vehicles": 2816.3873617794
+        },
+        {
+          "tract_geoid": "36109000800",
+          "pop": 2721,
+          "vmt": 12932849.9368276,
+          "vehicles": 1864.0720921077
+        },
+        {
+          "tract_geoid": "36109000900",
+          "pop": 4480,
+          "vmt": 38356162.815913901,
+          "vehicles": 3406.6989470237
+        },
+        {
+          "tract_geoid": "36109001000",
+          "pop": 4751,
+          "vmt": 40676368.200537197,
+          "vehicles": 3511.3566800413
+        },
+        {
+          "tract_geoid": "36109001100",
+          "pop": 6314,
+          "vmt": 51854572.646384299,
+          "vehicles": 4816.1058573985
+        },
+        {
+          "tract_geoid": "36109001200",
+          "pop": 3266,
+          "vmt": 15496911.2775735,
+          "vehicles": 2242.9458969938
+        },
+        {
+          "tract_geoid": "36109001301",
+          "pop": 3385,
+          "vmt": 14172694.485346699,
+          "vehicles": 2325.5961632332
+        },
+        {
+          "tract_geoid": "36109001302",
+          "pop": 2972,
+          "vmt": 25445204.439485699,
+          "vehicles": 2196.5380031746
+        },
+        {
+          "tract_geoid": "36109001400",
+          "pop": 3459,
+          "vmt": 26340735.554577898,
+          "vehicles": 2553.7216152247
+        },
+        {
+          "tract_geoid": "36109001500",
+          "pop": 6219,
+          "vmt": 53244860.837537602,
+          "vehicles": 4596.322288608
+        },
+        {
+          "tract_geoid": "36109001600",
+          "pop": 4269,
+          "vmt": 32508991.061721001,
+          "vehicles": 3151.7506073061
+        },
+        {
+          "tract_geoid": "36109001700",
+          "pop": 4125,
+          "vmt": 39730284.049925603,
+          "vehicles": 3018.1610635815
+        },
+        {
+          "tract_geoid": "36109001800",
+          "pop": 4809,
+          "vmt": 47115639.030861601,
+          "vehicles": 3512.4792764596
+        },
+        {
+          "tract_geoid": "36109001901",
+          "pop": 3055,
+          "vmt": 32415091.734585099,
+          "vehicles": 2244.5939049748
+        },
+        {
+          "tract_geoid": "36109001902",
+          "pop": 3284,
+          "vmt": 32174622.2868267,
+          "vehicles": 2398.6238186511
+        },
+        {
+          "tract_geoid": "36109002000",
+          "pop": 4312,
+          "vmt": 36773611.348610297,
+          "vehicles": 3179.862745737
+        },
+        {
+          "tract_geoid": "36109002100",
+          "pop": 4631,
+          "vmt": 39060764.479927696,
+          "vehicles": 3412.5078888633
+        },
+        {
+          "tract_geoid": "36109002200",
+          "pop": 4191,
+          "vmt": 35349527.949768402,
+          "vehicles": 3088.279110824
+        },
+        {
+          "tract_geoid": "36109002300",
+          "pop": 5695,
+          "vmt": 54851870.948927402,
+          "vehicles": 4166.8914562659
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "vmt_county": 812741533.42198706,
+      "vehicles_county": 75889.2930220713,
+      "vmt_tract_sum_fitted": 812741533.42198658,
+      "vehicles_tract_sum_fitted": 75889.2930220713,
+      "overall_factor_vmt": 0.93640386124,
+      "overall_factor_vehicles": 0.99925466443,
+      "factor_min_vmt": 0.63495457481,
+      "factor_max_vmt": 1.108769906,
+      "fallback_cells_vmt": 0,
+      "fallback_cells_vehicles": 0,
+      "n_excluded": 0,
+      "offnetwork_rows": 339,
+      "tracts": [
+        {
+          "tract_geoid": "36109000100",
+          "pop": 2006,
+          "vmt": 9170789.5576920807,
+          "vehicles": 1399.3545893953
+        },
+        {
+          "tract_geoid": "36109000201",
+          "pop": 2417,
+          "vmt": 5810398.4446708597,
+          "vehicles": 1606.7158731086
+        },
+        {
+          "tract_geoid": "36109000202",
+          "pop": 1655,
+          "vmt": 3978572.3731610598,
+          "vehicles": 1100.1716052936
+        },
+        {
+          "tract_geoid": "36109000300",
+          "pop": 2958,
+          "vmt": 21781865.6650385,
+          "vehicles": 2210.0683476719
+        },
+        {
+          "tract_geoid": "36109000400",
+          "pop": 4857,
+          "vmt": 35134916.731072098,
+          "vehicles": 3810.7137594689
+        },
+        {
+          "tract_geoid": "36109000500",
+          "pop": 4359,
+          "vmt": 32098428.814706899,
+          "vehicles": 3256.8248571676
+        },
+        {
+          "tract_geoid": "36109000600",
+          "pop": 4588,
+          "vmt": 37250308.6375475,
+          "vehicles": 3423.3140504244
+        },
+        {
+          "tract_geoid": "36109000700",
+          "pop": 4101,
+          "vmt": 20098399.805436999,
+          "vehicles": 2822.0302528196
+        },
+        {
+          "tract_geoid": "36109000800",
+          "pop": 2721,
+          "vmt": 13357825.0750305,
+          "vehicles": 1867.8511438661
+        },
+        {
+          "tract_geoid": "36109000900",
+          "pop": 4480,
+          "vmt": 39419447.2156348,
+          "vehicles": 3445.4415799578
+        },
+        {
+          "tract_geoid": "36109001000",
+          "pop": 4751,
+          "vmt": 41955616.231479302,
+          "vehicles": 3552.0288052836
+        },
+        {
+          "tract_geoid": "36109001100",
+          "pop": 6314,
+          "vmt": 52884810.834899403,
+          "vehicles": 4863.8788452123
+        },
+        {
+          "tract_geoid": "36109001200",
+          "pop": 3266,
+          "vmt": 16006187.213986199,
+          "vehicles": 2247.4398453325
+        },
+        {
+          "tract_geoid": "36109001301",
+          "pop": 3385,
+          "vmt": 14635779.4903332,
+          "vehicles": 2330.267465575
+        },
+        {
+          "tract_geoid": "36109001302",
+          "pop": 2972,
+          "vmt": 26245441.262882899,
+          "vehicles": 2221.980553421
+        },
+        {
+          "tract_geoid": "36109001400",
+          "pop": 3459,
+          "vmt": 27574789.1488919,
+          "vehicles": 2583.2567363691
+        },
+        {
+          "tract_geoid": "36109001500",
+          "pop": 6219,
+          "vmt": 54919380.623778202,
+          "vehicles": 4649.561595466
+        },
+        {
+          "tract_geoid": "36109001600",
+          "pop": 4269,
+          "vmt": 33536893.4763106,
+          "vehicles": 3188.1824248511
+        },
+        {
+          "tract_geoid": "36109001700",
+          "pop": 4125,
+          "vmt": 40825934.721676096,
+          "vehicles": 3055.4977794094
+        },
+        {
+          "tract_geoid": "36109001800",
+          "pop": 4809,
+          "vmt": 48398091.736559503,
+          "vehicles": 3550.5907072987
+        },
+        {
+          "tract_geoid": "36109001901",
+          "pop": 3055,
+          "vmt": 33316024.713162702,
+          "vehicles": 2270.3193170842
+        },
+        {
+          "tract_geoid": "36109001902",
+          "pop": 3284,
+          "vmt": 33050391.6121566,
+          "vehicles": 2426.1573788978
+        },
+        {
+          "tract_geoid": "36109002000",
+          "pop": 4312,
+          "vmt": 38543189.937514,
+          "vehicles": 3216.4405975059
+        },
+        {
+          "tract_geoid": "36109002100",
+          "pop": 4631,
+          "vmt": 40096584.460985601,
+          "vehicles": 3452.0096510032
+        },
+        {
+          "tract_geoid": "36109002200",
+          "pop": 4191,
+          "vmt": 36286932.730725698,
+          "vehicles": 3124.0277364186
+        },
+        {
+          "tract_geoid": "36109002300",
+          "pop": 5695,
+          "vmt": 56364532.906653397,
+          "vehicles": 4215.1675237692
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "vmt_county": 843724252.71257305,
+      "vehicles_county": 78116.327289832,
+      "vmt_tract_sum_fitted": 843724252.71257234,
+      "vehicles_tract_sum_fitted": 78116.327289832,
+      "overall_factor_vmt": 0.93650560707,
+      "overall_factor_vehicles": 0.99445355198,
+      "factor_min_vmt": 0.63503257047,
+      "factor_max_vmt": 1.1051830161,
+      "fallback_cells_vmt": 0,
+      "fallback_cells_vehicles": 0,
+      "n_excluded": 0,
+      "offnetwork_rows": 339,
+      "tracts": [
+        {
+          "tract_geoid": "36109000100",
+          "pop": 2006,
+          "vmt": 9500820.3788197003,
+          "vehicles": 1395.2713138549
+        },
+        {
+          "tract_geoid": "36109000201",
+          "pop": 2417,
+          "vmt": 6020451.2145034699,
+          "vehicles": 1592.4940611788
+        },
+        {
+          "tract_geoid": "36109000202",
+          "pop": 1655,
+          "vmt": 4122402.4658681201,
+          "vehicles": 1090.4334593508
+        },
+        {
+          "tract_geoid": "36109000300",
+          "pop": 2958,
+          "vmt": 22543131.948447101,
+          "vehicles": 2248.9686199155
+        },
+        {
+          "tract_geoid": "36109000400",
+          "pop": 4857,
+          "vmt": 36277973.640407398,
+          "vehicles": 3880.6359589335
+        },
+        {
+          "tract_geoid": "36109000500",
+          "pop": 4359,
+          "vmt": 33255277.098337799,
+          "vehicles": 3314.1494977051
+        },
+        {
+          "tract_geoid": "36109000600",
+          "pop": 4588,
+          "vmt": 38772530.100902803,
+          "vehicles": 3482.0390428133
+        },
+        {
+          "tract_geoid": "36109000700",
+          "pop": 4101,
+          "vmt": 20639039.6011317,
+          "vehicles": 2815.0831415913
+        },
+        {
+          "tract_geoid": "36109000800",
+          "pop": 2721,
+          "vmt": 13847610.4668238,
+          "vehicles": 1863.3375470608
+        },
+        {
+          "tract_geoid": "36109000900",
+          "pop": 4480,
+          "vmt": 40969733.016933501,
+          "vehicles": 3875.5361768507
+        },
+        {
+          "tract_geoid": "36109001000",
+          "pop": 4751,
+          "vmt": 43605550.277386598,
+          "vehicles": 3676.9459307072
+        },
+        {
+          "tract_geoid": "36109001100",
+          "pop": 6314,
+          "vmt": 54928403.309830599,
+          "vehicles": 4943.3899627681
+        },
+        {
+          "tract_geoid": "36109001200",
+          "pop": 3266,
+          "vmt": 16593748.2580109,
+          "vehicles": 2241.9072276121
+        },
+        {
+          "tract_geoid": "36109001301",
+          "pop": 3385,
+          "vmt": 15169232.318513099,
+          "vehicles": 2324.5374032461
+        },
+        {
+          "tract_geoid": "36109001302",
+          "pop": 2972,
+          "vmt": 27277561.655313201,
+          "vehicles": 2364.7474935062
+        },
+        {
+          "tract_geoid": "36109001400",
+          "pop": 3459,
+          "vmt": 28659146.1603476,
+          "vehicles": 2674.0949683175
+        },
+        {
+          "tract_geoid": "36109001500",
+          "pop": 6219,
+          "vmt": 57079123.800266698,
+          "vehicles": 4813.0765613699
+        },
+        {
+          "tract_geoid": "36109001600",
+          "pop": 4269,
+          "vmt": 34854646.637498401,
+          "vehicles": 3300.296676665
+        },
+        {
+          "tract_geoid": "36109001700",
+          "pop": 4125,
+          "vmt": 42431459.105774797,
+          "vehicles": 3163.2196514934
+        },
+        {
+          "tract_geoid": "36109001800",
+          "pop": 4809,
+          "vmt": 50298545.925845802,
+          "vehicles": 3675.4045574297
+        },
+        {
+          "tract_geoid": "36109001901",
+          "pop": 3055,
+          "vmt": 34607151.422920197,
+          "vehicles": 2370.8631902816
+        },
+        {
+          "tract_geoid": "36109001902",
+          "pop": 3284,
+          "vmt": 34348185.656160899,
+          "vehicles": 2509.8832536076
+        },
+        {
+          "tract_geoid": "36109002000",
+          "pop": 4312,
+          "vmt": 40057470.422794998,
+          "vehicles": 3328.6964522584
+        },
+        {
+          "tract_geoid": "36109002100",
+          "pop": 4631,
+          "vmt": 41619119.4313761,
+          "vehicles": 3573.5348643585
+        },
+        {
+          "tract_geoid": "36109002200",
+          "pop": 4191,
+          "vmt": 37664808.796566099,
+          "vehicles": 3234.0066112128
+        },
+        {
+          "tract_geoid": "36109002300",
+          "pop": 5695,
+          "vmt": 58581129.601790898,
+          "vehicles": 4363.7736657432
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "vmt_county": 866761690.90438199,
+      "vehicles_county": 79543.945461046,
+      "vmt_tract_sum_fitted": 866761690.90438247,
+      "vehicles_tract_sum_fitted": 79543.945461046,
+      "overall_factor_vmt": 0.93685562253,
+      "overall_factor_vehicles": 0.99444258967,
+      "factor_min_vmt": 0.64486871946,
+      "factor_max_vmt": 1.1172274529,
+      "fallback_cells_vmt": 0,
+      "fallback_cells_vehicles": 0,
+      "n_excluded": 0,
+      "offnetwork_rows": 2938,
+      "tracts": [
+        {
+          "tract_geoid": "36109000100",
+          "pop": 2006,
+          "vmt": 9762037.2116991598,
+          "vehicles": 1420.2055225048
+        },
+        {
+          "tract_geoid": "36109000201",
+          "pop": 2417,
+          "vmt": 6179528.5401301496,
+          "vehicles": 1620.9480539595
+        },
+        {
+          "tract_geoid": "36109000202",
+          "pop": 1655,
+          "vmt": 4231327.9825880798,
+          "vehicles": 1109.9168511804
+        },
+        {
+          "tract_geoid": "36109000300",
+          "pop": 2958,
+          "vmt": 23240163.133856598,
+          "vehicles": 2283.8046629563
+        },
+        {
+          "tract_geoid": "36109000400",
+          "pop": 4857,
+          "vmt": 37386338.206207797,
+          "vehicles": 3896.509055881
+        },
+        {
+          "tract_geoid": "36109000500",
+          "pop": 4359,
+          "vmt": 34283608.936402597,
+          "vehicles": 3365.4849647825
+        },
+        {
+          "tract_geoid": "36109000600",
+          "pop": 4588,
+          "vmt": 39879946.072503097,
+          "vehicles": 3536.2256212978
+        },
+        {
+          "tract_geoid": "36109000700",
+          "pop": 4101,
+          "vmt": 18906982.168644499,
+          "vehicles": 2868.5605618948
+        },
+        {
+          "tract_geoid": "36109000800",
+          "pop": 2721,
+          "vmt": 14252287.717022801,
+          "vehicles": 1897.0209554965
+        },
+        {
+          "tract_geoid": "36109000900",
+          "pop": 4480,
+          "vmt": 42533453.385968201,
+          "vehicles": 3949.9457883149
+        },
+        {
+          "tract_geoid": "36109001000",
+          "pop": 4751,
+          "vmt": 44878105.761959702,
+          "vehicles": 3749.0338269148
+        },
+        {
+          "tract_geoid": "36109001100",
+          "pop": 6314,
+          "vmt": 56535090.901729599,
+          "vehicles": 5028.9344897308
+        },
+        {
+          "tract_geoid": "36109001200",
+          "pop": 3266,
+          "vmt": 17078537.4128583,
+          "vehicles": 2284.4961704824
+        },
+        {
+          "tract_geoid": "36109001301",
+          "pop": 3385,
+          "vmt": 15609758.1381374,
+          "vehicles": 2368.6836715498
+        },
+        {
+          "tract_geoid": "36109001302",
+          "pop": 2972,
+          "vmt": 28073611.939495701,
+          "vehicles": 2410.7297124461
+        },
+        {
+          "tract_geoid": "36109001400",
+          "pop": 3459,
+          "vmt": 29496165.116082001,
+          "vehicles": 2727.0155177513
+        },
+        {
+          "tract_geoid": "36109001500",
+          "pop": 6219,
+          "vmt": 58744883.126421303,
+          "vehicles": 4907.4387222865
+        },
+        {
+          "tract_geoid": "36109001600",
+          "pop": 4269,
+          "vmt": 36403333.009700499,
+          "vehicles": 3365.6054481874
+        },
+        {
+          "tract_geoid": "36109001700",
+          "pop": 4125,
+          "vmt": 43626060.503603503,
+          "vehicles": 3235.0045777525
+        },
+        {
+          "tract_geoid": "36109001800",
+          "pop": 4809,
+          "vmt": 51700847.7702877,
+          "vehicles": 3748.6053882144
+        },
+        {
+          "tract_geoid": "36109001901",
+          "pop": 3055,
+          "vmt": 35545955.934940197,
+          "vehicles": 2419.6484293774
+        },
+        {
+          "tract_geoid": "36109001902",
+          "pop": 3284,
+          "vmt": 35315729.900603697,
+          "vehicles": 2559.8710948006
+        },
+        {
+          "tract_geoid": "36109002000",
+          "pop": 4312,
+          "vmt": 41228451.921457201,
+          "vehicles": 3394.2980505914
+        },
+        {
+          "tract_geoid": "36109002100",
+          "pop": 4631,
+          "vmt": 42855428.636366203,
+          "vehicles": 3644.2974268053
+        },
+        {
+          "tract_geoid": "36109002200",
+          "pop": 4191,
+          "vmt": 38783653.944074899,
+          "vehicles": 3298.0458898167
+        },
+        {
+          "tract_geoid": "36109002300",
+          "pop": 5695,
+          "vmt": 60230403.531641603,
+          "vehicles": 4453.6150060702
+        }
+      ]
+    }
+  ],
+  "emissions": [
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "110",
+      "year": 2020,
+      "total": 0.64930151146,
+      "h95_sum": 0.10739918347,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0075,
+          "h95_sq_share": 2.3592630178e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0826182294,
+          "h95_sq_share": 0.028515036451
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1903,
+          "h95_sq_share": 0.21455520922
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0250170967,
+          "h95_sq_share": 0.00080202383866
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.05041485119,
+          "h95_sq_share": 0.060115570601
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001349848263,
+          "h95_sq_share": 0.00029753814426
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02904697438,
+          "h95_sq_share": 0.32542641079
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.010954394692,
+          "h95_sq_share": 0.10938023518
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1182179924,
+          "h95_sq_share": 0.043011157469
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00721780138,
+          "h95_sq_share": 0.0037795363264
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01082244819,
+          "h95_sq_share": 0.0011373564976
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02603724246,
+          "h95_sq_share": 0.059585643907
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0898046324,
+          "h95_sq_share": 0.15337068894
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "110",
+      "year": 2020,
+      "total": 0.53722548255,
+      "h95_sum": 0.090774316172,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0059,
+          "h95_sq_share": 2.0667859713e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0688243913,
+          "h95_sq_share": 0.032135782569
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1599,
+          "h95_sq_share": 0.22541597118
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.020713699,
+          "h95_sq_share": 0.00086138524638
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.03841225393,
+          "h95_sq_share": 0.069614954981
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.00094632986,
+          "h95_sq_share": 0.00024163571587
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02315681442,
+          "h95_sq_share": 0.28747081474
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.009347245949,
+          "h95_sq_share": 0.11618560213
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.097324218,
+          "h95_sq_share": 0.044013895712
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00602486663,
+          "h95_sq_share": 0.0042436265387
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00942020165,
+          "h95_sq_share": 0.0012258662328
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02294191751,
+          "h95_sq_share": 0.070020770249
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0743135443,
+          "h95_sq_share": 0.14854902684
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "110",
+      "year": 2020,
+      "total": 0.58659133918,
+      "h95_sum": 0.097537893481,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0067,
+          "h95_sq_share": 2.2842419445e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0748164727,
+          "h95_sq_share": 0.028522705802
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1714,
+          "h95_sq_share": 0.2100665378
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.022715449,
+          "h95_sq_share": 0.00080778686163
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.04271326399,
+          "h95_sq_share": 0.062137310409
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001152069844,
+          "h95_sq_share": 0.00028058305011
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02605075068,
+          "h95_sq_share": 0.3156806961
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.009849119868,
+          "h95_sq_share": 0.10894945743
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1076163521,
+          "h95_sq_share": 0.043606266483
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00651620649,
+          "h95_sq_share": 0.003911834885
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00952012046,
+          "h95_sq_share": 0.0011259161144
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02613712595,
+          "h95_sq_share": 0.071792898462
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0814044081,
+          "h95_sq_share": 0.15309516418
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "110",
+      "year": 2021,
+      "total": 0.65203103119,
+      "h95_sum": 0.1159129012,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0089,
+          "h95_sq_share": 2.7761319756e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0796187345,
+          "h95_sq_share": 0.02402725158
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1956,
+          "h95_sq_share": 0.2113236764
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0219157144,
+          "h95_sq_share": 0.00072787845912
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.05091538562,
+          "h95_sq_share": 0.077252446093
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.00145026173,
+          "h95_sq_share": 0.00024405976991
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.0288407576,
+          "h95_sq_share": 0.33691166934
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.009561332351,
+          "h95_sq_share": 0.086708472068
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1232246451,
+          "h95_sq_share": 0.055396933654
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00612572949,
+          "h95_sq_share": 0.0022270992182
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01162388768,
+          "h95_sq_share": 0.0012459999827
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02144763952,
+          "h95_sq_share": 0.041957209935
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0928069432,
+          "h95_sq_share": 0.16194954218
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "110",
+      "year": 2021,
+      "total": 0.53944165008,
+      "h95_sum": 0.097717552379,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.007,
+          "h95_sq_share": 2.4429505832e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0664248477,
+          "h95_sq_share": 0.02721585805
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1652,
+          "h95_sq_share": 0.22347269453
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0180125913,
+          "h95_sq_share": 0.00078783516601
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.0389124085,
+          "h95_sq_share": 0.090242035788
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000947506297,
+          "h95_sq_share": 0.00019652528147
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02284933603,
+          "h95_sq_share": 0.29775777471
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.008253273199,
+          "h95_sq_share": 0.092579598346
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1011291181,
+          "h95_sq_share": 0.056876296676
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00462226762,
+          "h95_sq_share": 0.0025078057704
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01012148854,
+          "h95_sq_share": 0.0013498904551
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01895256159,
+          "h95_sq_share": 0.049544411832
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0770162512,
+          "h95_sq_share": 0.15744484388
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "110",
+      "year": 2021,
+      "total": 0.58893946143,
+      "h95_sum": 0.10519511503,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0079,
+          "h95_sq_share": 2.6919933414e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0720169291,
+          "h95_sq_share": 0.024124873635
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1762,
+          "h95_sq_share": 0.20751594396
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0197142,
+          "h95_sq_share": 0.00074661638023
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.04341356953,
+          "h95_sq_share": 0.080332261641
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001053347894,
+          "h95_sq_share": 0.00022767980019
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02575339929,
+          "h95_sq_share": 0.32695068804
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.008755765762,
+          "h95_sq_share": 0.086812003796
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1120319961,
+          "h95_sq_share": 0.057304336138
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00562360953,
+          "h95_sq_share": 0.0023138477274
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01052179579,
+          "h95_sq_share": 0.0012353766045
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02154785033,
+          "h95_sq_share": 0.050507201718
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0844069981,
+          "h95_sq_share": 0.16190225063
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "110",
+      "year": 2022,
+      "total": 0.61770698364,
+      "h95_sum": 0.12286685523,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0095,
+          "h95_sq_share": 2.8197733056e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0790188254,
+          "h95_sq_share": 0.020288561463
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1987,
+          "h95_sq_share": 0.2018574615
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0176165262,
+          "h95_sq_share": 0.00066964989381
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.04981455907,
+          "h95_sq_share": 0.089743320368
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001245077782,
+          "h95_sq_share": 0.0002506353392
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02804203381,
+          "h95_sq_share": 0.35211036008
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.00926330481,
+          "h95_sq_share": 0.085645039982
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.1015165054,
+          "h95_sq_share": 0.063998022646
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00502019716,
+          "h95_sq_share": 0.0020532026203
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01202275097,
+          "h95_sq_share": 0.0012775325779
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02183903064,
+          "h95_sq_share": 0.043207721112
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0841081724,
+          "h95_sq_share": 0.13887029469
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "110",
+      "year": 2022,
+      "total": 0.51251026728,
+      "h95_sum": 0.10358392317,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0075,
+          "h95_sq_share": 2.480670301e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0662149264,
+          "h95_sq_share": 0.022974499315
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1677,
+          "h95_sq_share": 0.21340123775
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0146132418,
+          "h95_sq_share": 0.00072763819643
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.0379301468,
+          "h95_sq_share": 0.10514372381
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000943823448,
+          "h95_sq_share": 0.00020120939613
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.0220510077,
+          "h95_sq_share": 0.31100222266
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.008254974098,
+          "h95_sq_share": 0.091439362877
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0839224384,
+          "h95_sq_share": 0.065377259903
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00411714929,
+          "h95_sq_share": 0.0023122398089
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01052044269,
+          "h95_sq_share": 0.0013839236731
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01903475785,
+          "h95_sq_share": 0.050947819102
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0697073588,
+          "h95_sq_share": 0.13506405681
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "110",
+      "year": 2022,
+      "total": 0.56541152398,
+      "h95_sum": 0.11281818714,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0086,
+          "h95_sq_share": 2.7573037937e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0724172855,
+          "h95_sq_share": 0.019907126361
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1812,
+          "h95_sq_share": 0.19563260324
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0161151743,
+          "h95_sq_share": 0.00067545657225
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.04291295027,
+          "h95_sq_share": 0.091398904223
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001139308045,
+          "h95_sq_share": 0.00023252739451
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02525600689,
+          "h95_sq_share": 0.34442566083
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.008558356527,
+          "h95_sq_share": 0.086387130775
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0938250079,
+          "h95_sq_share": 0.065669977346
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00461863377,
+          "h95_sq_share": 0.0020857723381
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01092084546,
+          "h95_sq_share": 0.0012774675664
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.02233971842,
+          "h95_sq_share": 0.052377814221
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0775082369,
+          "h95_sq_share": 0.13990198609
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "110",
+      "year": 2023,
+      "total": 0.57630449976,
+      "h95_sum": 0.12630700461,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0098,
+          "h95_sq_share": 2.6344778855e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0750198075,
+          "h95_sq_share": 0.015955036558
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1995,
+          "h95_sq_share": 0.21911300901
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0172159722,
+          "h95_sq_share": 0.00078614238684
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.04061348663,
+          "h95_sq_share": 0.090133480542
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001053361283,
+          "h95_sq_share": 0.00023762341711
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02574022082,
+          "h95_sq_share": 0.34131691035
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.008061473672,
+          "h95_sq_share": 0.082153652442
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0925168836,
+          "h95_sq_share": 0.067652982633
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00452106965,
+          "h95_sq_share": 0.0017915428571
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.01022550728,
+          "h95_sq_share": 0.001290476867
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01793671713,
+          "h95_sq_share": 0.042741526864
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0741,
+          "h95_sq_share": 0.13680127129
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "110",
+      "year": 2023,
+      "total": 0.47951458543,
+      "h95_sum": 0.10664448796,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0077,
+          "h95_sq_share": 2.3111285583e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0625157051,
+          "h95_sq_share": 0.018000771881
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.169,
+          "h95_sq_share": 0.23194415374
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.014412798,
+          "h95_sq_share": 0.00085726353476
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.03092659032,
+          "h95_sq_share": 0.10532674191
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000860975581,
+          "h95_sq_share": 0.00018921583716
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02054823953,
+          "h95_sq_share": 0.30055739582
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.007053373222,
+          "h95_sq_share": 0.087448015767
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0764234809,
+          "h95_sq_share": 0.069180973055
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00381775448,
+          "h95_sq_share": 0.0020103921669
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00902293554,
+          "h95_sq_share": 0.0013937596107
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01583273276,
+          "h95_sq_share": 0.050450169216
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0614,
+          "h95_sq_share": 0.13261803618
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "110",
+      "year": 2023,
+      "total": 0.52791533108,
+      "h95_sum": 0.11594862646,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0089,
+          "h95_sq_share": 2.5774918804e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0686181873,
+          "h95_sq_share": 0.015663661891
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1815,
+          "h95_sq_share": 0.21226429817
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0158146658,
+          "h95_sq_share": 0.00079307027922
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.03502997298,
+          "h95_sq_share": 0.091857475983
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000846911759,
+          "h95_sq_share": 0.00021996665171
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02315313241,
+          "h95_sq_share": 0.33403018049
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.007556670878,
+          "h95_sq_share": 0.082906496253
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0858156105,
+          "h95_sq_share": 0.069526681976
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00431943437,
+          "h95_sq_share": 0.0018208110188
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00942336938,
+          "h95_sq_share": 0.0012910403444
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.0184373757,
+          "h95_sq_share": 0.051708667953
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0685,
+          "h95_sq_share": 0.13789187408
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "110",
+      "year": 2024,
+      "total": 0.54021627917,
+      "h95_sum": 0.12905960563,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0096,
+          "h95_sq_share": 2.5664231299e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0740204609,
+          "h95_sq_share": 0.015292921921
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1911,
+          "h95_sq_share": 0.2148485107
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0164160959,
+          "h95_sq_share": 0.00069367696545
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.03853210282,
+          "h95_sq_share": 0.090601687082
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.001049620926,
+          "h95_sq_share": 0.00022932417082
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.02174216068,
+          "h95_sq_share": 0.33585364253
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.006856582671,
+          "h95_sq_share": 0.081053241499
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0846165479,
+          "h95_sq_share": 0.074540928356
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00442350786,
+          "h95_sq_share": 0.0015655329745
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00972417107,
+          "h95_sq_share": 0.0013282813951
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01873502844,
+          "h95_sq_share": 0.051536314399
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0634,
+          "h95_sq_share": 0.13243027378
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "110",
+      "year": 2024,
+      "total": 0.45082255429,
+      "h95_sum": 0.10967523932,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0075,
+          "h95_sq_share": 2.2988247252e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0624165018,
+          "h95_sq_share": 0.017037390084
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1629,
+          "h95_sq_share": 0.22650037291
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0136226456,
+          "h95_sq_share": 0.00074328059766
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.0296249835,
+          "h95_sq_share": 0.10432165079
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000763806043,
+          "h95_sq_share": 0.00017456039663
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.01745024861,
+          "h95_sq_share": 0.30185203172
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.005848926777,
+          "h95_sq_share": 0.084496394468
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0704230353,
+          "h95_sq_share": 0.076341816893
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.0038196884,
+          "h95_sq_share": 0.0017323522419
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.00802154674,
+          "h95_sq_share": 0.0013396680266
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01623117152,
+          "h95_sq_share": 0.059711651953
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0522,
+          "h95_sq_share": 0.12572584167
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "110",
+      "year": 2024,
+      "total": 0.49411599421,
+      "h95_sum": 0.11863775258,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.0085,
+          "h95_sq_share": 2.5039742275e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 0.0676187872,
+          "h95_sq_share": 0.014972733921
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 0.1738,
+          "h95_sq_share": 0.20754534326
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.0150147794,
+          "h95_sq_share": 0.00069714679751
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 0.03352805646,
+          "h95_sq_share": 0.092003008329
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.000852168621,
+          "h95_sq_share": 0.00021144596386
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.0197553117,
+          "h95_sq_share": 0.32778608751
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.006352158311,
+          "h95_sq_share": 0.081571918914
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 0.0780152937,
+          "h95_sq_share": 0.076627830483
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.00432168047,
+          "h95_sq_share": 0.001586703084
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.0090221467,
+          "h95_sq_share": 0.0013252305653
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.01903561165,
+          "h95_sq_share": 0.062523950602
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 0.0583,
+          "h95_sq_share": 0.13312356083
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "3",
+      "year": 2020,
+      "total": 25.4808481393,
+      "h95_sum": 2.4066409602,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2596,
+          "h95_sq_share": 8.9914464988e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3.668,
+          "h95_sq_share": 0.018008727653
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8.9516,
+          "h95_sq_share": 0.56348113776
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.9549,
+          "h95_sq_share": 0.0016236388771
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.4062,
+          "h95_sq_share": 0.018059944365
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1449193868,
+          "h95_sq_share": 0.0002478600802
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7734,
+          "h95_sq_share": 0.1084529683
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.4202037698,
+          "h95_sq_share": 0.020013412538
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.6287,
+          "h95_sq_share": 0.06107642405
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.2076082912,
+          "h95_sq_share": 0.00091551740213
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3221072853,
+          "h95_sq_share": 0.0035240955499
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.1974094062,
+          "h95_sq_share": 0.049243390438
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.5462,
+          "h95_sq_share": 0.15526296851
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "3",
+      "year": 2020,
+      "total": 20.9757410035,
+      "h95_sum": 1.9979577576,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2053,
+          "h95_sq_share": 8.1477143785e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.9878,
+          "h95_sq_share": 0.016996854343
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7.3686,
+          "h95_sq_share": 0.55726017157
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.7834,
+          "h95_sq_share": 0.0016000286413
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.08,
+          "h95_sq_share": 0.020896264606
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1066156982,
+          "h95_sq_share": 0.00020276459983
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6211,
+          "h95_sq_share": 0.099075821979
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3654032789,
+          "h95_sq_share": 0.022024267311
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2.9915,
+          "h95_sq_share": 0.060957442771
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1686074371,
+          "h95_sq_share": 0.0010495352724
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.282406498,
+          "h95_sq_share": 0.003936636784
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.0728080913,
+          "h95_sq_share": 0.060069331456
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2.9422,
+          "h95_sq_share": 0.15584940352
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "3",
+      "year": 2020,
+      "total": 23.084942526,
+      "h95_sum": 2.1845144138,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.232,
+          "h95_sq_share": 8.7112137355e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3.3182,
+          "h95_sq_share": 0.017870425027
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8.0754,
+          "h95_sq_share": 0.55607415215
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.8645,
+          "h95_sq_share": 0.0016172730054
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.2019,
+          "h95_sq_share": 0.018349663218
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1234165132,
+          "h95_sq_share": 0.00022656644527
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6927,
+          "h95_sq_share": 0.10526152449
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3789033073,
+          "h95_sq_share": 0.019876251994
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.3,
+          "h95_sq_share": 0.061280966987
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1889076629,
+          "h95_sq_share": 0.00094586787632
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.2909065127,
+          "h95_sq_share": 0.003492538677
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.2003085299,
+          "h95_sq_share": 0.059770011962
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.2178,
+          "h95_sq_share": 0.15514764603
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "3",
+      "year": 2021,
+      "total": 25.0373304157,
+      "h95_sum": 2.5943190312,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2993,
+          "h95_sq_share": 0.00010623418421
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3.2971,
+          "h95_sq_share": 0.015645277537
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8.4533,
+          "h95_sq_share": 0.54971609146
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.8063,
+          "h95_sq_share": 0.0014242738857
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.3117,
+          "h95_sq_share": 0.022784718171
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1469014712,
+          "h95_sq_share": 0.00021587588031
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7977,
+          "h95_sq_share": 0.11379656743
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.4270040623,
+          "h95_sq_share": 0.015984453988
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 4.0025,
+          "h95_sq_share": 0.073441701744
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1951060296,
+          "h95_sq_share": 0.00061646217133
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3632099787,
+          "h95_sq_share": 0.0037007694432
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.0579088739,
+          "h95_sq_share": 0.034766722424
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.8793,
+          "h95_sq_share": 0.16780085168
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "3",
+      "year": 2021,
+      "total": 20.6252442619,
+      "h95_sum": 2.150939604,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2367,
+          "h95_sq_share": 9.6512057765e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.6924,
+          "h95_sq_share": 0.014791056832
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.9682,
+          "h95_sq_share": 0.54583058321
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.6625,
+          "h95_sq_share": 0.0014110867869
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.0022,
+          "h95_sq_share": 0.026687235511
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1082187863,
+          "h95_sq_share": 0.00017527602518
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6387,
+          "h95_sq_share": 0.10384393502
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3719035333,
+          "h95_sq_share": 0.017636566476
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.297,
+          "h95_sq_share": 0.073549417451
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1583054085,
+          "h95_sq_share": 0.0006919675714
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3185089004,
+          "h95_sq_share": 0.0041448565745
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.9475076334,
+          "h95_sq_share": 0.042512910112
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.2231,
+          "h95_sq_share": 0.16862859638
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "3",
+      "year": 2021,
+      "total": 22.6923464232,
+      "h95_sum": 2.3524809155,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2677,
+          "h95_sq_share": 0.00010313362541
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.9836,
+          "h95_sq_share": 0.015560594137
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7.6272,
+          "h95_sq_share": 0.54388534614
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.7319,
+          "h95_sq_share": 0.0014268179869
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.1188,
+          "h95_sq_share": 0.023368498215
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1249198757,
+          "h95_sq_share": 0.00019582822939
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7144,
+          "h95_sq_share": 0.11058225554
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3894037729,
+          "h95_sq_share": 0.016074246824
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.6493,
+          "h95_sq_share": 0.074249469245
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1773055808,
+          "h95_sq_share": 0.00063687665067
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3280091349,
+          "h95_sq_share": 0.0036751192443
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.0589080589,
+          "h95_sq_share": 0.042211050122
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.5209,
+          "h95_sq_share": 0.16803076404
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "3",
+      "year": 2022,
+      "total": 23.4633387251,
+      "h95_sum": 2.708724386,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3338,
+          "h95_sq_share": 0.00011158092222
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3.0321,
+          "h95_sq_share": 0.014642162958
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7.9303,
+          "h95_sq_share": 0.54200686456
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.6387,
+          "h95_sq_share": 0.0012793944862
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.3588,
+          "h95_sq_share": 0.026793500466
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.155710595,
+          "h95_sq_share": 0.00022812279425
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.775,
+          "h95_sq_share": 0.12260540362
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.4547051236,
+          "h95_sq_share": 0.016176937721
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.4779,
+          "h95_sq_share": 0.090833039011
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1776067739,
+          "h95_sq_share": 0.00058230732673
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3614074538,
+          "h95_sq_share": 0.0040032858725
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.1071087788,
+          "h95_sq_share": 0.036782420406
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.6602,
+          "h95_sq_share": 0.14395497986
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "3",
+      "year": 2022,
+      "total": 19.3420414767,
+      "h95_sum": 2.2464467751,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2641,
+          "h95_sq_share": 0.00010130837285
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.4768,
+          "h95_sq_share": 0.01380264877
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.5384,
+          "h95_sq_share": 0.53776485522
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.5265,
+          "h95_sq_share": 0.0012718483818
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.0395,
+          "h95_sq_share": 0.031625133315
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1151167734,
+          "h95_sq_share": 0.00018480259477
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6211,
+          "h95_sq_share": 0.11177167118
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3956044456,
+          "h95_sq_share": 0.017839727112
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2.8708,
+          "h95_sq_share": 0.090954519159
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1438060761,
+          "h95_sq_share": 0.000653907913
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3167066484,
+          "h95_sq_share": 0.0044810575835
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.9884075332,
+          "h95_sq_share": 0.044879022517
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.0452,
+          "h95_sq_share": 0.14466949788
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "3",
+      "year": 2022,
+      "total": 21.5553437743,
+      "h95_sum": 2.4890639294,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3033,
+          "h95_sq_share": 0.00010891097781
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.7781,
+          "h95_sq_share": 0.014589015009
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7.2456,
+          "h95_sq_share": 0.53470618523
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.5874,
+          "h95_sq_share": 0.0012790487993
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.1766,
+          "h95_sq_share": 0.026954845772
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1345179498,
+          "h95_sq_share": 0.00020637951221
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7044,
+          "h95_sq_share": 0.11973027633
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.4196047586,
+          "h95_sq_share": 0.016303552593
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.2157,
+          "h95_sq_share": 0.091881259598
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1633062697,
+          "h95_sq_share": 0.00058982762296
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3316068236,
+          "h95_sq_share": 0.0039971333187
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.1238079726,
+          "h95_sq_share": 0.044844421361
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.3714,
+          "h95_sq_share": 0.14480914387
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "3",
+      "year": 2023,
+      "total": 22.0426367701,
+      "h95_sum": 2.8111635035,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3367,
+          "h95_sq_share": 0.00010223124171
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.7747,
+          "h95_sq_share": 0.013941905737
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7.4932,
+          "h95_sq_share": 0.55497825186
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.5911,
+          "h95_sq_share": 0.0013199550796
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.3411,
+          "h95_sq_share": 0.026337775839
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1570172877,
+          "h95_sq_share": 0.00021577504722
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7165,
+          "h95_sq_share": 0.11672723426
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.4167050531,
+          "h95_sq_share": 0.015234278614
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.3267,
+          "h95_sq_share": 0.091608513848
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1619057651,
+          "h95_sq_share": 0.00051301951837
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3577086642,
+          "h95_sq_share": 0.0039735502023
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.0216,
+          "h95_sq_share": 0.035870424921
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.3477,
+          "h95_sq_share": 0.13917708383
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "3",
+      "year": 2023,
+      "total": 18.1849509281,
+      "h95_sum": 2.334693329,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2662,
+          "h95_sq_share": 9.2559809342e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.2626,
+          "h95_sq_share": 0.013029009983
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.188,
+          "h95_sq_share": 0.5515623897
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.489,
+          "h95_sq_share": 0.0013219115387
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.0277,
+          "h95_sq_share": 0.031035677364
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1162237094,
+          "h95_sq_share": 0.0001737175823
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.5746099351,
+          "h95_sq_share": 0.10611125299
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3628043844,
+          "h95_sq_share": 0.016752736079
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2.7506,
+          "h95_sq_share": 0.091640030017
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1317051712,
+          "h95_sq_share": 0.0005717015605
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.314307728,
+          "h95_sq_share": 0.0044352501974
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.9151,
+          "h95_sq_share": 0.043835537141
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2.7861,
+          "h95_sq_share": 0.13943822604
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "3",
+      "year": 2023,
+      "total": 20.2441424958,
+      "h95_sum": 2.5822370422,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3057,
+          "h95_sq_share": 9.9859602184e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.5427,
+          "h95_sq_share": 0.013907236332
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.8437,
+          "h95_sq_share": 0.54744063139
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.5438,
+          "h95_sq_share": 0.0013206133141
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.1627,
+          "h95_sq_share": 0.026529184172
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1359245351,
+          "h95_sq_share": 0.00019495823315
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6516,
+          "h95_sq_share": 0.11407431161
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3850046931,
+          "h95_sq_share": 0.015365153263
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.077,
+          "h95_sq_share": 0.09277587299
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.149405336,
+          "h95_sq_share": 0.00051993426625
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3286079316,
+          "h95_sq_share": 0.0039703897395
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.0347,
+          "h95_sq_share": 0.043687991239
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.0833,
+          "h95_sq_share": 0.14011386385
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "3",
+      "year": 2024,
+      "total": 20.500229848,
+      "h95_sum": 2.8627073961,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3426,
+          "h95_sq_share": 0.00010028519191
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.5078,
+          "h95_sq_share": 0.013835978597
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.7976,
+          "h95_sq_share": 0.54604583121
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.5268,
+          "h95_sq_share": 0.0012843307163
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.3588,
+          "h95_sq_share": 0.026979458082
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1573154189,
+          "h95_sq_share": 0.00021130002737
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.7099,
+          "h95_sq_share": 0.11562031898
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3720041876,
+          "h95_sq_share": 0.015118764794
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3.1037,
+          "h95_sq_share": 0.096554930925
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1480040249,
+          "h95_sq_share": 0.00046844139509
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.3306062166,
+          "h95_sq_share": 0.0041285268621
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.1021,
+          "h95_sq_share": 0.04388502643
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3.043,
+          "h95_sq_share": 0.1357668068
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "3",
+      "year": 2024,
+      "total": 17.0198536841,
+      "h95_sum": 2.3986781479,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.2757,
+          "h95_sq_share": 9.2290805341e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.0749,
+          "h95_sq_share": 0.013086120576
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 5.6772,
+          "h95_sq_share": 0.54568025453
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.4356,
+          "h95_sq_share": 0.0012511124157
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.0422,
+          "h95_sq_share": 0.031075166243
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1130212022,
+          "h95_sq_share": 0.00016016460711
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.5778,
+          "h95_sq_share": 0.10677573459
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3225233267,
+          "h95_sq_share": 0.016212008996
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2.5864,
+          "h95_sq_share": 0.095944208129
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1194036103,
+          "h95_sq_share": 0.00050892671295
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.2826055449,
+          "h95_sq_share": 0.0042821746235
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 0.9843,
+          "h95_sq_share": 0.052364589854
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2.5282,
+          "h95_sq_share": 0.13256724792
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "3",
+      "year": 2024,
+      "total": 18.8352359338,
+      "h95_sum": 2.632420569,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 0.3111,
+          "h95_sq_share": 9.7747380358e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2.298,
+          "h95_sq_share": 0.013772496382
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6.2069,
+          "h95_sq_share": 0.53741270169
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 0.486,
+          "h95_sq_share": 0.0012821319438
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 1.1768,
+          "h95_sq_share": 0.027053320626
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 0.1360226282,
+          "h95_sq_share": 0.0001903319323
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 0.6451,
+          "h95_sq_share": 0.11274940775
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 0.3433038893,
+          "h95_sq_share": 0.015215555069
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2.8717,
+          "h95_sq_share": 0.097683496435
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 0.1363037253,
+          "h95_sq_share": 0.00047361746568
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 0.303505691,
+          "h95_sq_share": 0.0041163564484
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1.1177,
+          "h95_sq_share": 0.053564031832
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2.8028,
+          "h95_sq_share": 0.13638880504
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2020,
+      "total": 20911.827,
+      "h95_sum": 306.8063703385,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 149.0836,
+          "h95_sq_share": 0.00018672795706
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5780.5028,
+          "h95_sq_share": 0.10321278301
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9575.5027,
+          "h95_sq_share": 0.79325590179
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 881.4661,
+          "h95_sq_share": 0.0084971202316
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 250.8571,
+          "h95_sq_share": 0.01497807237
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 89.5335,
+          "h95_sq_share": 0.00036836970072
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 267.7711,
+          "h95_sq_share": 0.0044984075464
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 131.2988,
+          "h95_sq_share": 0.0021566476045
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2058.2909,
+          "h95_sq_share": 0.042955849556
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 113.9612,
+          "h95_sq_share": 0.001130897586
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 107.4063,
+          "h95_sq_share": 0.00091995637101
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 472.3985,
+          "h95_sq_share": 0.016938832741
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1033.7544,
+          "h95_sq_share": 0.010900433533
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2020,
+      "total": 16943.3125,
+      "h95_sum": 259.5671660453,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 117.917,
+          "h95_sq_share": 0.00016320910018
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4629.673,
+          "h95_sq_share": 0.11225047606
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7742.139,
+          "h95_sq_share": 0.78014077961
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 713.0541,
+          "h95_sq_share": 0.0083377128003
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 191.3668,
+          "h95_sq_share": 0.016448331178
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 65.9304,
+          "h95_sq_share": 0.00028695918293
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 213.196,
+          "h95_sq_share": 0.0043622683885
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 114.3082,
+          "h95_sq_share": 0.0022700009428
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1683.7597,
+          "h95_sq_share": 0.042555637109
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 91.7755,
+          "h95_sq_share": 0.0012614532176
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 94.255,
+          "h95_sq_share": 0.00098952701978
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 428.2146,
+          "h95_sq_share": 0.019834829608
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 857.7232,
+          "h95_sq_share": 0.011098815784
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2020,
+      "total": 18934.6627,
+      "h95_sum": 277.302673771,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 133.2218,
+          "h95_sq_share": 0.0001825212797
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5225.5107,
+          "h95_sq_share": 0.10407318205
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8646.9846,
+          "h95_sq_share": 0.78778292455
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 797.0641,
+          "h95_sq_share": 0.0085693790639
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 213.8562,
+          "h95_sq_share": 0.01526343937
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 75.9199,
+          "h95_sq_share": 0.00033213440219
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 239.4138,
+          "h95_sq_share": 0.0045041339997
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 118.6974,
+          "h95_sq_share": 0.002052438145
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1869.4186,
+          "h95_sq_share": 0.043702887988
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 103.5032,
+          "h95_sq_share": 0.0011801860074
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 97.0486,
+          "h95_sq_share": 0.00091953118937
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 475.9604,
+          "h95_sq_share": 0.020451434099
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 938.0634,
+          "h95_sq_share": 0.010985807857
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2021,
+      "total": 21682.0536,
+      "h95_sum": 326.4061924655,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 174.8411,
+          "h95_sq_share": 0.0002262332086
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5745.4895,
+          "h95_sq_share": 0.089867929236
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9822.1808,
+          "h95_sq_share": 0.79773216235
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 848.4811,
+          "h95_sq_share": 0.0078183127671
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 276.2913,
+          "h95_sq_share": 0.020644172795
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 97.6404,
+          "h95_sq_share": 0.00035171336074
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 292.9208,
+          "h95_sq_share": 0.0041751508603
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 134.4608,
+          "h95_sq_share": 0.0017768913154
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2453.1406,
+          "h95_sq_share": 0.052258348039
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 126.8822,
+          "h95_sq_share": 0.00073280122381
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 122.3357,
+          "h95_sq_share": 0.00098695899694
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 430.8608,
+          "h95_sq_share": 0.012407410299
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1156.5285,
+          "h95_sq_share": 0.011021915552
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2021,
+      "total": 17564.4368,
+      "h95_sum": 276.0901614324,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 138.2685,
+          "h95_sq_share": 0.00019771048606
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4602.6525,
+          "h95_sq_share": 0.097694675243
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7939.1513,
+          "h95_sq_share": 0.78621045634
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 686.372,
+          "h95_sq_share": 0.0076994767845
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 209.9831,
+          "h95_sq_share": 0.022904362109
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 71.9945,
+          "h95_sq_share": 0.00027365918066
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 232.8921,
+          "h95_sq_share": 0.0039028695307
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 117.0328,
+          "h95_sq_share": 0.0018707642449
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2005.6097,
+          "h95_sq_share": 0.05173358406
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 102.4858,
+          "h95_sq_share": 0.00081069487099
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 107.3557,
+          "h95_sq_share": 0.0010620482061
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 390.5374,
+          "h95_sq_share": 0.014527480482
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 960.1014,
+          "h95_sq_share": 0.011112218465
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2021,
+      "total": 19630.2164,
+      "h95_sum": 295.1694940118,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 156.2539,
+          "h95_sq_share": 0.0002209314108
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5194.3902,
+          "h95_sq_share": 0.09070204292
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8870.6839,
+          "h95_sq_share": 0.79208075628
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 767.6223,
+          "h95_sq_share": 0.0078951231981
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 235.2007,
+          "h95_sq_share": 0.02123155776
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 82.8512,
+          "h95_sq_share": 0.0003157951968
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 261.8522,
+          "h95_sq_share": 0.0041416277201
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 122.3537,
+          "h95_sq_share": 0.0018576131356
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2229.9287,
+          "h95_sq_share": 0.053758724011
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 115.3236,
+          "h95_sq_share": 0.00076514850069
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 110.5525,
+          "h95_sq_share": 0.00098550738114
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 433.4991,
+          "h95_sq_share": 0.014927247958
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1049.7044,
+          "h95_sq_share": 0.011117924529
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2022,
+      "total": 21949.4238,
+      "h95_sum": 339.428836769,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 183.379,
+          "h95_sq_share": 0.00023829649146
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5714.0043,
+          "h95_sq_share": 0.079938987621
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9965.5557,
+          "h95_sq_share": 0.79237908911
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 820.4285,
+          "h95_sq_share": 0.0076280389805
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 287.8804,
+          "h95_sq_share": 0.024401268156
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 103.348,
+          "h95_sq_share": 0.00037256057551
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 318.5296,
+          "h95_sq_share": 0.0044529964576
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 141.7004,
+          "h95_sq_share": 0.0016787770318
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2566.5866,
+          "h95_sq_share": 0.064040225794
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 126.9784,
+          "h95_sq_share": 0.00069949265221
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 131.2055,
+          "h95_sq_share": 0.0010780536141
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 468.0148,
+          "h95_sq_share": 0.013063967116
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1121.8126,
+          "h95_sq_share": 0.010028246404
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2022,
+      "total": 17787.0351,
+      "h95_sum": 286.9966484618,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 145.015,
+          "h95_sq_share": 0.00020837558429
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4576.2355,
+          "h95_sq_share": 0.086725299094
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8055.6393,
+          "h95_sq_share": 0.78136047265
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 663.8343,
+          "h95_sq_share": 0.0075318685361
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 218.9946,
+          "h95_sq_share": 0.027324601747
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 76.1928,
+          "h95_sq_share": 0.00028955480587
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 253.2801,
+          "h95_sq_share": 0.0041450822066
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 123.3386,
+          "h95_sq_share": 0.0017688914988
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2101.982,
+          "h95_sq_share": 0.063259091004
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 102.5785,
+          "h95_sq_share": 0.00077484148598
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 115.1377,
+          "h95_sq_share": 0.0011609491187
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 423.4513,
+          "h95_sq_share": 0.015286424654
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 931.3554,
+          "h95_sq_share": 0.01016454761
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2022,
+      "total": 20172.7992,
+      "h95_sum": 309.8370346634,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 166.5101,
+          "h95_sq_share": 0.00023576911434
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5242.8273,
+          "h95_sq_share": 0.079619393935
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9133.319,
+          "h95_sq_share": 0.78719126081
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 753.4805,
+          "h95_sq_share": 0.0077095006383
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 248.8771,
+          "h95_sq_share": 0.024829714832
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 89.0657,
+          "h95_sq_share": 0.00033715599212
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 289.1756,
+          "h95_sq_share": 0.0044420658482
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 130.6975,
+          "h95_sq_share": 0.001729785956
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2368.7832,
+          "h95_sq_share": 0.066057323789
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 117.1119,
+          "h95_sq_share": 0.00071863662332
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 120.4667,
+          "h95_sq_share": 0.0010907996807
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 478.3291,
+          "h95_sq_share": 0.015883411402
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1034.1555,
+          "h95_sq_share": 0.010155181376
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2023,
+      "total": 22169.1679,
+      "h95_sum": 355.0652381346,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 182.5637,
+          "h95_sq_share": 0.00021499951902
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5710.3861,
+          "h95_sq_share": 0.063339317785
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 10131.6098,
+          "h95_sq_share": 0.80931403137
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 831.4061,
+          "h95_sq_share": 0.0080976025873
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 289.5754,
+          "h95_sq_share": 0.023740743883
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 104.2471,
+          "h95_sq_share": 0.00035226507019
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 321.9799,
+          "h95_sq_share": 0.0041713766264
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 142.3325,
+          "h95_sq_share": 0.0015695818325
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2616.5992,
+          "h95_sq_share": 0.065385211885
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 126.4928,
+          "h95_sq_share": 0.00060466695141
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 135.7697,
+          "h95_sq_share": 0.0010533622853
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 446.0006,
+          "h95_sq_share": 0.012684256759
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1130.205,
+          "h95_sq_share": 0.0094725834405
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2023,
+      "total": 17964.2976,
+      "h95_sum": 300.5737027251,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 144.3772,
+          "h95_sq_share": 0.00018758902805
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4569.1054,
+          "h95_sq_share": 0.067978880375
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8191.5689,
+          "h95_sq_share": 0.8004107143
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 673.0612,
+          "h95_sq_share": 0.0080791300342
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 220.3533,
+          "h95_sq_share": 0.026549681696
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 76.8436,
+          "h95_sq_share": 0.00027298826873
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 255.9812,
+          "h95_sq_share": 0.0038726180831
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 123.8834,
+          "h95_sq_share": 0.0016497679455
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2144.0057,
+          "h95_sq_share": 0.064768215994
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 102.1278,
+          "h95_sq_share": 0.00066737273631
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 119.1441,
+          "h95_sq_share": 0.001131675157
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 405.2872,
+          "h95_sq_share": 0.014862516137
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 938.5586,
+          "h95_sq_share": 0.0095688502487
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2023,
+      "total": 20372.4316,
+      "h95_sum": 323.9785778909,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 165.7719,
+          "h95_sq_share": 0.00021290057736
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5239.8597,
+          "h95_sq_share": 0.06318199662
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9285.1212,
+          "h95_sq_share": 0.80382466056
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 763.5681,
+          "h95_sq_share": 0.0081886490137
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 250.378,
+          "h95_sq_share": 0.024193204538
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 89.8357,
+          "h95_sq_share": 0.00031883258349
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 292.3039,
+          "h95_sq_share": 0.0041643494681
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 131.2826,
+          "h95_sq_share": 0.0016186647768
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2415.2572,
+          "h95_sq_share": 0.067593170415
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 116.6632,
+          "h95_sq_share": 0.00062171803636
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 124.6578,
+          "h95_sq_share": 0.0010666825704
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 455.7084,
+          "h95_sq_share": 0.015393662198
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1042.0239,
+          "h95_sq_share": 0.0096215086444
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000100",
+      "label": "1",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 4668.7507,
+      "h95_sum": 100.9139814718,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 29.3568,
+          "h95_sq_share": 6.9839806546e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 1534.3892,
+          "h95_sq_share": 0.15592762833
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 2160.6852,
+          "h95_sq_share": 0.75638322183
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 191.9454,
+          "h95_sq_share": 0.01232045038
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 74.471,
+          "h95_sq_share": 0.022925195656
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 24.7975,
+          "h95_sq_share": 0.00030778134646
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 49.1873,
+          "h95_sq_share": 0.0018135371925
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 28.9699,
+          "h95_sq_share": 0.0016977914258
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 405.6382,
+          "h95_sq_share": 0.039928360484
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 14.8169,
+          "h95_sq_share": 0.00052206460351
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 9.3384,
+          "h95_sq_share": 6.0763060967e-05
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 60.0578,
+          "h95_sq_share": 0.0045115636437
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 85.0971,
+          "h95_sq_share": 0.0035318022437
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000201",
+      "label": "2.01",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 3407.6394,
+      "h95_sum": 102.4219455135,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 27.9295,
+          "h95_sq_share": 6.1856583268e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 1036.8916,
+          "h95_sq_share": 0.17615981295
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 1355.3171,
+          "h95_sq_share": 0.70107805232
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 185.7481,
+          "h95_sq_share": 0.018391172936
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 112.264,
+          "h95_sq_share": 0.035096157931
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 30.6284,
+          "h95_sq_share": 0.00046774213359
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 56.3318,
+          "h95_sq_share": 0.0024042027531
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 33.294,
+          "h95_sq_share": 0.002301788434
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 404.4345,
+          "h95_sq_share": 0.050174670118
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 15.4943,
+          "h95_sq_share": 0.00073610227125
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 6.881,
+          "h95_sq_share": 2.9902430542e-05
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 55.4304,
+          "h95_sq_share": 0.0064466244605
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 86.9947,
+          "h95_sq_share": 0.006651914685
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000202",
+      "label": "2.02",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 2333.3244,
+      "h95_sum": 70.1317003826,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 19.1243,
+          "h95_sq_share": 6.1856583268e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 709.9941,
+          "h95_sq_share": 0.17615981295
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 928.0308,
+          "h95_sq_share": 0.70107805232
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 127.188,
+          "h95_sq_share": 0.018391172936
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 76.871,
+          "h95_sq_share": 0.035096157931
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 20.9724,
+          "h95_sq_share": 0.00046774213359
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 38.5722,
+          "h95_sq_share": 0.0024042027531
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 22.7974,
+          "h95_sq_share": 0.002301788434
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 276.9299,
+          "h95_sq_share": 0.050174670118
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 10.6099,
+          "h95_sq_share": 0.00073610227125
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 4.7111,
+          "h95_sq_share": 2.9902430542e-05
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 37.9553,
+          "h95_sq_share": 0.0064466244605
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 59.568,
+          "h95_sq_share": 0.006651914685
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000300",
+      "label": "3",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 11085.3887,
+      "h95_sum": 195.2747755143,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 81.5215,
+          "h95_sq_share": 0.000145375832
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3335.439,
+          "h95_sq_share": 0.088256262648
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 4994.9999,
+          "h95_sq_share": 0.80037968913
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 456.5693,
+          "h95_sq_share": 0.0093577830344
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 110.2013,
+          "h95_sq_share": 0.018156503217
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 41.4607,
+          "h95_sq_share": 0.0001989616682
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 105.3534,
+          "h95_sq_share": 0.0017877408041
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 53.7854,
+          "h95_sq_share": 0.0013268993999
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1239.017,
+          "h95_sq_share": 0.063211591733
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 46.6384,
+          "h95_sq_share": 0.00036444919487
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 31.1186,
+          "h95_sq_share": 0.00017050676317
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 213.6178,
+          "h95_sq_share": 0.011236152009
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 375.6664,
+          "h95_sq_share": 0.0054080845677
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000400",
+      "label": "4",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 17804.539,
+      "h95_sum": 324.7944217307,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 116.0555,
+          "h95_sq_share": 0.00010653155945
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5413.8012,
+          "h95_sq_share": 0.088870967343
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8121.4319,
+          "h95_sq_share": 0.80563954813
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 733.0722,
+          "h95_sq_share": 0.0096873295495
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 165.9737,
+          "h95_sq_share": 0.019695755745
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 63.3959,
+          "h95_sq_share": 0.00018652303766
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 173.5921,
+          "h95_sq_share": 0.001786112024
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 84.1168,
+          "h95_sq_share": 0.0011724570286
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1987.8531,
+          "h95_sq_share": 0.058918202835
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 70.773,
+          "h95_sq_share": 0.0003947658615
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 45.7311,
+          "h95_sq_share": 0.00014035319646
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 290.3825,
+          "h95_sq_share": 0.0084085600786
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 538.36,
+          "h95_sq_share": 0.0049928936084
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000500",
+      "label": "5",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 16350.2148,
+      "h95_sum": 287.9303490469,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 119.6988,
+          "h95_sq_share": 0.00014415979424
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4921.234,
+          "h95_sq_share": 0.088194811957
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7369.6174,
+          "h95_sq_share": 0.80049571995
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 670.5686,
+          "h95_sq_share": 0.0093159481605
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 161.8432,
+          "h95_sq_share": 0.018123981732
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 61.176,
+          "h95_sq_share": 0.00019911799415
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 154.7166,
+          "h95_sq_share": 0.0017774488166
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 79.0203,
+          "h95_sq_share": 0.0013244879586
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1828.1176,
+          "h95_sq_share": 0.063234075877
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 68.81,
+          "h95_sq_share": 0.00036409469212
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 45.9173,
+          "h95_sq_share": 0.00017075995735
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 315.1973,
+          "h95_sq_share": 0.01124698551
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 554.2977,
+          "h95_sq_share": 0.0054084076015
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000600",
+      "label": "6",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 18682.8648,
+      "h95_sum": 320.7548172566,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 125.7209,
+          "h95_sq_share": 0.00012814711378
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5419.1005,
+          "h95_sq_share": 0.080231551705
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8982.1032,
+          "h95_sq_share": 0.81979697153
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 735.1108,
+          "h95_sq_share": 0.0088632165189
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 170.551,
+          "h95_sq_share": 0.017376419908
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 64.0057,
+          "h95_sq_share": 0.00017794213268
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 162.6603,
+          "h95_sq_share": 0.0016004545647
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 83.2567,
+          "h95_sq_share": 0.0012101727313
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1909.035,
+          "h95_sq_share": 0.055057391952
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 73.431,
+          "h95_sq_share": 0.00046733950965
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 47.9935,
+          "h95_sq_share": 0.00015029244681
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 329.7862,
+          "h95_sq_share": 0.01001921341
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 580.11,
+          "h95_sq_share": 0.0049208864757
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000700",
+      "label": "7",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 9306.9939,
+      "h95_sum": 201.376713196,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 60.3113,
+          "h95_sq_share": 7.4391669421e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2911.8227,
+          "h95_sq_share": 0.15789547673
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 4157.8714,
+          "h95_sq_share": 0.73311078108
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 391.0779,
+          "h95_sq_share": 0.011611512889
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 138.0281,
+          "h95_sq_share": 0.033146965886
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 49.7675,
+          "h95_sq_share": 0.00029581630467
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 102.952,
+          "h95_sq_share": 0.0019616314216
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 62.2548,
+          "h95_sq_share": 0.0019816854434
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 933.9328,
+          "h95_sq_share": 0.045733809326
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 32.6193,
+          "h95_sq_share": 0.00062811256888
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 20.2507,
+          "h95_sq_share": 6.767623489e-05
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 159.7512,
+          "h95_sq_share": 0.0078459261432
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 286.3542,
+          "h95_sq_share": 0.0056462142985
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000800",
+      "label": "8",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 6873.4299,
+      "h95_sum": 138.151952409,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 39.4481,
+          "h95_sq_share": 6.7311022906e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2157.0771,
+          "h95_sq_share": 0.1488330134
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 3096.6503,
+          "h95_sq_share": 0.74597284311
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 291.257,
+          "h95_sq_share": 0.01199628585
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 90.2301,
+          "h95_sq_share": 0.029522139839
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 32.572,
+          "h95_sq_share": 0.00026382170025
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 77.7809,
+          "h95_sq_share": 0.0020673919807
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 43.0622,
+          "h95_sq_share": 0.001782943466
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 701.3229,
+          "h95_sq_share": 0.04601331033
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 23.0019,
+          "h95_sq_share": 0.00058584517484
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 19.6288,
+          "h95_sq_share": 0.00013943630797
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 107.1477,
+          "h95_sq_share": 0.0074520854847
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 194.2509,
+          "h95_sq_share": 0.005303572331
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109000900",
+      "label": "9",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 20963.9198,
+      "h95_sum": 355.540062179,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 172.6051,
+          "h95_sq_share": 0.0001961332495
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5462.7679,
+          "h95_sq_share": 0.072929945112
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9553.8927,
+          "h95_sq_share": 0.79511099888
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 799.0862,
+          "h95_sq_share": 0.0086912506251
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 288.7136,
+          "h95_sq_share": 0.027571483909
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 97.2975,
+          "h95_sq_share": 0.00032071314798
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 304.7921,
+          "h95_sq_share": 0.0037282955904
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 131.2869,
+          "h95_sq_share": 0.0016337135778
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2402.4657,
+          "h95_sq_share": 0.064616379995
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 119.8739,
+          "h95_sq_share": 0.00061809544313
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 129.4503,
+          "h95_sq_share": 0.0009298525898
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 465.9917,
+          "h95_sq_share": 0.014859084965
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1035.6962,
+          "h95_sq_share": 0.0087940529139
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 22035.5527,
+      "h95_sum": 360.3302622841,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 181.9997,
+          "h95_sq_share": 0.00021234463155
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5675.3768,
+          "h95_sq_share": 0.061931578092
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 10011.8562,
+          "h95_sq_share": 0.8033219638
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 826.9998,
+          "h95_sq_share": 0.0080084397847
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 308.6136,
+          "h95_sq_share": 0.024541897237
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 104.1036,
+          "h95_sq_share": 0.00034965021803
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 326.4385,
+          "h95_sq_share": 0.0041641194671
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 139.6942,
+          "h95_sq_share": 0.0015518283799
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2586.231,
+          "h95_sq_share": 0.069568394593
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 126.5,
+          "h95_sq_share": 0.00053714689043
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 141.8539,
+          "h95_sq_share": 0.0011014340098
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 489.2976,
+          "h95_sq_share": 0.015388722181
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1116.5878,
+          "h95_sq_share": 0.0093224807163
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001100",
+      "label": "11",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 27236.1754,
+      "h95_sum": 459.9485876441,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 196.6416,
+          "h95_sq_share": 0.00015295415965
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 7523.2701,
+          "h95_sq_share": 0.076554508957
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 12659.0623,
+          "h95_sq_share": 0.80545487463
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 1037.6459,
+          "h95_sq_share": 0.0085964116514
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 351.8691,
+          "h95_sq_share": 0.022976374535
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 117.158,
+          "h95_sq_share": 0.00027493106091
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 403.5819,
+          "h95_sq_share": 0.0038810723999
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 147.7513,
+          "h95_sq_share": 0.0013164363184
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3049.321,
+          "h95_sq_share": 0.061539618609
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 125.1039,
+          "h95_sq_share": 0.00049310901676
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 125.0825,
+          "h95_sq_share": 0.00057897414144
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 548.4118,
+          "h95_sq_share": 0.012363968964
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 951.276,
+          "h95_sq_share": 0.0058167655551
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001200",
+      "label": "12",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 8215.1798,
+      "h95_sum": 166.2202355199,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 43.4567,
+          "h95_sq_share": 5.6517284488e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2590.6539,
+          "h95_sq_share": 0.14951984741
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 3718.2484,
+          "h95_sq_share": 0.74530688071
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 348.9152,
+          "h95_sq_share": 0.011613876182
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 100.8493,
+          "h95_sq_share": 0.03049007255
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 38.6935,
+          "h95_sq_share": 0.00026636763373
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 93.5212,
+          "h95_sq_share": 0.0021123701261
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 51.9203,
+          "h95_sq_share": 0.0018597650174
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 842.2256,
+          "h95_sq_share": 0.046132638053
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 26.8847,
+          "h95_sq_share": 0.00058613553717
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 23.5601,
+          "h95_sq_share": 0.00013876953544
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 120.1331,
+          "h95_sq_share": 0.0067958409394
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 216.1178,
+          "h95_sq_share": 0.005120919023
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001301",
+      "label": "13.01",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 7683.8691,
+      "h95_sum": 166.2805792213,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 49.7945,
+          "h95_sq_share": 7.4374552457e-05
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 2403.999,
+          "h95_sq_share": 0.15778172654
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 3432.7347,
+          "h95_sq_share": 0.73268234066
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 323.1058,
+          "h95_sq_share": 0.011706382985
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 113.9566,
+          "h95_sq_share": 0.03321536191
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 41.0834,
+          "h95_sq_share": 0.00029529129448
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 85.0075,
+          "h95_sq_share": 0.0019720791978
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 51.3951,
+          "h95_sq_share": 0.0019802140561
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 771.5118,
+          "h95_sq_share": 0.046088819917
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 26.929,
+          "h95_sq_share": 0.00062761093912
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 16.7181,
+          "h95_sq_share": 6.7660869908e-05
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 131.5925,
+          "h95_sq_share": 0.0078498438883
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 236.0411,
+          "h95_sq_share": 0.0056582931966
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001302",
+      "label": "13.02",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 13809.2248,
+      "h95_sum": 227.8398458356,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 113.8624,
+          "h95_sq_share": 0.00020786405163
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3559.4438,
+          "h95_sq_share": 0.064317813139
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6274.2186,
+          "h95_sq_share": 0.80139268429
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 519.3271,
+          "h95_sq_share": 0.00817743184
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 193.0987,
+          "h95_sq_share": 0.024903754801
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 65.1129,
+          "h95_sq_share": 0.00034086010118
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 204.3395,
+          "h95_sq_share": 0.0041103980142
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 87.538,
+          "h95_sq_share": 0.001568476251
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1619.3539,
+          "h95_sq_share": 0.06892192545
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 79.2379,
+          "h95_sq_share": 0.00054338520647
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 88.7516,
+          "h95_sq_share": 0.0010780454955
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 306.3665,
+          "h95_sq_share": 0.015238313144
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 698.5739,
+          "h95_sq_share": 0.0091990482132
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001400",
+      "label": "14",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 14632.6062,
+      "h95_sum": 249.1001093544,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 118.6113,
+          "h95_sq_share": 0.00018866039434
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3737.494,
+          "h95_sq_share": 0.065759529777
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 6655.3888,
+          "h95_sq_share": 0.79655758205
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 540.3809,
+          "h95_sq_share": 0.0078182734221
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 190.5413,
+          "h95_sq_share": 0.026870046661
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 60.4984,
+          "h95_sq_share": 0.00025431599207
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 213.5806,
+          "h95_sq_share": 0.0039065933369
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 98.1681,
+          "h95_sq_share": 0.0016034466223
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 1729.6563,
+          "h95_sq_share": 0.06847518114
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 82.4137,
+          "h95_sq_share": 0.00058156988459
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 98.1114,
+          "h95_sq_share": 0.0011018623301
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 359.0715,
+          "h95_sq_share": 0.01766085766
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 748.6899,
+          "h95_sq_share": 0.0092220807343
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001500",
+      "label": "15",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 28844.2649,
+      "h95_sum": 471.6678385908,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 238.2354,
+          "h95_sq_share": 0.00021234463155
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 7428.9976,
+          "h95_sq_share": 0.061931578092
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 13105.3951,
+          "h95_sq_share": 0.8033219638
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 1082.5326,
+          "h95_sq_share": 0.0080084397847
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 403.9718,
+          "h95_sq_share": 0.024541897237
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 136.2707,
+          "h95_sq_share": 0.00034965021803
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 427.304,
+          "h95_sq_share": 0.0041641194671
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 182.8578,
+          "h95_sq_share": 0.0015518283799
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3385.3442,
+          "h95_sq_share": 0.069568394593
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 165.587,
+          "h95_sq_share": 0.00053714689043
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 185.6846,
+          "h95_sq_share": 0.0011014340098
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 640.4848,
+          "h95_sq_share": 0.015388722181
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1461.5993,
+          "h95_sq_share": 0.0093224807163
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 18059.1481,
+      "h95_sum": 307.4323118919,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 146.3868,
+          "h95_sq_share": 0.00018866039434
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4612.7094,
+          "h95_sq_share": 0.065759529777
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8213.8927,
+          "h95_sq_share": 0.79655758205
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 666.9227,
+          "h95_sq_share": 0.0078182734221
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 235.1604,
+          "h95_sq_share": 0.026870046661
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 74.6656,
+          "h95_sq_share": 0.00025431599207
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 263.595,
+          "h95_sq_share": 0.0039065933369
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 121.1565,
+          "h95_sq_share": 0.0016034466223
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2134.6923,
+          "h95_sq_share": 0.06847518114
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 101.7123,
+          "h95_sq_share": 0.00058156988459
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 121.0864,
+          "h95_sq_share": 0.0011018623301
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 443.1558,
+          "h95_sq_share": 0.01766085766
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 924.0122,
+          "h95_sq_share": 0.0092220807343
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001700",
+      "label": "17",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 23491.0599,
+      "h95_sum": 357.4217301996,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 202.8023,
+          "h95_sq_share": 0.00025452032698
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4697.6327,
+          "h95_sq_share": 0.045821911987
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9817.5631,
+          "h95_sq_share": 0.74546382403
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 815.0697,
+          "h95_sq_share": 0.0064669507495
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 327.6151,
+          "h95_sq_share": 0.019816595405
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 91.459,
+          "h95_sq_share": 0.0002515410791
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 296.6223,
+          "h95_sq_share": 0.0032435794942
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 171.1554,
+          "h95_sq_share": 0.0011311974629
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3369.3474,
+          "h95_sq_share": 0.062229011824
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 133.6819,
+          "h95_sq_share": 0.00041328619632
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 201.0662,
+          "h95_sq_share": 0.0021529433358
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1127.4575,
+          "h95_sq_share": 0.082816274805
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2239.5873,
+          "h95_sq_share": 0.029938363304
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001800",
+      "label": "18",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 28128.3081,
+      "h95_sum": 422.8772079364,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 238.7115,
+          "h95_sq_share": 0.00025192635461
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5508.2753,
+          "h95_sq_share": 0.044437369242
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 11543.2065,
+          "h95_sq_share": 0.72727380187
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 955.0147,
+          "h95_sq_share": 0.0062059264432
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 401.6461,
+          "h95_sq_share": 0.020021091645
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 109.3964,
+          "h95_sq_share": 0.000258329999
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 354.566,
+          "h95_sq_share": 0.0033142510591
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 210.1435,
+          "h95_sq_share": 0.0011654307869
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 4210.6856,
+          "h95_sq_share": 0.071504778658
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 159.6046,
+          "h95_sq_share": 0.00041763570484
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 246.7252,
+          "h95_sq_share": 0.0022917033596
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1389.7707,
+          "h95_sq_share": 0.089811086275
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2800.562,
+          "h95_sq_share": 0.033046668608
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001901",
+      "label": "19.01",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 19298.6499,
+      "h95_sum": 286.890401994,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 166.5278,
+          "h95_sq_share": 0.00026625175595
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3676.8239,
+          "h95_sq_share": 0.040790000031
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8096.2808,
+          "h95_sq_share": 0.72827028486
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 656.5404,
+          "h95_sq_share": 0.0063628402614
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 267.5194,
+          "h95_sq_share": 0.018065842753
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 69.5416,
+          "h95_sq_share": 0.00022745972781
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 231.8727,
+          "h95_sq_share": 0.0031467779133
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 140.1325,
+          "h95_sq_share": 0.0010775445772
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2797.7495,
+          "h95_sq_share": 0.073567245265
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 99.9385,
+          "h95_sq_share": 0.00037490045993
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 171.5762,
+          "h95_sq_share": 0.0024608471885
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 938.5893,
+          "h95_sq_share": 0.089503200753
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1985.5573,
+          "h95_sq_share": 0.035886804458
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109001902",
+      "label": "19.02",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 19290.0844,
+      "h95_sum": 289.3430529931,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 162.9912,
+          "h95_sq_share": 0.00025087549737
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 3761.0629,
+          "h95_sq_share": 0.044261268721
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 7881.7292,
+          "h95_sq_share": 0.72430502468
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 652.0849,
+          "h95_sq_share": 0.0061806629156
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 274.4235,
+          "h95_sq_share": 0.019989872899
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 74.1901,
+          "h95_sq_share": 0.00025380853182
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 240.1243,
+          "h95_sq_share": 0.0032582142234
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 143.961,
+          "h95_sq_share": 0.0011656588266
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2815.1565,
+          "h95_sq_share": 0.070490283284
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 106.1414,
+          "h95_sq_share": 0.00041494627754
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 184.1786,
+          "h95_sq_share": 0.0027879487675
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 948.9315,
+          "h95_sq_share": 0.089436904994
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 2045.1093,
+          "h95_sq_share": 0.03720453038
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 20254.3178,
+      "h95_sum": 328.9203693115,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 165.259,
+          "h95_sq_share": 0.0002100903965
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5207.7757,
+          "h95_sq_share": 0.061732299339
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9175.7109,
+          "h95_sq_share": 0.79709735866
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 759.8406,
+          "h95_sq_share": 0.0080999032155
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 266.707,
+          "h95_sq_share": 0.024923164583
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 89.7042,
+          "h95_sq_share": 0.0003160948755
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 296.3486,
+          "h95_sq_share": 0.0041537658086
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 128.8409,
+          "h95_sq_share": 0.0015989077143
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2387.2399,
+          "h95_sq_share": 0.07193633725
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 116.6676,
+          "h95_sq_share": 0.00055175676445
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 130.244,
+          "h95_sq_share": 0.0011144285532
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 500.3673,
+          "h95_sq_share": 0.018788603469
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1029.6121,
+          "h95_sq_share": 0.0094772893719
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002100",
+      "label": "21",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 22473.1193,
+      "h95_sum": 349.7347277958,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 195.1336,
+          "h95_sq_share": 0.00025372872038
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 5067.4145,
+          "h95_sq_share": 0.059808392499
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 9454.016,
+          "h95_sq_share": 0.76059988278
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 844.0076,
+          "h95_sq_share": 0.0077910971847
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 291.3763,
+          "h95_sq_share": 0.024872480668
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 91.8358,
+          "h95_sq_share": 0.00027286589688
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 311.7994,
+          "h95_sq_share": 0.0039821521
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 171.7392,
+          "h95_sq_share": 0.0015806943191
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 3091.2731,
+          "h95_sq_share": 0.070994161056
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 139.3463,
+          "h95_sq_share": 0.00053848833365
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 171.3758,
+          "h95_sq_share": 0.0015676255938
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 816.0853,
+          "h95_sq_share": 0.045807721847
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1827.7164,
+          "h95_sq_share": 0.021930709001
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002200",
+      "label": "22",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 20337.907,
+      "h95_sum": 316.5057750361,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 176.5936,
+          "h95_sq_share": 0.00025372872038
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 4585.9498,
+          "h95_sq_share": 0.059808392499
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 8555.7722,
+          "h95_sq_share": 0.76059988278
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 763.8166,
+          "h95_sq_share": 0.0077910971847
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 263.6924,
+          "h95_sq_share": 0.024872480668
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 83.1102,
+          "h95_sq_share": 0.00027286589688
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 282.1749,
+          "h95_sq_share": 0.0039821521
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 155.422,
+          "h95_sq_share": 0.0015806943191
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 2797.5657,
+          "h95_sq_share": 0.070994161056
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 126.1066,
+          "h95_sq_share": 0.00053848833365
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 155.0932,
+          "h95_sq_share": 0.0015676255938
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 738.5479,
+          "h95_sq_share": 0.045807721847
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 1654.0619,
+          "h95_sq_share": 0.021930709001
+        }
+      ]
+    },
+    {
+      "tract_geoid": "36109002300",
+      "label": "23",
+      "pollutant": "98",
+      "year": 2024,
+      "total": 32426.8717,
+      "h95_sum": 493.0363673851,
+      "n_rows": 559,
+      "by_sourcetype": [
+        {
+          "sourcetype": "11",
+          "name": "Motorcycle",
+          "total": 279.9871,
+          "h95_sq_share": 0.0002549533584
+        },
+        {
+          "sourcetype": "21",
+          "name": "Passenger Car",
+          "total": 6484.4731,
+          "h95_sq_share": 0.045723116619
+        },
+        {
+          "sourcetype": "31",
+          "name": "Passenger Truck",
+          "total": 13551.8025,
+          "h95_sq_share": 0.74547110544
+        },
+        {
+          "sourcetype": "32",
+          "name": "Light Commercial Truck",
+          "total": 1124.4632,
+          "h95_sq_share": 0.0063937247212
+        },
+        {
+          "sourcetype": "41",
+          "name": "Intercity Bus",
+          "total": 452.2571,
+          "h95_sq_share": 0.019772256985
+        },
+        {
+          "sourcetype": "42",
+          "name": "Transit Bus",
+          "total": 126.2619,
+          "h95_sq_share": 0.00025182340343
+        },
+        {
+          "sourcetype": "43",
+          "name": "School Bus",
+          "total": 409.4882,
+          "h95_sq_share": 0.0032461793058
+        },
+        {
+          "sourcetype": "51",
+          "name": "Refuse Truck",
+          "total": 236.2495,
+          "h95_sq_share": 0.0011295319806
+        },
+        {
+          "sourcetype": "52",
+          "name": "Single Unit Short-haul Truck",
+          "total": 4651.342,
+          "h95_sq_share": 0.062260436285
+        },
+        {
+          "sourcetype": "53",
+          "name": "Single Unit Long-haul Truck",
+          "total": 184.5335,
+          "h95_sq_share": 0.00041222825413
+        },
+        {
+          "sourcetype": "54",
+          "name": "Motor Home",
+          "total": 277.5912,
+          "h95_sq_share": 0.0021566310868
+        },
+        {
+          "sourcetype": "61",
+          "name": "Combination Short-haul Truck",
+          "total": 1556.5294,
+          "h95_sq_share": 0.082948888242
+        },
+        {
+          "sourcetype": "62",
+          "name": "Combination Long-haul Truck",
+          "total": 3091.893,
+          "h95_sq_share": 0.029979124318
+        }
+      ]
+    }
+  ],
+  "county": [
+    {
+      "pollutant": "98",
+      "year": 2020,
+      "total": 417779.337754,
+      "source": "stored",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "98",
+      "year": 2021,
+      "total": 433245.3786,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "98",
+      "year": 2022,
+      "total": 436704.999956,
+      "source": "stored",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "98",
+      "year": 2023,
+      "total": 440961.284579,
+      "source": "stored",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "98",
+      "year": 2024,
+      "total": 437693.407,
+      "source": "live",
+      "tract_sum": 437693.4045,
+      "ratio_tract_sum_to_county": 0.99999999429
+    },
+    {
+      "pollutant": "3",
+      "year": 2020,
+      "total": 529.8796,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "3",
+      "year": 2021,
+      "total": 522.2694,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "3",
+      "year": 2022,
+      "total": 485.7537,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "3",
+      "year": 2023,
+      "total": 456.3915,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "3",
+      "year": 2024,
+      "total": 423.9223,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "110",
+      "year": 2020,
+      "total": 13.6421,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "110",
+      "year": 2021,
+      "total": 13.6777,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "110",
+      "year": 2022,
+      "total": 12.8193,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "110",
+      "year": 2023,
+      "total": 11.9468,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    },
+    {
+      "pollutant": "110",
+      "year": 2024,
+      "total": 11.1349,
+      "source": "live",
+      "tract_sum": null,
+      "ratio_tract_sum_to_county": null
+    }
+  ],
+  "scenario": [
+    {
+      "tract_geoid": "36109001600",
+      "label": "16",
+      "pollutant": "98",
+      "year": 2024,
+      "vmt_before": 36403333.009700537,
+      "vmt_after": 32762999.708730482,
+      "base_total": 18059.1492629023,
+      "scen_total": 16388.4136146683,
+      "delta_total": -1670.735648234,
+      "h95_delta_sum": 21.8612295748,
+      "pct_change": -0.092514637534
+    },
+    {
+      "tract_geoid": "36109001000",
+      "label": "10",
+      "pollutant": "98",
+      "year": 2024,
+      "vmt_before": 44878105.761959694,
+      "vmt_after": 40390295.185763724,
+      "base_total": 22035.5529117567,
+      "scen_total": 19982.7819957389,
+      "delta_total": -2052.7709160178,
+      "h95_delta_sum": 26.7855834377,
+      "pct_change": -0.093157222977
+    },
+    {
+      "tract_geoid": "36109002000",
+      "label": "20",
+      "pollutant": "98",
+      "year": 2024,
+      "vmt_before": 41228451.921457224,
+      "vmt_after": 37105606.729311503,
+      "base_total": 20254.3180130063,
+      "scen_total": 18365.7216530526,
+      "delta_total": -1888.5963599537,
+      "h95_delta_sum": 24.6645680957,
+      "pct_change": -0.093244134843
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "16",
+      "b": "10",
+      "pollutant": "98",
+      "year": 2024,
+      "delta_total": 3976.4036488544,
+      "h95_delta_sum": 55.4192234761,
+      "ratio": 71.7513418529
+    },
+    {
+      "a": "16",
+      "b": "20",
+      "pollutant": "98",
+      "year": 2024,
+      "delta_total": 2195.168750104,
+      "h95_delta_sum": 28.239518997,
+      "ratio": 77.7339284829
+    },
+    {
+      "a": "10",
+      "b": "20",
+      "pollutant": "98",
+      "year": 2024,
+      "delta_total": -1781.2348987504,
+      "h95_delta_sum": 32.0959648178,
+      "ratio": 55.4971601215
+    }
+  ],
+  "derived": {
+    "pct_vs_ref": {
+      "10": 22.018782824,
+      "20": 12.1554443645
+    },
+    "trend_pct": {
+      "98": {
+        "16": 6.585699225,
+        "10": 5.3736371289,
+        "20": 6.9695199799
+      },
+      "3": {
+        "16": -18.8593447962,
+        "10": -19.5465169137,
+        "20": -18.4089979319
+      },
+      "110": {
+        "16": -16.0831775606,
+        "10": -16.800397098,
+        "20": -15.7648670877
+      }
+    },
+    "rank_co2e": ["10", "20", "16"]
+  },
+  "checks": {
+    "adds_up_vmt": true,
+    "adds_up_vehicles": true,
+    "h95_rss_matches": true,
+    "roles_rank_ok": false,
+    "offnetwork_included": true,
+    "scenario_base_matches_batch": true,
+    "tract_sum_vs_county": [
+      {
+        "pollutant": "98",
+        "year": 2024,
+        "ratio": 0.99999999429
+      }
+    ]
+  }
+}

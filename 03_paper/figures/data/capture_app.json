@@ -1,0 +1,546 @@
+{
+  "calculator": {
+    "png": "assets/app_calculator.png",
+    "url": "https://movesai.org/#/scenarios?tab=calculator",
+    "base_url": "https://movesai.org/",
+    "http_status": 200,
+    "http_date_utc": "Tue, 15 Dec 2026 22:12:50 GMT",
+    "viewport": {
+      "width": 800,
+      "height": 1400
+    },
+    "css_zoom": 1.15,
+    "layout_width_css": 695.7,
+    "deviceScaleFactor": 3,
+    "layout": "desktop layout (phone layout starts below 768 px); viewport width 800 kept, CSS zoom on html",
+    "selectors_chosen": {
+      "pollutant": "CO₂e · CO₂ Equivalent (98)",
+      "year": "2026",
+      "scope": "STATE\nNY\n▾\nCOUNTY\nTompkins County, NY\n▾\n1 county/ies selected",
+      "dimension_filters": [
+        "SOURCE TYPE: — all —",
+        "FUEL TYPE: — all —",
+        "REG CLASS: — all —",
+        "ROAD TYPE: — all —"
+      ],
+      "display_expr": "CO₂ Equivalent (98) · 2026 · 1 county · NY",
+      "readout": "411.24K",
+      "unit": "411,236 US tons · 266 ms",
+      "cards": [
+        "Query · 1 county · NY1 counties266 ms2026CO₂eby overallPer-county mean ≈ 411,236 US tons",
+        "EMISSIONS · POLLUTANT 98 411.24K 411,236 US tons · CO₂e total",
+        "VEHICLES 84.58K 84,577 registered vehicles in scope",
+        "VEHICLE-MILES TRAVELED 869.65M 869,650,136 miles · avg 10,282 mi/vehicle"
+      ]
+    },
+    "crop_box_css": {
+      "x": 26,
+      "y": 77,
+      "width": 748,
+      "height": 466
+    },
+    "png_expected_px": [
+      2244,
+      1398
+    ],
+    "text_check": {
+      "appliedZoom": 1.15,
+      "smallest": [
+        {
+          "text": "Dimension filters",
+          "cls": "mono-lbl",
+          "px": 12.07
+        },
+        {
+          "text": "Source type",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Fuel type",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Reg class",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Road type",
+          "cls": "SPAN",
+          "px": 12.07
+        }
+      ],
+      "nTextItems": 33,
+      "captured_css_width": 748,
+      "print_width_pt": 468,
+      "smallest_px": 12.07,
+      "smallest_pt": 7.55,
+      "pass_7pt": true
+    },
+    "css_overrides": "chrome hidden; pollutant, year and county selectors hidden (the result card names them); breakdown table hidden; four dimension filters in one row; three result cards (emissions, vehicles, VMT) in one row; query card hidden",
+    "boxes_px": {
+      "county_total_card": {
+        "left": 27.88,
+        "top": 28.61,
+        "right": 720.13,
+        "bottom": 154.05
+      },
+      "vehicle_filters_row": {
+        "left": 27.88,
+        "top": 200.89,
+        "right": 720.13,
+        "bottom": 264.84
+      },
+      "result_cards": [
+        {
+          "eyebrow": "Emissions · pollutant 98",
+          "left": 6.19,
+          "top": 311.81,
+          "right": 245.27,
+          "bottom": 460.11
+        },
+        {
+          "eyebrow": "Vehicles",
+          "left": 254.45,
+          "top": 311.81,
+          "right": 493.53,
+          "bottom": 460.11
+        },
+        {
+          "eyebrow": "Vehicle-miles traveled",
+          "left": 502.72,
+          "top": 311.81,
+          "right": 741.8,
+          "bottom": 460.11
+        }
+      ]
+    }
+  },
+  "timeseries": {
+    "png": "assets/app_timeseries.png",
+    "url": "https://movesai.org/#/scenarios?tab=timeseries",
+    "base_url": "https://movesai.org/",
+    "http_status": 200,
+    "http_date_utc": "Tue, 15 Dec 2026 22:12:59 GMT",
+    "viewport": {
+      "width": 800,
+      "height": 1400
+    },
+    "css_zoom": 1.15,
+    "layout_width_css": 695.7,
+    "deviceScaleFactor": 3,
+    "layout": "desktop layout (phone layout starts below 768 px); viewport width 800 kept, CSS zoom on html",
+    "selectors_chosen": {
+      "condition": {
+        "Source type": "Passenger Car (21)",
+        "Fuel type": "Gasoline (1)",
+        "Reg class": "— all —",
+        "Road type": "— all —",
+        "Target": "Vehicles (proportional VMT)",
+        "Direction": "decrease by %",
+        "Value": "15",
+        "In effect from": "2026",
+        "In effect through": "2030"
+      },
+      "scope": "StateNY▾CountyTompkins County, NY▾1 county/ies selected",
+      "pollutant_select_first": "CO₂e · CO₂ Equivalent (98)"
+    },
+    "crop_box_css": {
+      "x": 26,
+      "y": 77,
+      "width": 748,
+      "height": 627
+    },
+    "png_expected_px": [
+      2244,
+      1881
+    ],
+    "text_check": {
+      "appliedZoom": 1.15,
+      "smallest": [
+        {
+          "text": "Source type",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Fuel type",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Reg class",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Road type",
+          "cls": "SPAN",
+          "px": 12.07
+        },
+        {
+          "text": "Target",
+          "cls": "SPAN",
+          "px": 12.07
+        }
+      ],
+      "nTextItems": 29,
+      "captured_css_width": 748,
+      "print_width_pt": 468,
+      "smallest_px": 12.07,
+      "smallest_pt": 7.55,
+      "pass_7pt": true
+    },
+    "css_overrides": "chrome hidden; query and scope cards hidden; condition row kept; KPI cards under the chart hidden; condition fields in 3 columns; gap between condition card and chart trimmed, condition card padding trimmed, chart container 250 px tall (TS_TRIM_CSS)",
+    "source_type_selected": "Passenger Car (21)",
+    "series": {
+      "unit": "US tons CO2e, Tompkins County NY, all vehicles (plotted totals)",
+      "selected_condition": {
+        "Source type": "Passenger Car (21)",
+        "Fuel type": "Gasoline (1)",
+        "Reg class": "— all —",
+        "Road type": "— all —",
+        "Target": "Vehicles (proportional VMT)",
+        "Direction": "decrease by %",
+        "Value": "15",
+        "In effect from": "2026",
+        "In effect through": "2030"
+      },
+      "source_type_code": "21",
+      "fuel_type_code": "1",
+      "api_paths": [
+        "/ml/emissions/baseline",
+        "/ml/predict/batch"
+      ],
+      "n_api_calls": 10,
+      "scenario_rule_check": "scenario = baseline total - baseline of selected rows + model output for the selected rows",
+      "by_year": [
+        {
+          "year": 2026,
+          "baseline_total_us_tons": 411235.8140000003,
+          "baseline_rows": 559,
+          "baseline_selected_rows_us_tons": 101171.6751,
+          "baseline_selected_rows_n": 5,
+          "baseline_selected_vmt": 288441949.4655,
+          "scenario_model_rows_us_tons": 85995.9239,
+          "scenario_model_rows_n": 5,
+          "scenario_model_vmt": 245175657.04567498,
+          "scenario_total_us_tons": 396060.0628000003
+        },
+        {
+          "year": 2027,
+          "baseline_total_us_tons": 402609.61630000046,
+          "baseline_rows": 559,
+          "baseline_selected_rows_us_tons": 99458.9236,
+          "baseline_selected_rows_n": 5,
+          "baseline_selected_vmt": 290292632.1231,
+          "scenario_model_rows_us_tons": 84540.08499999999,
+          "scenario_model_rows_n": 5,
+          "scenario_model_vmt": 246748737.304635,
+          "scenario_total_us_tons": 387690.77770000044
+        },
+        {
+          "year": 2028,
+          "baseline_total_us_tons": 397485.70050000004,
+          "baseline_rows": 559,
+          "baseline_selected_rows_us_tons": 97156.6002,
+          "baseline_selected_rows_n": 5,
+          "baseline_selected_vmt": 291596811.1107,
+          "scenario_model_rows_us_tons": 82583.11020000001,
+          "scenario_model_rows_n": 5,
+          "scenario_model_vmt": 247857289.444095,
+          "scenario_total_us_tons": 382912.21050000004
+        },
+        {
+          "year": 2029,
+          "baseline_total_us_tons": 370507.36710000015,
+          "baseline_rows": 559,
+          "baseline_selected_rows_us_tons": 91174.6223,
+          "baseline_selected_rows_n": 5,
+          "baseline_selected_vmt": 282715986.3966,
+          "scenario_model_rows_us_tons": 77498.429,
+          "scenario_model_rows_n": 5,
+          "scenario_model_vmt": 240308588.43711,
+          "scenario_total_us_tons": 356831.17380000016
+        },
+        {
+          "year": 2030,
+          "baseline_total_us_tons": 362276.00480000034,
+          "baseline_rows": 559,
+          "baseline_selected_rows_us_tons": 87811.7759,
+          "baseline_selected_rows_n": 5,
+          "baseline_selected_vmt": 278349151.8236,
+          "scenario_model_rows_us_tons": 74640.0095,
+          "scenario_model_rows_n": 5,
+          "scenario_model_vmt": 236596779.05006,
+          "scenario_total_us_tons": 349104.2384000003
+        }
+      ],
+      "y_axis_scale": "logarithmic (tick spacing in pixels is equal for equal ratios); calibrated on the five fetched baseline totals",
+      "y_axis_domain_from_pixels": {
+        "min": 332094.2,
+        "max": 436240.4,
+        "calibration_residuals_us_tons": [
+          0.04,
+          -0.15,
+          0.07,
+          0.16,
+          -0.12
+        ]
+      },
+      "pixel_read": [
+        {
+          "year": 2025,
+          "baseline": 414964.7,
+          "scenario": 414964.7
+        },
+        {
+          "year": 2026,
+          "baseline": 411235.9,
+          "scenario": 396060
+        },
+        {
+          "year": 2027,
+          "baseline": 402609.5,
+          "scenario": 387691
+        },
+        {
+          "year": 2028,
+          "baseline": 397485.8,
+          "scenario": 382912.2
+        },
+        {
+          "year": 2029,
+          "baseline": 370507.5,
+          "scenario": 356831.2
+        },
+        {
+          "year": 2030,
+          "baseline": 362275.9,
+          "scenario": 349104
+        }
+      ]
+    },
+    "chart_px": {
+      "plot_px": {
+        "left": 80.79,
+        "top": 337.57,
+        "right": 713.28,
+        "bottom": 562.96,
+        "svg_box": [
+          64,
+          12,
+          550,
+          196
+        ],
+        "svg_scale": 1.15
+      },
+      "curves": {
+        "Baseline": {
+          "stroke": "var(--cat-blue, #648FFF)",
+          "svg_pts": [
+            [
+              64,
+              47.927
+            ],
+            [
+              174,
+              54.413
+            ],
+            [
+              284,
+              69.646
+            ],
+            [
+              394,
+              78.849
+            ],
+            [
+              504,
+              129.352
+            ],
+            [
+              614,
+              145.496
+            ]
+          ],
+          "px": [
+            [
+              80.79,
+              378.88
+            ],
+            [
+              207.28,
+              386.34
+            ],
+            [
+              333.78,
+              403.86
+            ],
+            [
+              460.28,
+              414.44
+            ],
+            [
+              586.78,
+              472.52
+            ],
+            [
+              713.28,
+              491.08
+            ]
+          ]
+        },
+        "Scenario": {
+          "stroke": "var(--cat-orange, #FE6100)",
+          "svg_pts": [
+            [
+              64,
+              47.927
+            ],
+            [
+              174,
+              81.431
+            ],
+            [
+              284,
+              96.777
+            ],
+            [
+              394,
+              105.689
+            ],
+            [
+              504,
+              156.377
+            ],
+            [
+              614,
+              172.108
+            ]
+          ],
+          "px": [
+            [
+              80.79,
+              378.88
+            ],
+            [
+              207.28,
+              417.41
+            ],
+            [
+              333.78,
+              435.06
+            ],
+            [
+              460.28,
+              445.31
+            ],
+            [
+              586.78,
+              503.6
+            ],
+            [
+              713.28,
+              521.69
+            ]
+          ]
+        }
+      },
+      "yticks": [
+        {
+          "label": "332K",
+          "left_px": 43.77,
+          "right_px": 71.62,
+          "cy_px": 562.95,
+          "cx_px": 57.7
+        },
+        {
+          "label": "356K",
+          "left_px": 43.77,
+          "right_px": 71.62,
+          "cy_px": 505.12,
+          "cx_px": 57.7
+        },
+        {
+          "label": "382K",
+          "left_px": 43.77,
+          "right_px": 71.62,
+          "cy_px": 447.29,
+          "cx_px": 57.7
+        },
+        {
+          "label": "410K",
+          "left_px": 42.77,
+          "right_px": 71.62,
+          "cy_px": 389.46,
+          "cx_px": 57.2
+        },
+        {
+          "label": "436K",
+          "left_px": 42.77,
+          "right_px": 71.62,
+          "cy_px": 337.56,
+          "cx_px": 57.2
+        }
+      ],
+      "xticks": [
+        {
+          "label": "2025",
+          "left_px": 66.88,
+          "right_px": 94.73,
+          "cy_px": 576.65,
+          "cx_px": 80.8
+        },
+        {
+          "label": "2026",
+          "left_px": 193.38,
+          "right_px": 221.23,
+          "cy_px": 576.65,
+          "cx_px": 207.3
+        },
+        {
+          "label": "2027",
+          "left_px": 319.88,
+          "right_px": 347.72,
+          "cy_px": 576.65,
+          "cx_px": 333.8
+        },
+        {
+          "label": "2028",
+          "left_px": 446.37,
+          "right_px": 474.22,
+          "cy_px": 576.65,
+          "cx_px": 460.3
+        },
+        {
+          "label": "2029",
+          "left_px": 572.87,
+          "right_px": 600.72,
+          "cy_px": 576.65,
+          "cx_px": 586.8
+        },
+        {
+          "label": "2030",
+          "left_px": 699.37,
+          "right_px": 727.22,
+          "cy_px": 576.65,
+          "cx_px": 713.29
+        }
+      ],
+      "grid_y_px": [
+        562.96,
+        505.13,
+        447.3,
+        389.47,
+        337.57
+      ],
+      "clip_css": {
+        "width": 748,
+        "height": 627
+      }
+    }
+  }
+}

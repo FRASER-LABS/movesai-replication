@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figure 5 app</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  #fig { width: 1680px; padding: 2px; }
+  .panel { position: relative; }
+  .panel + .panel { margin-top: 40px; }
+  .panel .panel-letter { position: absolute; left: 10px; top: 10px; z-index: 2; margin: 0;
+                         width: 56px; height: 56px; font-size: 36px; }
+  .frame { border: var(--card-border) solid var(--line-ink); border-radius: var(--card-radius);
+           overflow: hidden; background: var(--paper); }
+  .frame img { display: block; width: 100%; height: auto; }
+  #pa .frame { padding-bottom: 92px; }   /* band under the result cards for the bracket note */
+  .panel > svg.ov { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 1; }
+  svg.ov text { font-family: var(--font-sans); font-size: 42px; font-weight: 600; fill: var(--ink); }
+  svg.ov text.halo { stroke: var(--paper); stroke-width: 10px; stroke-linejoin: round; paint-order: stroke; }
+  svg.ov text.on-dark { fill: var(--paper); }
+</style>
+</head>
+<body>
+<div id="fig">
+  <div class="panel" id="pa">
+    <span class="panel-letter">a</span>
+    <div class="frame"><img id="img-calc" alt=""></div>
+  </div>
+  <div class="panel" id="pb">
+    <span class="panel-letter">b</span>
+    <div class="frame"><img id="img-ts" alt=""></div>
+  </div>
+</div>
+<script>
+(function () {
+  /* The two captures (and the plotted series the app fetched) are recorded in FIGDATA.cap,
+     written by figures/capture/capture_app.mjs. Paths there are relative to figures/.
+     Every number in an annotation is computed from FIGDATA.cap.timeseries.series; every
+     pixel position from the recorded boxes (chart_px, boxes_px). */
+  var NS = 'http://www.w3.org/2000/svg';
+  var cap = (window.FIGDATA && window.FIGDATA.cap) || {};
+  var CAL = cap.calculator || {}, TS = cap.timeseries || {};
+  var pending = 0;
+  function loaded() { if (--pending === 0) build(); }
+  [['img-calc', CAL], ['img-ts', TS]].forEach(function (p) {
+    var img = document.getElementById(p[0]);
+    if (!p[1].png) return;
+    pending++; img.onload = function () { crop(); loaded(); }; img.onerror = loaded; img.src = '../' + p[1].png;
+  });
+  if (pending === 0) build();
+
+  /* Panel b shows the chart card only: the frame starts a fixed margin above the recorded plot
+     svg box (the condition controls above it are restated by the scenario label). */
+  function crop() {
+    if (!TS.chart_px) return;
+    var img = document.getElementById('img-ts'), ch = TS.chart_px;
+    var top = ch.plot_px.top - ch.plot_px.svg_box[1] * ch.plot_px.svg_scale - 26;   // CSS px of the recorded crop
+    var k = img.getBoundingClientRect().width / TS.crop_box_css.width;
+    var bottom = Math.max.apply(null, ch.xticks.map(function (t) { return t.cy_px; })) + 18;   // just under the year labels
+    img.style.marginTop = (-top * k) + 'px';
+    img.style.marginBottom = (-(TS.crop_box_css.height - bottom) * k) + 'px';
+  }
+  function el(tag, a, parent) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(a || {}).forEach(function (k) { e.setAttribute(k, a[k]); });
+    if (parent) parent.appendChild(e); return e;
+  }
+  function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+
+  function Panel(id, cw) {
+    var panel = document.getElementById(id), img = panel.querySelector('img');
+    var pr = panel.getBoundingClientRect(), ir = img.getBoundingClientRect();
+    var S = ir.width / cw;                     // figure px per recorded CSS px
+    var ox = ir.left - pr.left, oy = ir.top - pr.top;
+    var svg = el('svg', { 'class': 'ov', width: pr.width, height: pr.height, viewBox: '0 0 ' + pr.width + ' ' + pr.height });
+    panel.appendChild(svg);
+    var P = { svg: svg, S: S, W: pr.width, left: ox, top: oy, right: ox + ir.width, bottom: oy + ir.height,
+      X: function (x) { return ox + x * S; }, Y: function (y) { return oy + y * S; } };
+    P.lh = 50;
+    P.text = function (lines, x, cy, o) {          // lines centred vertically on cy
+      o = o || {}; var lh = P.lh, t = el('text', { x: x, 'text-anchor': o.anchor || 'start' }, svg);
+      if (o.size) t.style.fontSize = o.size + 'px';
+      if (o.cls) t.setAttribute('class', o.cls);
+      if (o.halo) t.setAttribute('class', 'halo');
+      lines.forEach(function (ln, i) {
+        var s = el('tspan', { x: x, y: cy + (i - (lines.length - 1) / 2) * lh, 'dominant-baseline': 'central' }, t); s.textContent = ln;
+      });
+      if (o.halo) { var t2 = t.cloneNode(true); t2.removeAttribute('class'); svg.appendChild(t2); return t2; }
+      return t;
+    };
+    P.fit = function (lines, x, cy, o, maxW) {     // one line; step the size down (floor 36 px) until it fits maxW
+      for (var sz = 42; sz >= 36; sz -= 1) {
+        o.size = sz; var t = P.text(lines, x, cy, o);
+        if (t.getComputedTextLength() <= maxW || sz === 36) return t;
+        svg.removeChild(t); if (o.halo) svg.removeChild(svg.lastChild);
+      }
+    };
+    P.wrap = function (str, maxW) {
+      var probe = el('text', { x: 0, y: 0, visibility: 'hidden' }, svg), out = [], cur = '';
+      str.split(' ').forEach(function (w) {
+        var tryS = cur ? cur + ' ' + w : w; probe.textContent = tryS;
+        if (cur && probe.getComputedTextLength() > maxW) { out.push(cur); cur = w; } else cur = tryS;
+      });
+      if (cur) out.push(cur); svg.removeChild(probe); return out;
+    };
+    P.leader = function (pts, dot) {               // thin ink leader with a white halo; dot at the target end
+      var s = pts.map(function (p) { return p[0] + ',' + p[1]; }).join(' ');
+      el('polyline', { points: s, fill: 'none', stroke: 'var(--paper)', 'stroke-width': 7, 'stroke-linejoin': 'round' }, svg);
+      el('polyline', { points: s, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2.5, 'stroke-linejoin': 'round' }, svg);
+      if (dot !== false) { var q = pts[pts.length - 1]; el('circle', { cx: q[0], cy: q[1], r: 8, fill: 'var(--ink)', stroke: 'var(--paper)', 'stroke-width': 3 }, svg); }
+    };
+    P.line = function (x1, y1, x2, y2, w, color, dash) {
+      var a = { x1: x1, y1: y1, x2: x2, y2: y2, stroke: color || 'var(--ink)', 'stroke-width': w || 2.5, 'stroke-linecap': 'butt' };
+      if (dash) a['stroke-dasharray'] = dash; return el('line', a, svg);
+    };
+    return P;
+  }
+
+  function build() {
+    /* ---------------- panel a: annotations inside the frame ---------------- */
+    if (CAL.boxes_px) {
+      var A = Panel('pa', CAL.crop_box_css.width), B = CAL.boxes_px;
+      // county total: label in the empty right half of the dark result card, leader back to the number
+      var k = B.county_total_card, ky = A.Y((k.top + k.bottom) / 2);
+      var kt = A.text(['County total, US tons'], A.X(k.right) - 40, ky, { anchor: 'end', cls: 'on-dark' });
+      var kx0 = kt.getBBox().x - 18, kx1 = A.X(k.left + 0.30 * (k.right - k.left));
+      A.line(kx0, ky, kx1, ky, 3, 'var(--paper)');
+      el('circle', { cx: kx1, cy: ky, r: 8, fill: 'var(--paper)' }, A.svg);
+      // filters: one line on the empty label row between the dark card and the four filters, right-aligned
+      var f = B.vehicle_filters_row, fy = A.Y((k.bottom + f.top) / 2) + 4;
+      A.fit(['Narrow by vehicle, fuel, regulatory class, road type'], A.X(f.right), fy,
+            { anchor: 'end', halo: true }, A.X(f.right) - A.X(f.left + 0.28 * (f.right - f.left)));
+      // vehicles + miles cards: bracket in the band under the cards, note centred under it
+      var c = B.result_cards, x1 = A.X(c[1].left) + 4, x2 = A.X(c[c.length - 1].right) - 4;
+      var by = A.Y(c[1].bottom) + 22;
+      A.line(x1, by, x2, by, 3); A.line(x1, by, x1, by - 14, 3); A.line(x2, by, x2, by - 14, 3);
+      A.text(['Fleet and travel behind the total'], (x1 + x2) / 2, by + 44, { anchor: 'middle' });
+    }
+
+    /* ---------------- panel b: chart only; labels on the lines ---------------- */
+    if (TS.chart_px && TS.series) {
+      var T = Panel('pb', TS.crop_box_css.width), ch = TS.chart_px, sr = TS.series, cond = sr.selected_condition;
+      var bl = ch.curves.Baseline.px, sc = ch.curves.Scenario.px, n = bl.length;
+
+      // wording read from the selected condition: value, direction, fuel, source type, start year
+      var bare = function (v) { return v.replace(/\s*\(.*\)\s*$/, '').toLowerCase(); };
+      var plural = function (v) { return /s$/.test(v) ? v + 'es' : v + 's'; };
+      var dir = /^decrease/i.test(cond['Direction']) ? 'fewer' : 'more';
+      var fuel = /all/.test(cond['Fuel type']) ? '' : bare(cond['Fuel type']) + ' ';
+      var scen = cond['Value'] + '% ' + dir + ' ' + fuel + plural(bare(cond['Source type'])) + ' from ' + cond['In effect from'];
+
+      // Baseline label: upper left, above the rising blue line (clear of the y-axis tick labels)
+      var bx = T.X(ch.plot_px.left) + 40, byy = T.Y(bl[1][1]) - 44;
+      T.line(bx, byy, bx + 64, byy, 6, 'var(--c-baseline)');
+      T.text(['Baseline'], bx + 78, byy, { halo: true });
+
+      // Gap at the last year: bracket exactly at the last year's x (the line ends), between the recorded baseline and scenario y; value from the recorded series
+      var yr = sr.by_year[sr.by_year.length - 1], gap = yr.baseline_total_us_tons - yr.scenario_total_us_tons;
+      var pct = 100 * gap / yr.baseline_total_us_tons;
+      var xe = T.X(bl[n - 1][0]), yB = T.Y(bl[n - 1][1]), yS = T.Y(sc[n - 1][1]);
+      T.line(xe, yB, xe + 16, yB, 3); T.line(xe, yS, xe + 16, yS, 3); T.line(xe, yB - 1.5, xe, yS + 1.5, 3);
+      // one line in the clear band above the lines; the leader drops straight down the 2030 x to the bracket
+      var gy = (T.Y(ch.plot_px.top) + T.Y(bl[n - 3][1])) / 2;
+      var gt = T.text(['Gap in ' + yr.year + ': ' + fmt(gap) + ' US tons (' + pct.toFixed(1) + '%)'],
+             xe + 16, gy, { anchor: 'end', halo: true });
+      T.line(xe, gy + 28, xe, yB - 1.5, 3);
+
+      // Scenario label: in the empty band under the dashed line, swatch + wrapped text, short leader up to the line
+      var sx = T.X(bl[1][0]) + 24, sy0 = T.Y(sc[3][1]) + 104;
+      // right edge kept clear of the dashed curve where it falls toward the bottom of the plot (data-driven: 40% of the way from year index 3 to 4)
+      var rmax = Math.min(T.X(ch.plot_px.right) - 8, T.X(bl[3][0]) + 0.4 * (T.X(bl[4][0]) - T.X(bl[3][0])));
+      var lines = T.wrap(scen, rmax - sx - 78);
+      T.line(sx, sy0, sx + 28, sy0, 6, 'var(--c-scenario)'); T.line(sx + 36, sy0, sx + 64, sy0, 6, 'var(--c-scenario)');
+      T.text(lines, sx + 78, sy0 + (lines.length - 1) / 2 * T.lh, { halo: true });
+      var lx = T.X(sc[3][0]);
+      T.leader([[lx, sy0 - 32], [lx, T.Y(sc[3][1]) + 6]]);
+
+      // Axis note: the y axis is read from the recorded ticks (first tick label = axis start); one line along the floor
+      var first = ch.yticks.slice().sort(function (a, b) { return b.cy_px - a.cy_px; })[0];
+      var ax = T.X(ch.plot_px.left), fy2 = T.Y(ch.plot_px.bottom), nx = T.X(bl[1][0]) - 20, ny = fy2 - 40;
+      T.text(['Log scale; axis starts at ' + first.label + ', not zero'], nx, ny, { halo: true });
+      T.leader([[nx - 12, ny], [ax + 56, ny], [ax + 4, fy2 - 4]]);   // ends on the axis floor (the first tick)
+    }
+    var done = function () { window.FIG_READY = true; };
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(done);
+  }
+})();
+</script>
+</body>
+</html>

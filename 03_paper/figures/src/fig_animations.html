@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two MOVESAI animations</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<!-- % NOTE (caption): both frames are brightened for print by one uniform image adjustment,
+     CSS filter brightness(1.6) on the captured PNG, identical for panels a and b; no content is
+     altered. The animation pages have no exposure or light-theme control (exposure is fixed in code). -->
+<style>
+  #fig { width: 1680px; padding: 0; }
+  .row { position: relative; width: 1680px; height: 672px; overflow: hidden; }
+  .row + .row { margin-top: 12px; }
+  .row > img { position: absolute; left: 0; top: 0; width: 1680px; height: 672px; display: block;
+               filter: brightness(1.6); }
+  .row > svg { position: absolute; left: 0; top: 0; width: 1680px; height: 672px; }
+  .row .panel-letter { position: absolute; left: 14px; top: 14px; width: 52px; height: 52px; font-size: 34px;
+               margin: 0; z-index: 2; background: var(--paper); color: var(--ink); box-sizing: border-box;
+               border: 3px solid var(--ink); }
+  .co { position: absolute; font-size: 40px; line-height: 1.12; font-weight: 600; color: var(--paper); z-index: 1; }
+  .co.r { text-align: right; }
+</style>
+</head>
+<body>
+<div id="fig"></div>
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  var K = 1680 / 2000;   // all positions below are in a 2000-px-wide view of the 5040 x 2016 frame
+  // x, y, w: text box; a: align; from -> to: leader (to = dot on the mark)
+  var PANELS = [
+    { letter: 'a', img: '../assets/anim_a.png', items: [
+      { x: 250, y: 245, w: 460, a: 'r', html: 'County fleets by vehicle type', from: [722, 290], to: [782, 290] },
+      { x: 70, y: 560, w: 640, a: 'l', html: 'Year and county on view', from: [150, 616], to: [150, 658] },
+      { x: 1340, y: 228, w: 560, a: 'l', html: 'Emissions by pollutant', from: [1330, 258], to: [1240, 258] },
+      { x: 1340, y: 555, w: 560, a: 'l', html: 'Trucks and cars carry vehicle miles', from: [1330, 585], to: [1205, 545] } ] },
+    { letter: 'b', img: '../assets/anim_b.png', items: [
+      { x: 150, y: 75, w: 740, a: 'r', html: 'Predictions flow to counties', from: [900, 105], to: [992, 162] },
+      { x: 40, y: 330, w: 520, a: 'r', html: 'A column for every<br>U.S. county', from: [570, 385], to: [612, 392] },
+      { x: 70, y: 470, w: 480, a: 'l', html: 'Play steps through the years', from: [105, 586], to: [105, 638] },
+      { x: 1440, y: 105, w: 540, a: 'l', html: 'U.S. CO<sub>2</sub>e tons<br>by vehicle type', from: [1600, 228], to: [1600, 338] } ] }
+  ];
+  function el(tag, a, p) { var e = document.createElementNS(NS, tag);
+    Object.keys(a).forEach(function (k) { e.setAttribute(k, a[k]); }); if (p) p.appendChild(e); return e; }
+  var host = document.getElementById('fig');
+  PANELS.forEach(function (P) {
+    var row = document.createElement('div'); row.className = 'row';
+    var img = document.createElement('img'); img.src = P.img; img.alt = '';
+    row.appendChild(img);
+    var pl = document.createElement('span'); pl.className = 'panel-letter'; pl.textContent = P.letter; row.appendChild(pl);
+    var svg = el('svg', { viewBox: '0 0 1680 672' }); row.appendChild(svg);
+    P.items.forEach(function (it) {
+      var d = document.createElement('div'); d.className = 'co ' + it.a;
+      d.style.left = (it.x * K) + 'px'; d.style.top = (it.y * K) + 'px'; d.style.width = (it.w * K) + 'px';
+      d.innerHTML = it.html; row.appendChild(d);
+      var x0 = it.from[0] * K, y0 = it.from[1] * K, x1 = it.to[0] * K, y1 = it.to[1] * K;
+      var pts = x0 + ',' + y0 + ' ' + x1 + ',' + y1;
+      el('polyline', { points: pts, fill: 'none', stroke: 'var(--line-ink)', 'stroke-width': 7, 'stroke-linecap': 'round' }, svg);
+      el('polyline', { points: pts, fill: 'none', stroke: 'var(--paper)', 'stroke-width': 3, 'stroke-linecap': 'round' }, svg);
+      el('circle', { cx: x1, cy: y1, r: 7, fill: 'var(--paper)', stroke: 'var(--line-ink)', 'stroke-width': 3 }, svg);
+    });
+    host.appendChild(row);
+  });
+  var imgs = Array.prototype.slice.call(document.images);
+  Promise.all(imgs.map(function (i) { return i.decode ? i.decode() : Promise.resolve(); }))
+    .then(function () { window.FIG_READY = true; });
+})();
+</script>
+</body>
+</html>
