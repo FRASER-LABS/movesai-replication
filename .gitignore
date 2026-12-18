@@ -14,3 +14,6 @@ Thumbs.db
 # large data lives on Zenodo, fetched into data/raw/ by data/fetch_data.py
 data/raw/
 out/
+# recorded run logs are shipped
+!01_emissions/production_run/**/*.log
+!03_paper/run_2026-12-15/**
