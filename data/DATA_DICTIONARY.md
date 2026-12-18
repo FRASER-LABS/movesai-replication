@@ -40,8 +40,9 @@ emit nothing for the exhaust pollutants and are forced to zero by the models. Th
 shuffle of all rows (`01_emissions/make_split.py`); `split_v3_seed42.parquet` stores it as
 `row_id, role, exclude` with roles `train` and `test`.
 
-Other files in the record: `corpus_v3_sample.parquet` (the 201 county-years the trainer's timing check reads)
-and `gate_s.json` (the check that the rebuilt corpus reproduces the earlier one), `emissions_partB_full.zip`
+Other files in the record: `corpus_v3_sample_manifest.csv` (the list of the 201 county-years in the trainer's
+timing sample; the sample file itself, `corpus_v3_sample.parquet`, was not preserved, and the tree count it
+chose depends on the machine's speed anyway) and `gate_s.json` (the check that the rebuilt corpus reproduces the earlier one), `emissions_partB_full.zip`
 (the seven untrimmed second-part models).
 
 ## `activity_corpus.parquet`: the activity corpus
