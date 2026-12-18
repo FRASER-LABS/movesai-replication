@@ -41,6 +41,28 @@ the fold-1 run folders of the served model are in the Zenodo record (`activity_s
 - The B0 baseline (scoring the March models) needs the private service code and is not rerunnable from this repository.
 - A machine with 16 GB of memory. Jobs use 4 threads and run one at a time.
 
+## Reproduce the fold-1 fit of the published model
+
+Two checks, from the repository root. The first takes seconds and confirms the published model files match their manifest:
+
+```
+Rscript 02_activity/tools/check_published_model.R
+```
+
+The second refits the three served models on county fold 1 (the fold-1 fit is the model that is served). It needs the corpus
+installed by step 01 (`--from-archive`), 16 GB of memory and 4 threads, and takes up to about 75 minutes per fit, so run it as a
+background job, one at a time:
+
+```
+Rscript 02_activity/runme.R 01 --from-archive <activity_corpus.parquet>
+Rscript 02_activity/runme.R 02 && Rscript 02_activity/runme.R 03
+bash 02_activity/results/run_finals_fold.sh 1
+```
+
+`run_finals_fold.sh` fits S1ga, S1g and S1gv on fold 1, records the run ids and scores the fold with `results/finals_s1.R --fold 1`.
+The scores are compared with `results/finals_s1_metrics.csv` (fold 1 rows). This fit has not been rerun in this repository's build;
+it is left for the first reader or for the maintainers.
+
 ## How to run it
 
 Everything runs through one script, from the repository root:
