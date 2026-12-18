@@ -6,6 +6,9 @@
 set -u
 cd "$(dirname "$0")/.."
 export MOVESAI_OFFLINE=1
+# The 2026-12-15 run wrote the neighbourhood macros with the role-rank check overridden (Tim reviewed the role
+# sentences in the paper); 99 and 18 need the same setting to reproduce them.
+export NBHD_ALLOW_ROLE_MISMATCH=1
 export MOVESAI_REPO_ROOT="$PWD"
 export PYTHONUTF8=1
 # nothing in this run may reach a service: drop any address or key left in the environment
@@ -17,6 +20,8 @@ mkdir -p "$LOG"
 STEPS=(
   "Rscript 03_paper/scripts/15_activity_accuracy.R"
   "Rscript 03_paper/scripts/99_write_macros.R"
+  "Rscript 03_paper/scripts/17_write_speed_macros.R"
+  "Rscript 03_paper/scripts/18_write_nbhd_macros.R"
   "$PY 03_paper/scripts/write_paper_stats.py"
   "$PY 03_paper/scripts/check_scenario_intervals.py"
   "$PY 03_paper/scripts/check_stats_equal.py"

@@ -1257,7 +1257,7 @@ if (!is.null(nb)) {
     # OFFLINE: the frozen neighborhood.json records roles_rank_ok FALSE; the 2026-12-15 run accepted it
     # (NBHD_ALLOW_ROLE_MISMATCH=1) and the role sentences are in the paper's prose checklist. Offline runs
     # reproduce that run, so the stop does not apply to them.
-    if (!MOVESAI_OFFLINE && !identical(Sys.getenv("NBHD_ALLOW_ROLE_MISMATCH"), "1")) stop("neighborhood.json roles_rank_ok is FALSE (role words no longer hold); set NBHD_ALLOW_ROLE_MISMATCH=1 to emit the macros anyway and flag the prose")
+    if (!identical(Sys.getenv("NBHD_ALLOW_ROLE_MISMATCH"), "1")) stop("neighborhood.json roles_rank_ok is FALSE (role words no longer hold); set NBHD_ALLOW_ROLE_MISMATCH=1 to emit the macros anyway and flag the prose")
     log_warn("roles_rank_ok FALSE: macros emitted under NBHD_ALLOW_ROLE_MISMATCH=1; the role sentences need Tim's review")
   }
   nbm = nbhd_macros(nb)

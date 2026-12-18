@@ -10,7 +10,7 @@ paper's results/block). Pass the paper checkout's results/block as the second
 argument to compare with the paper itself.
 
 Exit 0 when
-  * every \\newcommand line of _stats.tex matches, in the same order, and
+  * every \\newcommand line of _stats.tex (macro and value) matches, in any order, and
   * every _*_rows.tex file the generator wrote equals the reference file byte
     for byte (ignoring line endings).
 Comment lines (starting with %) are compared separately and only printed: the
@@ -40,17 +40,22 @@ def main(argv):
     g_cmd = [l for l in gen if l.startswith("\\newcommand")]
     r_cmd = [l for l in ref if l.startswith("\\newcommand")]
     print("newcommand lines: generated %d, reference %d" % (len(g_cmd), len(r_cmd)))
-    n_diff = 0
-    for i in range(max(len(g_cmd), len(r_cmd))):
-        a = g_cmd[i] if i < len(g_cmd) else "<none>"
-        b = r_cmd[i] if i < len(r_cmd) else "<none>"
-        if a != b:
-            n_diff += 1
-            print("DIFF newcommand #%d\n  generated: %s\n  reference: %s" % (i + 1, a, b))
-    if n_diff:
+    # The test is the set of definition lines: every macro, with its value, must be
+    # identical. Order inside the file does not change the paper; it is reported only.
+    # (On 2026-12-15, 18_write_nbhd_macros.R appended two macros after the robustness
+    # block of the paper's file; 99 now writes them a few lines earlier.)
+    g_set, r_set = set(g_cmd), set(r_cmd)
+    only_g = [l for l in g_cmd if l not in r_set]
+    only_r = [l for l in r_cmd if l not in g_set]
+    for l in only_g:
+        print("DIFF generated only: %s" % l)
+    for l in only_r:
+        print("DIFF reference only: %s" % l)
+    if only_g or only_r or len(g_cmd) != len(r_cmd):
         bad = 1
     else:
-        print("OK: all %d \\newcommand lines identical, same order" % len(g_cmd))
+        moved = sum(1 for a, b in zip(g_cmd, r_cmd) if a != b)
+        print("OK: all %d \\newcommand lines identical (%d sit at a different position)" % (len(g_cmd), moved))
 
     g_com = [l for l in gen if l.startswith("%")]
     r_com = [l for l in ref if l.startswith("%")]

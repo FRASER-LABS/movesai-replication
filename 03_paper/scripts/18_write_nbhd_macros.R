@@ -14,7 +14,7 @@ if (!isTRUE(nb$checks$roles_rank_ok) && !identical(Sys.getenv("NBHD_ALLOW_ROLE_M
   stop("neighborhood.json roles_rank_ok is FALSE; set NBHD_ALLOW_ROLE_MISMATCH=1 to write anyway (as in 99)")
 new = nbhd_macros(nb)
 newcmd = function(name, val) sprintf("\\newcommand{\\%s}{%s}", name, val)
-p = file.path(.r, "03_paper", "block", "_stats.tex")
+p = file.path(BLOCK_DIR, "_stats.tex")
 raw_txt = readBin(p, "raw", file.info(p)$size); crlf = any(raw_txt == as.raw(13L))
 x = sub("\r$", "", readLines(p, warn = FALSE))
 n_new = 0L

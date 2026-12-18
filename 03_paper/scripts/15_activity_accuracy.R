@@ -7,7 +7,7 @@
 # Reads (only):
 #   02_activity/results/finals_s1_cap_b_summary_metrics.csv  (fold == "pooled")
 #   02_activity/results/finals_s1_cap_b_summary_tract.csv
-#   data/reference/refs.json  (official source-type / fuel-type / road-type names)
+#   03_paper/data/reference/refs.json  (official source-type / fuel-type / road-type names)
 # Writes:
 #   03_paper/tables/tab_activity_accuracy.tex
 #   03_paper/tables/tab_activity_by_type.tex
@@ -36,7 +36,7 @@ m = read.csv(file.path(src_dir, f_metrics), colClasses = c(cat = "character", fo
 m = m[m$fold == "pooled" & m$model %in% c("LIVE", "S1"), ]
 tr = read.csv(file.path(src_dir, f_tract), colClasses = c(sourcetype = "character"),
               stringsAsFactors = FALSE)
-refs = jsonlite::fromJSON(file.path(root, "data", "reference", "refs.json"), simplifyVector = TRUE)
+refs = jsonlite::fromJSON(file.path(root, "03_paper", "data", "reference", "refs.json"), simplifyVector = TRUE)
 lab = function(kind) setNames(as.character(refs[[kind]]$label), as.character(refs[[kind]]$id))
 lab_st = lab("sourcetype"); lab_ft = lab("fueltype"); lab_rt = lab("roadtype")
 
