@@ -1,0 +1,6936 @@
+{
+ "_meta": {
+  "generated": "2026-12-15T21:24:35Z",
+  "generator": "results/write_paper_stats.py",
+  "unit": "US tons per year for every mass",
+  "snapshot_fingerprint": "71f85c39bcde9faa",
+  "image": "unknown",
+  "n_macros": 956,
+  "n_claims": 79
+ },
+ "macros": {
+  "StatNCounties": {
+   "key": "StatNCounties",
+   "macro": "\\StatNCounties",
+   "formatted": "3,221",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNStates": {
+   "key": "StatNStates",
+   "macro": "\\StatNStates",
+   "formatted": "52",
+   "source": "results/block/_stats.tex"
+  },
+  "StatYearMin": {
+   "key": "StatYearMin",
+   "macro": "\\StatYearMin",
+   "formatted": "2000",
+   "source": "results/block/_stats.tex"
+  },
+  "StatYearMax": {
+   "key": "StatYearMax",
+   "macro": "\\StatYearMax",
+   "formatted": "2060",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNYears": {
+   "key": "StatNYears",
+   "macro": "\\StatNYears",
+   "formatted": "61",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRowsPerCountyYearPollutant": {
+   "key": "StatRowsPerCountyYearPollutant",
+   "macro": "\\StatRowsPerCountyYearPollutant",
+   "formatted": "559",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNStrata": {
+   "key": "StatNStrata",
+   "macro": "\\StatNStrata",
+   "formatted": "559",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTotalCells": {
+   "key": "StatTotalCells",
+   "macro": "\\StatTotalCells",
+   "formatted": "1,208,161,669",
+   "source": "results/block/_stats.tex"
+  },
+  "StatListingGeoid": {
+   "key": "StatListingGeoid",
+   "macro": "\\StatListingGeoid",
+   "formatted": "36109",
+   "source": "results/block/_stats.tex"
+  },
+  "StatListingYear": {
+   "key": "StatListingYear",
+   "macro": "\\StatListingYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatListingEmissions": {
+   "key": "StatListingEmissions",
+   "macro": "\\StatListingEmissions",
+   "formatted": "9.60",
+   "source": "results/block/_stats.tex"
+  },
+  "StatListingVehicles": {
+   "key": "StatListingVehicles",
+   "macro": "\\StatListingVehicles",
+   "formatted": "84,577",
+   "source": "results/block/_stats.tex"
+  },
+  "StatListingVMT": {
+   "key": "StatListingVMT",
+   "macro": "\\StatListingVMT",
+   "formatted": "869,650,136",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneGeoid": {
+   "key": "StatCaseOneGeoid",
+   "macro": "\\StatCaseOneGeoid",
+   "formatted": "36109",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneYear": {
+   "key": "StatCaseOneYear",
+   "macro": "\\StatCaseOneYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusStudyYear": {
+   "key": "StatBusStudyYear",
+   "macro": "\\StatBusStudyYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusTargetCounties": {
+   "key": "StatBusTargetCounties",
+   "macro": "\\StatBusTargetCounties",
+   "formatted": "314",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxYear": {
+   "key": "StatTxYear",
+   "macro": "\\StatTxYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxNCounties": {
+   "key": "StatTxNCounties",
+   "macro": "\\StatTxNCounties",
+   "formatted": "5",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxScope": {
+   "key": "StatTxScope",
+   "macro": "\\StatTxScope",
+   "formatted": "five Texas counties, one year",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountyMs": {
+   "key": "StatBenchCountyMs",
+   "macro": "\\StatBenchCountyMs",
+   "formatted": "311",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchStateMs": {
+   "key": "StatBenchStateMs",
+   "macro": "\\StatBenchStateMs",
+   "formatted": "284",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountryWallS": {
+   "key": "StatBenchCountryWallS",
+   "macro": "\\StatBenchCountryWallS",
+   "formatted": "28.9",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCalcWarmMs": {
+   "key": "StatBenchCalcWarmMs",
+   "macro": "\\StatBenchCalcWarmMs",
+   "formatted": "16",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCalcCleanMs": {
+   "key": "StatBenchCalcCleanMs",
+   "macro": "\\StatBenchCalcCleanMs",
+   "formatted": "210",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountySweepS": {
+   "key": "StatBenchCountySweepS",
+   "macro": "\\StatBenchCountySweepS",
+   "formatted": "3.5",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchStateSweepS": {
+   "key": "StatBenchStateSweepS",
+   "macro": "\\StatBenchStateSweepS",
+   "formatted": "8.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountryWireMB": {
+   "key": "StatBenchCountryWireMB",
+   "macro": "\\StatBenchCountryWireMB",
+   "formatted": "20.7",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountryDecodedMB": {
+   "key": "StatBenchCountryDecodedMB",
+   "macro": "\\StatBenchCountryDecodedMB",
+   "formatted": "235",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountryRows": {
+   "key": "StatBenchCountryRows",
+   "macro": "\\StatBenchCountryRows",
+   "formatted": "1,804,452",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageConnectMs": {
+   "key": "StatStorageConnectMs",
+   "macro": "\\StatStorageConnectMs",
+   "formatted": "259",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageColdMs": {
+   "key": "StatStorageColdMs",
+   "macro": "\\StatStorageColdMs",
+   "formatted": "332",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageWarmMs": {
+   "key": "StatStorageWarmMs",
+   "macro": "\\StatStorageWarmMs",
+   "formatted": "134",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageWireMB": {
+   "key": "StatStorageWireMB",
+   "macro": "\\StatStorageWireMB",
+   "formatted": "0.43",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageDecodedMB": {
+   "key": "StatStorageDecodedMB",
+   "macro": "\\StatStorageDecodedMB",
+   "formatted": "1.71",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageCostUSD": {
+   "key": "StatStorageCostUSD",
+   "macro": "\\StatStorageCostUSD",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageFirstViewMin": {
+   "key": "StatStorageFirstViewMin",
+   "macro": "\\StatStorageFirstViewMin",
+   "formatted": "1.46",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageFirstViewMax": {
+   "key": "StatStorageFirstViewMax",
+   "macro": "\\StatStorageFirstViewMax",
+   "formatted": "1.85",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageFirstTouchS": {
+   "key": "StatStorageFirstTouchS",
+   "macro": "\\StatStorageFirstTouchS",
+   "formatted": "4.7",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStorageServedWarmMs": {
+   "key": "StatStorageServedWarmMs",
+   "macro": "\\StatStorageServedWarmMs",
+   "formatted": "26",
+   "source": "results/block/_stats.tex"
+  },
+  "StatPublishedFingerprint": {
+   "key": "StatPublishedFingerprint",
+   "macro": "\\StatPublishedFingerprint",
+   "formatted": "\\texttt{71f85c39bcde9faa}",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchInstanceVCPU": {
+   "key": "StatBenchInstanceVCPU",
+   "macro": "\\StatBenchInstanceVCPU",
+   "formatted": "4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchInstanceGB": {
+   "key": "StatBenchInstanceGB",
+   "macro": "\\StatBenchInstanceGB",
+   "formatted": "8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchCountryServerS": {
+   "key": "StatBenchCountryServerS",
+   "macro": "\\StatBenchCountryServerS",
+   "formatted": "13.6",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchPriceTarget": {
+   "key": "StatBenchPriceTarget",
+   "macro": "\\StatBenchPriceTarget",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedCountyMs": {
+   "key": "StatSpeedCountyMs",
+   "macro": "\\StatSpeedCountyMs",
+   "formatted": "311",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedStateMs": {
+   "key": "StatSpeedStateMs",
+   "macro": "\\StatSpeedStateMs",
+   "formatted": "284",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedNationCOtwoeS": {
+   "key": "StatSpeedNationCOtwoeS",
+   "macro": "\\StatSpeedNationCOtwoeS",
+   "formatted": "15.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedNationNOxS": {
+   "key": "StatSpeedNationNOxS",
+   "macro": "\\StatSpeedNationNOxS",
+   "formatted": "23.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedNationPMS": {
+   "key": "StatSpeedNationPMS",
+   "macro": "\\StatSpeedNationPMS",
+   "formatted": "17.7",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedProbesCountyState": {
+   "key": "StatSpeedProbesCountyState",
+   "macro": "\\StatSpeedProbesCountyState",
+   "formatted": "1",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedDate": {
+   "key": "StatSpeedDate",
+   "macro": "\\StatSpeedDate",
+   "formatted": "15 December 2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedStateCounties": {
+   "key": "StatSpeedStateCounties",
+   "macro": "\\StatSpeedStateCounties",
+   "formatted": "62",
+   "source": "results/block/_stats.tex"
+  },
+  "StatSpeedNationCounties": {
+   "key": "StatSpeedNationCounties",
+   "macro": "\\StatSpeedNationCounties",
+   "formatted": "3,228",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesCountyMinLow": {
+   "key": "StatMovesCountyMinLow",
+   "macro": "\\StatMovesCountyMinLow",
+   "formatted": "5",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesCountyMinHigh": {
+   "key": "StatMovesCountyMinHigh",
+   "macro": "\\StatMovesCountyMinHigh",
+   "formatted": "10",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesRateModeMin": {
+   "key": "StatMovesRateModeMin",
+   "macro": "\\StatMovesRateModeMin",
+   "formatted": "30",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesStateHoursLow": {
+   "key": "StatMovesStateHoursLow",
+   "macro": "\\StatMovesStateHoursLow",
+   "formatted": "5.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesStateHoursHigh": {
+   "key": "StatMovesStateHoursHigh",
+   "macro": "\\StatMovesStateHoursHigh",
+   "formatted": "10.3",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesNationDaysLow": {
+   "key": "StatMovesNationDaysLow",
+   "macro": "\\StatMovesNationDaysLow",
+   "formatted": "11.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMovesNationDaysHigh": {
+   "key": "StatMovesNationDaysHigh",
+   "macro": "\\StatMovesNationDaysHigh",
+   "formatted": "22.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdYear": {
+   "key": "StatNbhdYear",
+   "macro": "\\StatNbhdYear",
+   "formatted": "2024",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdVmtCut": {
+   "key": "StatNbhdVmtCut",
+   "macro": "\\StatNbhdVmtCut",
+   "formatted": "10",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRefTract": {
+   "key": "StatNbhdRefTract",
+   "macro": "\\StatNbhdRefTract",
+   "formatted": "16",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdHighTract": {
+   "key": "StatNbhdHighTract",
+   "macro": "\\StatNbhdHighTract",
+   "formatted": "10",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdLowTract": {
+   "key": "StatNbhdLowTract",
+   "macro": "\\StatNbhdLowTract",
+   "formatted": "20",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRefName": {
+   "key": "StatNbhdRefName",
+   "macro": "\\StatNbhdRefName",
+   "formatted": "West Hill",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdHighName": {
+   "key": "StatNbhdHighName",
+   "macro": "\\StatNbhdHighName",
+   "formatted": "Downtown/South Side",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdLowName": {
+   "key": "StatNbhdLowName",
+   "macro": "\\StatNbhdLowName",
+   "formatted": "Cayuga Heights/Cornell",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractSixteenCOtwo": {
+   "key": "StatNbhdTractSixteenCOtwo",
+   "macro": "\\StatNbhdTractSixteenCOtwo",
+   "formatted": "18,059",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractSixteenScenario": {
+   "key": "StatNbhdTractSixteenScenario",
+   "macro": "\\StatNbhdTractSixteenScenario",
+   "formatted": "16,388",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractSixteenSaved": {
+   "key": "StatNbhdTractSixteenSaved",
+   "macro": "\\StatNbhdTractSixteenSaved",
+   "formatted": "1,671",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTenCOtwo": {
+   "key": "StatNbhdTractTenCOtwo",
+   "macro": "\\StatNbhdTractTenCOtwo",
+   "formatted": "22,036",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTenScenario": {
+   "key": "StatNbhdTractTenScenario",
+   "macro": "\\StatNbhdTractTenScenario",
+   "formatted": "19,983",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTenSaved": {
+   "key": "StatNbhdTractTenSaved",
+   "macro": "\\StatNbhdTractTenSaved",
+   "formatted": "2,053",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTwentyCOtwo": {
+   "key": "StatNbhdTractTwentyCOtwo",
+   "macro": "\\StatNbhdTractTwentyCOtwo",
+   "formatted": "20,254",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTwentyScenario": {
+   "key": "StatNbhdTractTwentyScenario",
+   "macro": "\\StatNbhdTractTwentyScenario",
+   "formatted": "18,366",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTwentySaved": {
+   "key": "StatNbhdTractTwentySaved",
+   "macro": "\\StatNbhdTractTwentySaved",
+   "formatted": "1,889",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTenDiff": {
+   "key": "StatNbhdTractTenDiff",
+   "macro": "\\StatNbhdTractTenDiff",
+   "formatted": "22.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdTractTwentyDiff": {
+   "key": "StatNbhdTractTwentyDiff",
+   "macro": "\\StatNbhdTractTwentyDiff",
+   "formatted": "12.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdCOtwoTrendSixteen": {
+   "key": "StatNbhdCOtwoTrendSixteen",
+   "macro": "\\StatNbhdCOtwoTrendSixteen",
+   "formatted": "6.6",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdCOtwoTrendTen": {
+   "key": "StatNbhdCOtwoTrendTen",
+   "macro": "\\StatNbhdCOtwoTrendTen",
+   "formatted": "5.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdCOtwoTrendTwenty": {
+   "key": "StatNbhdCOtwoTrendTwenty",
+   "macro": "\\StatNbhdCOtwoTrendTwenty",
+   "formatted": "7.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdNOxTrendSixteen": {
+   "key": "StatNbhdNOxTrendSixteen",
+   "macro": "\\StatNbhdNOxTrendSixteen",
+   "formatted": "-18.9",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdNOxTrendTen": {
+   "key": "StatNbhdNOxTrendTen",
+   "macro": "\\StatNbhdNOxTrendTen",
+   "formatted": "-19.5",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdNOxTrendTwenty": {
+   "key": "StatNbhdNOxTrendTwenty",
+   "macro": "\\StatNbhdNOxTrendTwenty",
+   "formatted": "-18.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdPMTrendSixteen": {
+   "key": "StatNbhdPMTrendSixteen",
+   "macro": "\\StatNbhdPMTrendSixteen",
+   "formatted": "-16.1",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdPMTrendTen": {
+   "key": "StatNbhdPMTrendTen",
+   "macro": "\\StatNbhdPMTrendTen",
+   "formatted": "-16.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdPMTrendTwenty": {
+   "key": "StatNbhdPMTrendTwenty",
+   "macro": "\\StatNbhdPMTrendTwenty",
+   "formatted": "-15.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRMSE": {
+   "key": "StatNbhdRMSE",
+   "macro": "\\StatNbhdRMSE",
+   "formatted": "307.43",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdPassengerTruckRMSEShare": {
+   "key": "StatNbhdPassengerTruckRMSEShare",
+   "macro": "\\StatNbhdPassengerTruckRMSEShare",
+   "formatted": "79.7",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdLongHaulRMSEShare": {
+   "key": "StatNbhdLongHaulRMSEShare",
+   "macro": "\\StatNbhdLongHaulRMSEShare",
+   "formatted": "0.9",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdShortHaulRMSEShare": {
+   "key": "StatNbhdShortHaulRMSEShare",
+   "macro": "\\StatNbhdShortHaulRMSEShare",
+   "formatted": "1.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRobustSixteenTen": {
+   "key": "StatNbhdRobustSixteenTen",
+   "macro": "\\StatNbhdRobustSixteenTen",
+   "formatted": "71.75",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRobustSixteenTwenty": {
+   "key": "StatNbhdRobustSixteenTwenty",
+   "macro": "\\StatNbhdRobustSixteenTwenty",
+   "formatted": "77.73",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdRobustTenTwenty": {
+   "key": "StatNbhdRobustTenTwenty",
+   "macro": "\\StatNbhdRobustTenTwenty",
+   "formatted": "55.50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNTrainRows": {
+   "key": "StatNTrainRows",
+   "macro": "\\StatNTrainRows",
+   "formatted": "29,918,082",
+   "source": "results/block/_stats.tex"
+  },
+  "StatUSTonToMetric": {
+   "key": "StatUSTonToMetric",
+   "macro": "\\StatUSTonToMetric",
+   "formatted": "0.907",
+   "source": "results/block/_stats.tex"
+  },
+  "StatUSTonToMetricFull": {
+   "key": "StatUSTonToMetricFull",
+   "macro": "\\StatUSTonToMetricFull",
+   "formatted": "0.907185",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMaxTreesTried": {
+   "key": "StatMaxTreesTried",
+   "macro": "\\StatMaxTreesTried",
+   "formatted": "500",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBenchNReps": {
+   "key": "StatBenchNReps",
+   "macro": "\\StatBenchNReps",
+   "formatted": "5",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatVMTShare": {
+   "key": "StatNatVMTShare",
+   "macro": "\\StatNatVMTShare",
+   "formatted": "101",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatCOTwoEShare": {
+   "key": "StatNatCOTwoEShare",
+   "macro": "\\StatNatCOTwoEShare",
+   "formatted": "113",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatVMTOurs": {
+   "key": "StatNatVMTOurs",
+   "macro": "\\StatNatVMTOurs",
+   "formatted": "3.28",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatVMTFHWA": {
+   "key": "StatNatVMTFHWA",
+   "macro": "\\StatNatVMTFHWA",
+   "formatted": "3.25",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatVMTYear": {
+   "key": "StatNatVMTYear",
+   "macro": "\\StatNatVMTYear",
+   "formatted": "2023",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatCOTwoEOursMMT": {
+   "key": "StatNatCOTwoEOursMMT",
+   "macro": "\\StatNatCOTwoEOursMMT",
+   "formatted": "1,630",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatCOTwoEEPAMMT": {
+   "key": "StatNatCOTwoEEPAMMT",
+   "macro": "\\StatNatCOTwoEEPAMMT",
+   "formatted": "1,439",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNatCOTwoEYear": {
+   "key": "StatNatCOTwoEYear",
+   "macro": "\\StatNatCOTwoEYear",
+   "formatted": "2022",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateUS": {
+   "key": "StatMapRateUS",
+   "macro": "\\StatMapRateUS",
+   "formatted": "476",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateTompkins": {
+   "key": "StatMapRateTompkins",
+   "macro": "\\StatMapRateTompkins",
+   "formatted": "444",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateNYC": {
+   "key": "StatMapRateNYC",
+   "macro": "\\StatMapRateNYC",
+   "formatted": "431",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateTexas": {
+   "key": "StatMapRateTexas",
+   "macro": "\\StatMapRateTexas",
+   "formatted": "499",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRatePFive": {
+   "key": "StatMapRatePFive",
+   "macro": "\\StatMapRatePFive",
+   "formatted": "432",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRatePNinetyFive": {
+   "key": "StatMapRatePNinetyFive",
+   "macro": "\\StatMapRatePNinetyFive",
+   "formatted": "662",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateMin": {
+   "key": "StatMapRateMin",
+   "macro": "\\StatMapRateMin",
+   "formatted": "383",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMapRateMax": {
+   "key": "StatMapRateMax",
+   "macro": "\\StatMapRateMax",
+   "formatted": "891",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOnePassCarShare": {
+   "key": "StatCaseOnePassCarShare",
+   "macro": "\\StatCaseOnePassCarShare",
+   "formatted": "24.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoENYears": {
+   "key": "StatCoTwoENYears",
+   "macro": "\\StatCoTwoENYears",
+   "formatted": "13",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearMin": {
+   "key": "StatCoTwoEYearMin",
+   "macro": "\\StatCoTwoEYearMin",
+   "formatted": "2000",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearMax": {
+   "key": "StatCoTwoEYearMax",
+   "macro": "\\StatCoTwoEYearMax",
+   "formatted": "2060",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEDeclinePct": {
+   "key": "StatCoTwoEDeclinePct",
+   "macro": "\\StatCoTwoEDeclinePct",
+   "formatted": "54",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoERemainPct": {
+   "key": "StatCoTwoERemainPct",
+   "macro": "\\StatCoTwoERemainPct",
+   "formatted": "46",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoETableYears": {
+   "key": "StatCoTwoETableYears",
+   "macro": "\\StatCoTwoETableYears",
+   "formatted": "2000, 2025, and 2060",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoENearYear": {
+   "key": "StatCoTwoENearYear",
+   "macro": "\\StatCoTwoENearYear",
+   "formatted": "2025",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRSqMin": {
+   "key": "StatRSqMin",
+   "macro": "\\StatRSqMin",
+   "formatted": "0.997",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRSqMax": {
+   "key": "StatRSqMax",
+   "macro": "\\StatRSqMax",
+   "formatted": "1.000",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNPollutants": {
+   "key": "StatNPollutants",
+   "macro": "\\StatNPollutants",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateStatus": {
+   "key": "StatRateStatus",
+   "macro": "\\StatRateStatus",
+   "formatted": "round-1 winner",
+   "source": "results/block/_stats.tex"
+  },
+  "StatValN": {
+   "key": "StatValN",
+   "macro": "\\StatValN",
+   "formatted": "5,983,617",
+   "source": "results/block/_stats.tex"
+  },
+  "StatValMeanY": {
+   "key": "StatValMeanY",
+   "macro": "\\StatValMeanY",
+   "formatted": "1,074.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampMAE": {
+   "key": "StatChampMAE",
+   "macro": "\\StatChampMAE",
+   "formatted": "389.82",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampMAEpct": {
+   "key": "StatChampMAEpct",
+   "macro": "\\StatChampMAEpct",
+   "formatted": "36.3",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampRSq": {
+   "key": "StatChampRSq",
+   "macro": "\\StatChampRSq",
+   "formatted": "0.618",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampRMSE": {
+   "key": "StatChampRMSE",
+   "macro": "\\StatChampRMSE",
+   "formatted": "10,645",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampNNeg": {
+   "key": "StatChampNNeg",
+   "macro": "\\StatChampNNeg",
+   "formatted": "159,923",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampNNegPct": {
+   "key": "StatChampNNegPct",
+   "macro": "\\StatChampNNegPct",
+   "formatted": "2.7",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampMinPred": {
+   "key": "StatChampMinPred",
+   "macro": "\\StatChampMinPred",
+   "formatted": "-22,047",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampSumBias": {
+   "key": "StatChampSumBias",
+   "macro": "\\StatChampSumBias",
+   "formatted": "10.3",
+   "source": "results/block/_stats.tex"
+  },
+  "StatChampSumRatio": {
+   "key": "StatChampSumRatio",
+   "macro": "\\StatChampSumRatio",
+   "formatted": "1.103",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNullMAE": {
+   "key": "StatNullMAE",
+   "macro": "\\StatNullMAE",
+   "formatted": "246.40",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNullMAEpct": {
+   "key": "StatNullMAEpct",
+   "macro": "\\StatNullMAEpct",
+   "formatted": "22.9",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNullRSq": {
+   "key": "StatNullRSq",
+   "macro": "\\StatNullRSq",
+   "formatted": "0.928",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNullRMSE": {
+   "key": "StatNullRMSE",
+   "macro": "\\StatNullRMSE",
+   "formatted": "4,609",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNullSumRatio": {
+   "key": "StatNullSumRatio",
+   "macro": "\\StatNullSumRatio",
+   "formatted": "0.994",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateMAE": {
+   "key": "StatRateMAE",
+   "macro": "\\StatRateMAE",
+   "formatted": "43.68",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateMAEpct": {
+   "key": "StatRateMAEpct",
+   "macro": "\\StatRateMAEpct",
+   "formatted": "4.07",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateRSq": {
+   "key": "StatRateRSq",
+   "macro": "\\StatRateRSq",
+   "formatted": "0.996",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateRMSE": {
+   "key": "StatRateRMSE",
+   "macro": "\\StatRateRMSE",
+   "formatted": "1,080",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateNNeg": {
+   "key": "StatRateNNeg",
+   "macro": "\\StatRateNNeg",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateSumBias": {
+   "key": "StatRateSumBias",
+   "macro": "\\StatRateSumBias",
+   "formatted": "1.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateSumRatio": {
+   "key": "StatRateSumRatio",
+   "macro": "\\StatRateSumRatio",
+   "formatted": "1.010",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRatePartAMAE": {
+   "key": "StatRatePartAMAE",
+   "macro": "\\StatRatePartAMAE",
+   "formatted": "45.14",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRatePartBMAE": {
+   "key": "StatRatePartBMAE",
+   "macro": "\\StatRatePartBMAE",
+   "formatted": "38.87",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateMAEImprovement": {
+   "key": "StatRateMAEImprovement",
+   "macro": "\\StatRateMAEImprovement",
+   "formatted": "8.9",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateMAEImprovementNull": {
+   "key": "StatRateMAEImprovementNull",
+   "macro": "\\StatRateMAEImprovementNull",
+   "formatted": "5.6",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLGOtreeNull": {
+   "key": "StatRateLGOtreeNull",
+   "macro": "\\StatRateLGOtreeNull",
+   "formatted": "0.14",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLYOtreeNull": {
+   "key": "StatRateLYOtreeNull",
+   "macro": "\\StatRateLYOtreeNull",
+   "formatted": "0.42",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLYOvsNull": {
+   "key": "StatRateLYOvsNull",
+   "macro": "\\StatRateLYOvsNull",
+   "formatted": "2.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLYOvsChamp": {
+   "key": "StatRateLYOvsChamp",
+   "macro": "\\StatRateLYOvsChamp",
+   "formatted": "4.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderCounties": {
+   "key": "StatRateLadderCounties",
+   "macro": "\\StatRateLadderCounties",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderYear": {
+   "key": "StatRateLadderYear",
+   "macro": "\\StatRateLadderYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusNChanged": {
+   "key": "StatBusNChanged",
+   "macro": "\\StatBusNChanged",
+   "formatted": "1,500",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderSteps": {
+   "key": "StatRateLadderSteps",
+   "macro": "\\StatRateLadderSteps",
+   "formatted": "1/5/10/25/50/100",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderMono": {
+   "key": "StatRateLadderMono",
+   "macro": "\\StatRateLadderMono",
+   "formatted": "monotone",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderZeroWrong": {
+   "key": "StatRateLadderZeroWrong",
+   "macro": "\\StatRateLadderZeroWrong",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusYear": {
+   "key": "StatRateBusYear",
+   "macro": "\\StatRateBusYear",
+   "formatted": "2026",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusCounties": {
+   "key": "StatRateBusCounties",
+   "macro": "\\StatRateBusCounties",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPctDivert": {
+   "key": "StatRateBusPctDivert",
+   "macro": "\\StatRateBusPctDivert",
+   "formatted": "10",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusBaseline": {
+   "key": "StatRateBusBaseline",
+   "macro": "\\StatRateBusBaseline",
+   "formatted": "417.5 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusScenario": {
+   "key": "StatRateBusScenario",
+   "macro": "\\StatRateBusScenario",
+   "formatted": "417.3 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusDiff": {
+   "key": "StatRateBusDiff",
+   "macro": "\\StatRateBusDiff",
+   "formatted": "-276.6 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusDiffCi": {
+   "key": "StatRateBusDiffCi",
+   "macro": "\\StatRateBusDiffCi",
+   "formatted": "[-288.3, -265.0] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPct": {
+   "key": "StatRateBusPct",
+   "macro": "\\StatRateBusPct",
+   "formatted": "0.066",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusSharePct": {
+   "key": "StatRateBusSharePct",
+   "macro": "\\StatRateBusSharePct",
+   "formatted": "0.66",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPctCi": {
+   "key": "StatRateBusPctCi",
+   "macro": "\\StatRateBusPctCi",
+   "formatted": "[-0.07, -0.06]%",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusDown": {
+   "key": "StatRateBusDown",
+   "macro": "\\StatRateBusDown",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusUp": {
+   "key": "StatRateBusUp",
+   "macro": "\\StatRateBusUp",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusDir": {
+   "key": "StatRateBusDir",
+   "macro": "\\StatRateBusDir",
+   "formatted": "reduction",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValN": {
+   "key": "MvsValN",
+   "macro": "\\MvsValN",
+   "formatted": "5,964,816",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValSeed": {
+   "key": "MvsValSeed",
+   "macro": "\\MvsValSeed",
+   "formatted": "42",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValFingerprint": {
+   "key": "MvsValFingerprint",
+   "macro": "\\MvsValFingerprint",
+   "formatted": "\\texttt{0b570c8c5e33eec1}",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrainPct": {
+   "key": "MvsValTrainPct",
+   "macro": "\\MvsValTrainPct",
+   "formatted": "80",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValHoldoutPct": {
+   "key": "MvsValHoldoutPct",
+   "macro": "\\MvsValHoldoutPct",
+   "formatted": "20",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValNReproductions": {
+   "key": "MvsValNReproductions",
+   "macro": "\\MvsValNReproductions",
+   "formatted": "1",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValNPollutants": {
+   "key": "MvsValNPollutants",
+   "macro": "\\MvsValNPollutants",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethObjective": {
+   "key": "MvsMethObjective",
+   "macro": "\\MvsMethObjective",
+   "formatted": "tweedie",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethVarPower": {
+   "key": "MvsMethVarPower",
+   "macro": "\\MvsMethVarPower",
+   "formatted": "1.1",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethNFeatures": {
+   "key": "MvsMethNFeatures",
+   "macro": "\\MvsMethNFeatures",
+   "formatted": "6",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethPartBTrees": {
+   "key": "MvsMethPartBTrees",
+   "macro": "\\MvsMethPartBTrees",
+   "formatted": "500",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethVersion": {
+   "key": "MvsMethVersion",
+   "macro": "\\MvsMethVersion",
+   "formatted": "\\texttt{rate_v2.0}",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethVariant": {
+   "key": "MvsMethVariant",
+   "macro": "\\MvsMethVariant",
+   "formatted": "\\texttt{RT-W}",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethWeighting": {
+   "key": "MvsMethWeighting",
+   "macro": "\\MvsMethWeighting",
+   "formatted": "VMT-weighted Part A",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethCatSmooth": {
+   "key": "MvsMethCatSmooth",
+   "macro": "\\MvsMethCatSmooth",
+   "formatted": "1.0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsMethRecipe": {
+   "key": "MvsMethRecipe",
+   "macro": "\\MvsMethRecipe",
+   "formatted": "RT-W",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoTrees": {
+   "key": "MvsCoTrees",
+   "macro": "\\MvsCoTrees",
+   "formatted": "100",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoRateMae": {
+   "key": "MvsCoRateMae",
+   "macro": "\\MvsCoRateMae",
+   "formatted": "0.3731",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoRateRSq": {
+   "key": "MvsCoRateRSq",
+   "macro": "\\MvsCoRateRSq",
+   "formatted": "0.9970",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoRateCalib": {
+   "key": "MvsCoRateCalib",
+   "macro": "\\MvsCoRateCalib",
+   "formatted": "1.0009",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoRateNeg": {
+   "key": "MvsCoRateNeg",
+   "macro": "\\MvsCoRateNeg",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoRateBTwo": {
+   "key": "MvsCoRateBTwo",
+   "macro": "\\MvsCoRateBTwo",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoGates": {
+   "key": "MvsCoGates",
+   "macro": "\\MvsCoGates",
+   "formatted": "4",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCoCalibStatus": {
+   "key": "MvsCoCalibStatus",
+   "macro": "\\MvsCoCalibStatus",
+   "formatted": "MET",
+   "source": "results/block/_stats.tex"
+  },
+  "StatPerfNRows": {
+   "key": "StatPerfNRows",
+   "macro": "\\StatPerfNRows",
+   "formatted": "308",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsNServed": {
+   "key": "MvsNServed",
+   "macro": "\\MvsNServed",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsNPassRsq": {
+   "key": "MvsNPassRsq",
+   "macro": "\\MvsNPassRsq",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsNPassCalib": {
+   "key": "MvsNPassCalib",
+   "macro": "\\MvsNPassCalib",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsNPassGates": {
+   "key": "MvsNPassGates",
+   "macro": "\\MvsNPassGates",
+   "formatted": "11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRsqGate": {
+   "key": "MvsRsqGate",
+   "macro": "\\MvsRsqGate",
+   "formatted": "0.99",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCalibLo": {
+   "key": "MvsCalibLo",
+   "macro": "\\MvsCalibLo",
+   "formatted": "0.95",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsCalibHi": {
+   "key": "MvsCalibHi",
+   "macro": "\\MvsCalibHi",
+   "formatted": "1.05",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibBandPct": {
+   "key": "StatCalibBandPct",
+   "macro": "\\StatCalibBandPct",
+   "formatted": "5",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsBTwoN": {
+   "key": "MvsBTwoN",
+   "macro": "\\MvsBTwoN",
+   "formatted": "36",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsNGates": {
+   "key": "MvsNGates",
+   "macro": "\\MvsNGates",
+   "formatted": "4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatErrorScale": {
+   "key": "StatErrorScale",
+   "macro": "\\StatErrorScale",
+   "formatted": "emissions-scale RMSE",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNFloor": {
+   "key": "StatNFloor",
+   "macro": "\\StatNFloor",
+   "formatted": "10,000",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNValTotal": {
+   "key": "StatNValTotal",
+   "macro": "\\StatNValTotal",
+   "formatted": "5,964,816",
+   "source": "results/block/_stats.tex"
+  },
+  "StatPerfSource": {
+   "key": "StatPerfSource",
+   "macro": "\\StatPerfSource",
+   "formatted": "performance.csv v3",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNCovCountyYears": {
+   "key": "StatNCovCountyYears",
+   "macro": "\\StatNCovCountyYears",
+   "formatted": "61,421",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBandFloor": {
+   "key": "StatBandFloor",
+   "macro": "\\StatBandFloor",
+   "formatted": "10,000",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBandQuantile": {
+   "key": "StatBandQuantile",
+   "macro": "\\StatBandQuantile",
+   "formatted": "95",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@98": {
+   "key": "StatMAE@98",
+   "macro": "\\StatMAE{98}",
+   "formatted": "15.44",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@98": {
+   "key": "StatRMSE@98",
+   "macro": "\\StatRMSE{98}",
+   "formatted": "281.72",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@2": {
+   "key": "StatMAE@2",
+   "macro": "\\StatMAE{2}",
+   "formatted": "0.373",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@2": {
+   "key": "StatRMSE@2",
+   "macro": "\\StatRMSE{2}",
+   "formatted": "17.09",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@3": {
+   "key": "StatMAE@3",
+   "macro": "\\StatMAE{3}",
+   "formatted": "0.0762",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@3": {
+   "key": "StatRMSE@3",
+   "macro": "\\StatRMSE{3}",
+   "formatted": "1.11",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@31": {
+   "key": "StatMAE@31",
+   "macro": "\\StatMAE{31}",
+   "formatted": "8.74e-05",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@31": {
+   "key": "StatRMSE@31",
+   "macro": "\\StatRMSE{31}",
+   "formatted": "0.00154",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@33": {
+   "key": "StatMAE@33",
+   "macro": "\\StatMAE{33}",
+   "formatted": "0.0062",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@33": {
+   "key": "StatRMSE@33",
+   "macro": "\\StatRMSE{33}",
+   "formatted": "0.0818",
+   "source": "results/block/_stats.tex"
+  },
+  "StatMAE@110": {
+   "key": "StatMAE@110",
+   "macro": "\\StatMAE{110}",
+   "formatted": "0.00326",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRMSE@110": {
+   "key": "StatRMSE@110",
+   "macro": "\\StatRMSE{110}",
+   "formatted": "0.0582",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotal@98": {
+   "key": "StatCaseOneTotal@98",
+   "macro": "\\StatCaseOneTotal{98}",
+   "formatted": "411.2 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCi@98": {
+   "key": "StatCaseOneCi@98",
+   "macro": "\\StatCaseOneCi{98}",
+   "formatted": "[403.9, 418.6] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotalCell@98": {
+   "key": "StatCaseOneTotalCell@98",
+   "macro": "\\StatCaseOneTotalCell{98}",
+   "formatted": "411.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCiCell@98": {
+   "key": "StatCaseOneCiCell@98",
+   "macro": "\\StatCaseOneCiCell{98}",
+   "formatted": "[403.9, 418.6]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTop@98": {
+   "key": "StatCaseOneTop@98",
+   "macro": "\\StatCaseOneTop{98}",
+   "formatted": "Passenger truck",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTopShare@98": {
+   "key": "StatCaseOneTopShare@98",
+   "macro": "\\StatCaseOneTopShare{98}",
+   "formatted": "43.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotal@3": {
+   "key": "StatCaseOneTotal@3",
+   "macro": "\\StatCaseOneTotal{3}",
+   "formatted": "352 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCi@3": {
+   "key": "StatCaseOneCi@3",
+   "macro": "\\StatCaseOneCi{3}",
+   "formatted": "[293, 410] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotalCell@3": {
+   "key": "StatCaseOneTotalCell@3",
+   "macro": "\\StatCaseOneTotalCell{3}",
+   "formatted": "352",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCiCell@3": {
+   "key": "StatCaseOneCiCell@3",
+   "macro": "\\StatCaseOneCiCell{3}",
+   "formatted": "[293, 410]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTop@3": {
+   "key": "StatCaseOneTop@3",
+   "macro": "\\StatCaseOneTop{3}",
+   "formatted": "Passenger truck",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTopShare@3": {
+   "key": "StatCaseOneTopShare@3",
+   "macro": "\\StatCaseOneTopShare{3}",
+   "formatted": "30.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotal@110": {
+   "key": "StatCaseOneTotal@110",
+   "macro": "\\StatCaseOneTotal{110}",
+   "formatted": "9.6 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCi@110": {
+   "key": "StatCaseOneCi@110",
+   "macro": "\\StatCaseOneCi{110}",
+   "formatted": "[6.9, 12.3] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTotalCell@110": {
+   "key": "StatCaseOneTotalCell@110",
+   "macro": "\\StatCaseOneTotalCell{110}",
+   "formatted": "9.6",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneCiCell@110": {
+   "key": "StatCaseOneCiCell@110",
+   "macro": "\\StatCaseOneCiCell{110}",
+   "formatted": "[6.9, 12.3]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTop@110": {
+   "key": "StatCaseOneTop@110",
+   "macro": "\\StatCaseOneTop{110}",
+   "formatted": "Passenger truck",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCaseOneTopShare@110": {
+   "key": "StatCaseOneTopShare@110",
+   "macro": "\\StatCaseOneTopShare{110}",
+   "formatted": "37.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@98": {
+   "key": "StatBusBaseline@98",
+   "macro": "\\StatBusBaseline{98}",
+   "formatted": "1,700,367,116",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@98": {
+   "key": "StatBusScenario@98",
+   "macro": "\\StatBusScenario{98}",
+   "formatted": "1,699,630,584",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@98": {
+   "key": "StatBusDiff@98",
+   "macro": "\\StatBusDiff{98}",
+   "formatted": "-736,532",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@98": {
+   "key": "StatBusPct@98",
+   "macro": "\\StatBusPct{98}",
+   "formatted": "-0.043",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@98": {
+   "key": "StatBusPctCell@98",
+   "macro": "\\StatBusPctCell{98}",
+   "formatted": "\\cellcolor{mvsBlue!15} -0.043",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@98": {
+   "key": "StatBusP@98",
+   "macro": "\\StatBusP{98}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@2": {
+   "key": "StatBusBaseline@2",
+   "macro": "\\StatBusBaseline{2}",
+   "formatted": "11,808,147",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@2": {
+   "key": "StatBusScenario@2",
+   "macro": "\\StatBusScenario{2}",
+   "formatted": "11,807,201",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@2": {
+   "key": "StatBusDiff@2",
+   "macro": "\\StatBusDiff{2}",
+   "formatted": "-946",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@2": {
+   "key": "StatBusPct@2",
+   "macro": "\\StatBusPct{2}",
+   "formatted": "-0.008",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@2": {
+   "key": "StatBusPctCell@2",
+   "macro": "\\StatBusPctCell{2}",
+   "formatted": "\\cellcolor{mvsBlue!3} -0.008",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@2": {
+   "key": "StatBusP@2",
+   "macro": "\\StatBusP{2}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@3": {
+   "key": "StatBusBaseline@3",
+   "macro": "\\StatBusBaseline{3}",
+   "formatted": "1,633,846",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@3": {
+   "key": "StatBusScenario@3",
+   "macro": "\\StatBusScenario{3}",
+   "formatted": "1,631,671",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@3": {
+   "key": "StatBusDiff@3",
+   "macro": "\\StatBusDiff{3}",
+   "formatted": "-2,175",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@3": {
+   "key": "StatBusPct@3",
+   "macro": "\\StatBusPct{3}",
+   "formatted": "-0.133",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@3": {
+   "key": "StatBusPctCell@3",
+   "macro": "\\StatBusPctCell{3}",
+   "formatted": "\\cellcolor{mvsBlue!45} -0.133",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@3": {
+   "key": "StatBusP@3",
+   "macro": "\\StatBusP{3}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@31": {
+   "key": "StatBusBaseline@31",
+   "macro": "\\StatBusBaseline{31}",
+   "formatted": "10,102",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@31": {
+   "key": "StatBusScenario@31",
+   "macro": "\\StatBusScenario{31}",
+   "formatted": "10,099",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@31": {
+   "key": "StatBusDiff@31",
+   "macro": "\\StatBusDiff{31}",
+   "formatted": "-2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@31": {
+   "key": "StatBusPct@31",
+   "macro": "\\StatBusPct{31}",
+   "formatted": "-0.024",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@31": {
+   "key": "StatBusPctCell@31",
+   "macro": "\\StatBusPctCell{31}",
+   "formatted": "\\cellcolor{mvsBlue!8} -0.024",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@31": {
+   "key": "StatBusP@31",
+   "macro": "\\StatBusP{31}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@33": {
+   "key": "StatBusBaseline@33",
+   "macro": "\\StatBusBaseline{33}",
+   "formatted": "214,457",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@33": {
+   "key": "StatBusScenario@33",
+   "macro": "\\StatBusScenario{33}",
+   "formatted": "214,194",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@33": {
+   "key": "StatBusDiff@33",
+   "macro": "\\StatBusDiff{33}",
+   "formatted": "-263",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@33": {
+   "key": "StatBusPct@33",
+   "macro": "\\StatBusPct{33}",
+   "formatted": "-0.123",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@33": {
+   "key": "StatBusPctCell@33",
+   "macro": "\\StatBusPctCell{33}",
+   "formatted": "\\cellcolor{mvsBlue!42} -0.123",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@33": {
+   "key": "StatBusP@33",
+   "macro": "\\StatBusP{33}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusBaseline@110": {
+   "key": "StatBusBaseline@110",
+   "macro": "\\StatBusBaseline{110}",
+   "formatted": "36,799",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusScenario@110": {
+   "key": "StatBusScenario@110",
+   "macro": "\\StatBusScenario{110}",
+   "formatted": "36,751",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusDiff@110": {
+   "key": "StatBusDiff@110",
+   "macro": "\\StatBusDiff{110}",
+   "formatted": "-49",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPct@110": {
+   "key": "StatBusPct@110",
+   "macro": "\\StatBusPct{110}",
+   "formatted": "-0.132",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusPctCell@110": {
+   "key": "StatBusPctCell@110",
+   "macro": "\\StatBusPctCell{110}",
+   "formatted": "\\cellcolor{mvsBlue!45} -0.132",
+   "source": "results/block/_stats.tex"
+  },
+  "StatBusP@110": {
+   "key": "StatBusP@110",
+   "macro": "\\StatBusP{110}",
+   "formatted": "{<}0.001",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiff@5": {
+   "key": "StatTxVmtMeanDiff@5",
+   "macro": "\\StatTxVmtMeanDiff{5}",
+   "formatted": "-757.1 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiffCell@5": {
+   "key": "StatTxVmtMeanDiffCell@5",
+   "macro": "\\StatTxVmtMeanDiffCell{5}",
+   "formatted": "\\cellcolor{mvsBlue!23} -757,064",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtCumulativeDiff@5": {
+   "key": "StatTxVmtCumulativeDiff@5",
+   "macro": "\\StatTxVmtCumulativeDiff{5}",
+   "formatted": "-757,064",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPct@5": {
+   "key": "StatTxVmtPct@5",
+   "macro": "\\StatTxVmtPct{5}",
+   "formatted": "1.26",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPctCell@5": {
+   "key": "StatTxVmtPctCell@5",
+   "macro": "\\StatTxVmtPctCell{5}",
+   "formatted": "\\cellcolor{mvsBlue!23} -1.26",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtP@5": {
+   "key": "StatTxVmtP@5",
+   "macro": "\\StatTxVmtP{5}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiff@10": {
+   "key": "StatTxVmtMeanDiff@10",
+   "macro": "\\StatTxVmtMeanDiff{10}",
+   "formatted": "-1,514.1 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiffCell@10": {
+   "key": "StatTxVmtMeanDiffCell@10",
+   "macro": "\\StatTxVmtMeanDiffCell{10}",
+   "formatted": "\\cellcolor{mvsBlue!45} -1,514,127",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtCumulativeDiff@10": {
+   "key": "StatTxVmtCumulativeDiff@10",
+   "macro": "\\StatTxVmtCumulativeDiff{10}",
+   "formatted": "-1,514,127",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPct@10": {
+   "key": "StatTxVmtPct@10",
+   "macro": "\\StatTxVmtPct{10}",
+   "formatted": "2.52",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPctCell@10": {
+   "key": "StatTxVmtPctCell@10",
+   "macro": "\\StatTxVmtPctCell{10}",
+   "formatted": "\\cellcolor{mvsBlue!45} -2.52",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtP@10": {
+   "key": "StatTxVmtP@10",
+   "macro": "\\StatTxVmtP{10}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@98@5": {
+   "key": "StatTxDiff@98@5",
+   "macro": "\\StatTxDiff{98@5}",
+   "formatted": "-757.1 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@98@5": {
+   "key": "StatTxDiffCi@98@5",
+   "macro": "\\StatTxDiffCi{98@5}",
+   "formatted": "[-763.7, -750.4] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@98@5": {
+   "key": "StatTxPct@98@5",
+   "macro": "\\StatTxPct{98@5}",
+   "formatted": "1.26",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@98@5": {
+   "key": "StatTxPctCi@98@5",
+   "macro": "\\StatTxPctCi{98@5}",
+   "formatted": "[-1.3, -1.2]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@98@10": {
+   "key": "StatTxDiff@98@10",
+   "macro": "\\StatTxDiff{98@10}",
+   "formatted": "-1,514.1 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@98@10": {
+   "key": "StatTxDiffCi@98@10",
+   "macro": "\\StatTxDiffCi{98@10}",
+   "formatted": "[-1,527.5, -1,500.8] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@98@10": {
+   "key": "StatTxPct@98@10",
+   "macro": "\\StatTxPct{98@10}",
+   "formatted": "2.52",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@98@10": {
+   "key": "StatTxPctCi@98@10",
+   "macro": "\\StatTxPctCi{98@10}",
+   "formatted": "[-2.54, -2.50]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@3@5": {
+   "key": "StatTxDiff@3@5",
+   "macro": "\\StatTxDiff{3@5}",
+   "formatted": "-260 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@3@5": {
+   "key": "StatTxDiffCi@3@5",
+   "macro": "\\StatTxDiffCi{3@5}",
+   "formatted": "[-283, -238] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@3@5": {
+   "key": "StatTxPct@3@5",
+   "macro": "\\StatTxPct{3@5}",
+   "formatted": "0.55",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@3@5": {
+   "key": "StatTxPctCi@3@5",
+   "macro": "\\StatTxPctCi{3@5}",
+   "formatted": "[-0.6, -0.5]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@3@10": {
+   "key": "StatTxDiff@3@10",
+   "macro": "\\StatTxDiff{3@10}",
+   "formatted": "-521 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@3@10": {
+   "key": "StatTxDiffCi@3@10",
+   "macro": "\\StatTxDiffCi{3@10}",
+   "formatted": "[-566, -475] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@3@10": {
+   "key": "StatTxPct@3@10",
+   "macro": "\\StatTxPct{3@10}",
+   "formatted": "1.10",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@3@10": {
+   "key": "StatTxPctCi@3@10",
+   "macro": "\\StatTxPctCi{3@10}",
+   "formatted": "[-1.2, -1.0]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@110@5": {
+   "key": "StatTxDiff@110@5",
+   "macro": "\\StatTxDiff{110@5}",
+   "formatted": "-8.7 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@110@5": {
+   "key": "StatTxDiffCi@110@5",
+   "macro": "\\StatTxDiffCi{110@5}",
+   "formatted": "[-9.9, -7.5] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@110@5": {
+   "key": "StatTxPct@110@5",
+   "macro": "\\StatTxPct{110@5}",
+   "formatted": "0.77",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@110@5": {
+   "key": "StatTxPctCi@110@5",
+   "macro": "\\StatTxPctCi{110@5}",
+   "formatted": "[-0.9, -0.7]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiff@110@10": {
+   "key": "StatTxDiff@110@10",
+   "macro": "\\StatTxDiff{110@10}",
+   "formatted": "-17.4 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxDiffCi@110@10": {
+   "key": "StatTxDiffCi@110@10",
+   "macro": "\\StatTxDiffCi{110@10}",
+   "formatted": "[-19.8, -14.9] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPct@110@10": {
+   "key": "StatTxPct@110@10",
+   "macro": "\\StatTxPct{110@10}",
+   "formatted": "1.54",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxPctCi@110@10": {
+   "key": "StatTxPctCi@110@10",
+   "macro": "\\StatTxPctCi{110@10}",
+   "formatted": "[-1.8, -1.3]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiffCi@5": {
+   "key": "StatTxVmtMeanDiffCi@5",
+   "macro": "\\StatTxVmtMeanDiffCi{5}",
+   "formatted": "[-763.7, -750.4] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtMeanDiffCi@10": {
+   "key": "StatTxVmtMeanDiffCi@10",
+   "macro": "\\StatTxVmtMeanDiffCi{10}",
+   "formatted": "[-1,527.5, -1,500.8] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPctCi@5": {
+   "key": "StatTxVmtPctCi@5",
+   "macro": "\\StatTxVmtPctCi{5}",
+   "formatted": "[-1.3, -1.2]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatTxVmtPctCi@10": {
+   "key": "StatTxVmtPctCi@10",
+   "macro": "\\StatTxVmtPctCi{10}",
+   "formatted": "[-2.54, -2.50]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2000": {
+   "key": "StatCoTwoEYear@2000",
+   "macro": "\\StatCoTwoEYear{2000}",
+   "formatted": "1,958.1 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2005": {
+   "key": "StatCoTwoEYear@2005",
+   "macro": "\\StatCoTwoEYear{2005}",
+   "formatted": "2,014.2 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2010": {
+   "key": "StatCoTwoEYear@2010",
+   "macro": "\\StatCoTwoEYear{2010}",
+   "formatted": "1,951.6 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2015": {
+   "key": "StatCoTwoEYear@2015",
+   "macro": "\\StatCoTwoEYear{2015}",
+   "formatted": "1,877.3 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2020": {
+   "key": "StatCoTwoEYear@2020",
+   "macro": "\\StatCoTwoEYear{2020}",
+   "formatted": "1,731.9 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2025": {
+   "key": "StatCoTwoEYear@2025",
+   "macro": "\\StatCoTwoEYear{2025}",
+   "formatted": "1,722.6 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2030": {
+   "key": "StatCoTwoEYear@2030",
+   "macro": "\\StatCoTwoEYear{2030}",
+   "formatted": "1,495.2 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2035": {
+   "key": "StatCoTwoEYear@2035",
+   "macro": "\\StatCoTwoEYear{2035}",
+   "formatted": "1,216.1 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2040": {
+   "key": "StatCoTwoEYear@2040",
+   "macro": "\\StatCoTwoEYear{2040}",
+   "formatted": "1,025.1 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2045": {
+   "key": "StatCoTwoEYear@2045",
+   "macro": "\\StatCoTwoEYear{2045}",
+   "formatted": "898.0 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2050": {
+   "key": "StatCoTwoEYear@2050",
+   "macro": "\\StatCoTwoEYear{2050}",
+   "formatted": "861.4 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2055": {
+   "key": "StatCoTwoEYear@2055",
+   "macro": "\\StatCoTwoEYear{2055}",
+   "formatted": "867.8 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYear@2060": {
+   "key": "StatCoTwoEYear@2060",
+   "macro": "\\StatCoTwoEYear{2060}",
+   "formatted": "891.1 million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2000": {
+   "key": "StatCoTwoEYearCi@2000",
+   "macro": "\\StatCoTwoEYearCi{2000}",
+   "formatted": "[1,956.9, 1,959.2] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2005": {
+   "key": "StatCoTwoEYearCi@2005",
+   "macro": "\\StatCoTwoEYearCi{2005}",
+   "formatted": "[2,013.0, 2,015.4] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2010": {
+   "key": "StatCoTwoEYearCi@2010",
+   "macro": "\\StatCoTwoEYearCi{2010}",
+   "formatted": "[1,950.4, 1,952.9] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2015": {
+   "key": "StatCoTwoEYearCi@2015",
+   "macro": "\\StatCoTwoEYearCi{2015}",
+   "formatted": "[1,876.1, 1,878.6] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2020": {
+   "key": "StatCoTwoEYearCi@2020",
+   "macro": "\\StatCoTwoEYearCi{2020}",
+   "formatted": "[1,730.5, 1,733.3] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2025": {
+   "key": "StatCoTwoEYearCi@2025",
+   "macro": "\\StatCoTwoEYearCi{2025}",
+   "formatted": "[1,721.1, 1,724.2] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2030": {
+   "key": "StatCoTwoEYearCi@2030",
+   "macro": "\\StatCoTwoEYearCi{2030}",
+   "formatted": "[1,493.7, 1,496.7] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2035": {
+   "key": "StatCoTwoEYearCi@2035",
+   "macro": "\\StatCoTwoEYearCi{2035}",
+   "formatted": "[1,214.7, 1,217.5] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2040": {
+   "key": "StatCoTwoEYearCi@2040",
+   "macro": "\\StatCoTwoEYearCi{2040}",
+   "formatted": "[1,023.8, 1,026.5] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2045": {
+   "key": "StatCoTwoEYearCi@2045",
+   "macro": "\\StatCoTwoEYearCi{2045}",
+   "formatted": "[896.7, 899.2] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2050": {
+   "key": "StatCoTwoEYearCi@2050",
+   "macro": "\\StatCoTwoEYearCi{2050}",
+   "formatted": "[860.1, 862.6] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2055": {
+   "key": "StatCoTwoEYearCi@2055",
+   "macro": "\\StatCoTwoEYearCi{2055}",
+   "formatted": "[866.6, 869.0] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCoTwoEYearCi@2060": {
+   "key": "StatCoTwoEYearCi@2060",
+   "macro": "\\StatCoTwoEYearCi{2060}",
+   "formatted": "[889.9, 892.3] million US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@1": {
+   "key": "StatRateLadderDiff@1",
+   "macro": "\\StatRateLadderDiff{1}",
+   "formatted": "-27.7 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@1": {
+   "key": "StatRateLadderPct@1",
+   "macro": "\\StatRateLadderPct{1}",
+   "formatted": "-0.007",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@1": {
+   "key": "StatRateLadderDiffCi@1",
+   "macro": "\\StatRateLadderDiffCi{1}",
+   "formatted": "[-28.8, -26.5] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@1": {
+   "key": "StatRateLadderPctCi@1",
+   "macro": "\\StatRateLadderPctCi{1}",
+   "formatted": "[-0.007, -0.006]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@1": {
+   "key": "StatRateLadderDown@1",
+   "macro": "\\StatRateLadderDown{1}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@1": {
+   "key": "StatRateLadderUp@1",
+   "macro": "\\StatRateLadderUp{1}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@5": {
+   "key": "StatRateLadderDiff@5",
+   "macro": "\\StatRateLadderDiff{5}",
+   "formatted": "-138.3 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@5": {
+   "key": "StatRateLadderPct@5",
+   "macro": "\\StatRateLadderPct{5}",
+   "formatted": "-0.033",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@5": {
+   "key": "StatRateLadderDiffCi@5",
+   "macro": "\\StatRateLadderDiffCi{5}",
+   "formatted": "[-144.1, -132.5] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@5": {
+   "key": "StatRateLadderPctCi@5",
+   "macro": "\\StatRateLadderPctCi{5}",
+   "formatted": "[-0.035, -0.032]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@5": {
+   "key": "StatRateLadderDown@5",
+   "macro": "\\StatRateLadderDown{5}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@5": {
+   "key": "StatRateLadderUp@5",
+   "macro": "\\StatRateLadderUp{5}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@10": {
+   "key": "StatRateLadderDiff@10",
+   "macro": "\\StatRateLadderDiff{10}",
+   "formatted": "-276.6 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@10": {
+   "key": "StatRateLadderPct@10",
+   "macro": "\\StatRateLadderPct{10}",
+   "formatted": "-0.066",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@10": {
+   "key": "StatRateLadderDiffCi@10",
+   "macro": "\\StatRateLadderDiffCi{10}",
+   "formatted": "[-288.3, -265.0] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@10": {
+   "key": "StatRateLadderPctCi@10",
+   "macro": "\\StatRateLadderPctCi{10}",
+   "formatted": "[-0.07, -0.06]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@10": {
+   "key": "StatRateLadderDown@10",
+   "macro": "\\StatRateLadderDown{10}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@10": {
+   "key": "StatRateLadderUp@10",
+   "macro": "\\StatRateLadderUp{10}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@25": {
+   "key": "StatRateLadderDiff@25",
+   "macro": "\\StatRateLadderDiff{25}",
+   "formatted": "-691.5 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@25": {
+   "key": "StatRateLadderPct@25",
+   "macro": "\\StatRateLadderPct{25}",
+   "formatted": "-0.166",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@25": {
+   "key": "StatRateLadderDiffCi@25",
+   "macro": "\\StatRateLadderDiffCi{25}",
+   "formatted": "[-720.7, -662.4] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@25": {
+   "key": "StatRateLadderPctCi@25",
+   "macro": "\\StatRateLadderPctCi{25}",
+   "formatted": "[-0.17, -0.16]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@25": {
+   "key": "StatRateLadderDown@25",
+   "macro": "\\StatRateLadderDown{25}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@25": {
+   "key": "StatRateLadderUp@25",
+   "macro": "\\StatRateLadderUp{25}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@50": {
+   "key": "StatRateLadderDiff@50",
+   "macro": "\\StatRateLadderDiff{50}",
+   "formatted": "-1,383.0 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@50": {
+   "key": "StatRateLadderPct@50",
+   "macro": "\\StatRateLadderPct{50}",
+   "formatted": "-0.331",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@50": {
+   "key": "StatRateLadderDiffCi@50",
+   "macro": "\\StatRateLadderDiffCi{50}",
+   "formatted": "[-1,441.3, -1,324.8] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@50": {
+   "key": "StatRateLadderPctCi@50",
+   "macro": "\\StatRateLadderPctCi{50}",
+   "formatted": "[-0.35, -0.32]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@50": {
+   "key": "StatRateLadderDown@50",
+   "macro": "\\StatRateLadderDown{50}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@50": {
+   "key": "StatRateLadderUp@50",
+   "macro": "\\StatRateLadderUp{50}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiff@100": {
+   "key": "StatRateLadderDiff@100",
+   "macro": "\\StatRateLadderDiff{100}",
+   "formatted": "-2,766.1 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPct@100": {
+   "key": "StatRateLadderPct@100",
+   "macro": "\\StatRateLadderPct{100}",
+   "formatted": "-0.662",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDiffCi@100": {
+   "key": "StatRateLadderDiffCi@100",
+   "macro": "\\StatRateLadderDiffCi{100}",
+   "formatted": "[-2,882.6, -2,649.5] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderPctCi@100": {
+   "key": "StatRateLadderPctCi@100",
+   "macro": "\\StatRateLadderPctCi{100}",
+   "formatted": "[-0.7, -0.6]",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderDown@100": {
+   "key": "StatRateLadderDown@100",
+   "macro": "\\StatRateLadderDown{100}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateLadderUp@100": {
+   "key": "StatRateLadderUp@100",
+   "macro": "\\StatRateLadderUp{100}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiff@98": {
+   "key": "StatRateBusPolDiff@98",
+   "macro": "\\StatRateBusPolDiff{98}",
+   "formatted": "-276.6 thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiffCi@98": {
+   "key": "StatRateBusPolDiffCi@98",
+   "macro": "\\StatRateBusPolDiffCi{98}",
+   "formatted": "[-288.3, -265.0] thousand US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPct@98": {
+   "key": "StatRateBusPolPct@98",
+   "macro": "\\StatRateBusPolPct{98}",
+   "formatted": "0.066",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPctCi@98": {
+   "key": "StatRateBusPolPctCi@98",
+   "macro": "\\StatRateBusPolPctCi{98}",
+   "formatted": "[-0.07, -0.06]%",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiff@3": {
+   "key": "StatRateBusPolDiff@3",
+   "macro": "\\StatRateBusPolDiff{3}",
+   "formatted": "-812 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiffCi@3": {
+   "key": "StatRateBusPolDiffCi@3",
+   "macro": "\\StatRateBusPolDiffCi{3}",
+   "formatted": "[-916, -708] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPct@3": {
+   "key": "StatRateBusPolPct@3",
+   "macro": "\\StatRateBusPolPct{3}",
+   "formatted": "0.234",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPctCi@3": {
+   "key": "StatRateBusPolPctCi@3",
+   "macro": "\\StatRateBusPolPctCi{3}",
+   "formatted": "[-0.3, -0.2]%",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiff@110": {
+   "key": "StatRateBusPolDiff@110",
+   "macro": "\\StatRateBusPolDiff{110}",
+   "formatted": "-20.4 US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolDiffCi@110": {
+   "key": "StatRateBusPolDiffCi@110",
+   "macro": "\\StatRateBusPolDiffCi{110}",
+   "formatted": "[-29.3, -11.6] US tons",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPct@110": {
+   "key": "StatRateBusPolPct@110",
+   "macro": "\\StatRateBusPolPct{110}",
+   "formatted": "0.253",
+   "source": "results/block/_stats.tex"
+  },
+  "StatRateBusPolPctCi@110": {
+   "key": "StatRateBusPolPctCi@110",
+   "macro": "\\StatRateBusPolPctCi{110}",
+   "formatted": "[-0.4, -0.1]%",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@98": {
+   "key": "MvsValName@98",
+   "macro": "\\MvsValName{98}",
+   "formatted": "CO2e",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@98": {
+   "key": "MvsValLabel@98",
+   "macro": "\\MvsValLabel{98}",
+   "formatted": "CO_2e",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@98": {
+   "key": "MvsValTrees@98",
+   "macro": "\\MvsValTrees{98}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@98": {
+   "key": "MvsValMeanY@98",
+   "macro": "\\MvsValMeanY{98}",
+   "formatted": "1,076",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@98": {
+   "key": "MvsChampMae@98",
+   "macro": "\\MvsChampMae{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@98": {
+   "key": "MvsChampMaePct@98",
+   "macro": "\\MvsChampMaePct{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@98": {
+   "key": "MvsChampRSq@98",
+   "macro": "\\MvsChampRSq{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@98": {
+   "key": "MvsChampRmse@98",
+   "macro": "\\MvsChampRmse{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@98": {
+   "key": "MvsChampRmsePct@98",
+   "macro": "\\MvsChampRmsePct{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@98": {
+   "key": "MvsChampNeg@98",
+   "macro": "\\MvsChampNeg{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@98": {
+   "key": "MvsChampCalib@98",
+   "macro": "\\MvsChampCalib{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@98": {
+   "key": "MvsChampCalibErr@98",
+   "macro": "\\MvsChampCalibErr{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@98": {
+   "key": "MvsChampBTwo@98",
+   "macro": "\\MvsChampBTwo{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@98": {
+   "key": "MvsRateMae@98",
+   "macro": "\\MvsRateMae{98}",
+   "formatted": "15.4418",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@98": {
+   "key": "MvsRateMaePct@98",
+   "macro": "\\MvsRateMaePct{98}",
+   "formatted": "1.4",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@98": {
+   "key": "MvsRateRSq@98",
+   "macro": "\\MvsRateRSq{98}",
+   "formatted": "0.9997",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@98": {
+   "key": "MvsRateRmse@98",
+   "macro": "\\MvsRateRmse{98}",
+   "formatted": "281.7207",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@98": {
+   "key": "MvsRateRmsePct@98",
+   "macro": "\\MvsRateRmsePct{98}",
+   "formatted": "26",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@98": {
+   "key": "MvsRateMaePctRange@98",
+   "macro": "\\MvsRateMaePctRange{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@98": {
+   "key": "MvsRateNeg@98",
+   "macro": "\\MvsRateNeg{98}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@98": {
+   "key": "MvsRateCalib@98",
+   "macro": "\\MvsRateCalib{98}",
+   "formatted": "0.9989",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@98": {
+   "key": "MvsRateCalibErr@98",
+   "macro": "\\MvsRateCalibErr{98}",
+   "formatted": "-0.11",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@98": {
+   "key": "StatCalibAbsPct@98",
+   "macro": "\\StatCalibAbsPct{98}",
+   "formatted": "0.11",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@98": {
+   "key": "MvsRateBTwo@98",
+   "macro": "\\MvsRateBTwo{98}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@98": {
+   "key": "MvsImpMaeFactor@98",
+   "macro": "\\MvsImpMaeFactor{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@98": {
+   "key": "MvsImpMaePct@98",
+   "macro": "\\MvsImpMaePct{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@98": {
+   "key": "MvsImpRmseFactor@98",
+   "macro": "\\MvsImpRmseFactor{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@98": {
+   "key": "MvsImpRSqGain@98",
+   "macro": "\\MvsImpRSqGain{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@98": {
+   "key": "MvsImpNegFixed@98",
+   "macro": "\\MvsImpNegFixed{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@98": {
+   "key": "MvsImpBTwoFixed@98",
+   "macro": "\\MvsImpBTwoFixed{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@98": {
+   "key": "MvsImpCalibFactor@98",
+   "macro": "\\MvsImpCalibFactor{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@98": {
+   "key": "MvsSubTotal@98",
+   "macro": "\\MvsSubTotal{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@98": {
+   "key": "MvsSubComparable@98",
+   "macro": "\\MvsSubComparable{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@98": {
+   "key": "MvsSubRemoved@98",
+   "macro": "\\MvsSubRemoved{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@98": {
+   "key": "MvsSubBetter@98",
+   "macro": "\\MvsSubBetter{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@98": {
+   "key": "MvsSubPctBetter@98",
+   "macro": "\\MvsSubPctBetter{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@98": {
+   "key": "MvsSubRegressed@98",
+   "macro": "\\MvsSubRegressed{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@98": {
+   "key": "MvsSubMedianRatio@98",
+   "macro": "\\MvsSubMedianRatio{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@98": {
+   "key": "MvsSubWeightedRatio@98",
+   "macro": "\\MvsSubWeightedRatio{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@98": {
+   "key": "MvsSubWorstRatio@98",
+   "macro": "\\MvsSubWorstRatio{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@98": {
+   "key": "MvsSubWorstCat@98",
+   "macro": "\\MvsSubWorstCat{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@98": {
+   "key": "MvsSubBestRatio@98",
+   "macro": "\\MvsSubBestRatio{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@98": {
+   "key": "MvsSubRateWMae@98",
+   "macro": "\\MvsSubRateWMae{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@98": {
+   "key": "MvsSubChampWMae@98",
+   "macro": "\\MvsSubChampWMae{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@98": {
+   "key": "MvsPartAMib@98",
+   "macro": "\\MvsPartAMib{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@98": {
+   "key": "MvsPartBMib@98",
+   "macro": "\\MvsPartBMib{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@98": {
+   "key": "MvsZeroInfl@98",
+   "macro": "\\MvsZeroInfl{98}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@98": {
+   "key": "MvsFtNine@98",
+   "macro": "\\MvsFtNine{98}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@110": {
+   "key": "MvsValName@110",
+   "macro": "\\MvsValName{110}",
+   "formatted": "PM2.5 exhaust",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@110": {
+   "key": "MvsValLabel@110",
+   "macro": "\\MvsValLabel{110}",
+   "formatted": "PM_{2.5}",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@110": {
+   "key": "MvsValTrees@110",
+   "macro": "\\MvsValTrees{110}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@110": {
+   "key": "MvsValMeanY@110",
+   "macro": "\\MvsValMeanY{110}",
+   "formatted": "0.06590",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@110": {
+   "key": "MvsChampMae@110",
+   "macro": "\\MvsChampMae{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@110": {
+   "key": "MvsChampMaePct@110",
+   "macro": "\\MvsChampMaePct{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@110": {
+   "key": "MvsChampRSq@110",
+   "macro": "\\MvsChampRSq{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@110": {
+   "key": "MvsChampRmse@110",
+   "macro": "\\MvsChampRmse{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@110": {
+   "key": "MvsChampRmsePct@110",
+   "macro": "\\MvsChampRmsePct{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@110": {
+   "key": "MvsChampNeg@110",
+   "macro": "\\MvsChampNeg{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@110": {
+   "key": "MvsChampCalib@110",
+   "macro": "\\MvsChampCalib{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@110": {
+   "key": "MvsChampCalibErr@110",
+   "macro": "\\MvsChampCalibErr{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@110": {
+   "key": "MvsChampBTwo@110",
+   "macro": "\\MvsChampBTwo{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@110": {
+   "key": "MvsRateMae@110",
+   "macro": "\\MvsRateMae{110}",
+   "formatted": "0.0033",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@110": {
+   "key": "MvsRateMaePct@110",
+   "macro": "\\MvsRateMaePct{110}",
+   "formatted": "4.9",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@110": {
+   "key": "MvsRateRSq@110",
+   "macro": "\\MvsRateRSq{110}",
+   "formatted": "0.9967",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@110": {
+   "key": "MvsRateRmse@110",
+   "macro": "\\MvsRateRmse{110}",
+   "formatted": "0.0582",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@110": {
+   "key": "MvsRateRmsePct@110",
+   "macro": "\\MvsRateRmsePct{110}",
+   "formatted": "88",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@110": {
+   "key": "MvsRateMaePctRange@110",
+   "macro": "\\MvsRateMaePctRange{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@110": {
+   "key": "MvsRateNeg@110",
+   "macro": "\\MvsRateNeg{110}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@110": {
+   "key": "MvsRateCalib@110",
+   "macro": "\\MvsRateCalib{110}",
+   "formatted": "0.9973",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@110": {
+   "key": "MvsRateCalibErr@110",
+   "macro": "\\MvsRateCalibErr{110}",
+   "formatted": "-0.27",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@110": {
+   "key": "StatCalibAbsPct@110",
+   "macro": "\\StatCalibAbsPct{110}",
+   "formatted": "0.27",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@110": {
+   "key": "MvsRateBTwo@110",
+   "macro": "\\MvsRateBTwo{110}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@110": {
+   "key": "MvsImpMaeFactor@110",
+   "macro": "\\MvsImpMaeFactor{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@110": {
+   "key": "MvsImpMaePct@110",
+   "macro": "\\MvsImpMaePct{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@110": {
+   "key": "MvsImpRmseFactor@110",
+   "macro": "\\MvsImpRmseFactor{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@110": {
+   "key": "MvsImpRSqGain@110",
+   "macro": "\\MvsImpRSqGain{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@110": {
+   "key": "MvsImpNegFixed@110",
+   "macro": "\\MvsImpNegFixed{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@110": {
+   "key": "MvsImpBTwoFixed@110",
+   "macro": "\\MvsImpBTwoFixed{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@110": {
+   "key": "MvsImpCalibFactor@110",
+   "macro": "\\MvsImpCalibFactor{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@110": {
+   "key": "MvsSubTotal@110",
+   "macro": "\\MvsSubTotal{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@110": {
+   "key": "MvsSubComparable@110",
+   "macro": "\\MvsSubComparable{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@110": {
+   "key": "MvsSubRemoved@110",
+   "macro": "\\MvsSubRemoved{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@110": {
+   "key": "MvsSubBetter@110",
+   "macro": "\\MvsSubBetter{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@110": {
+   "key": "MvsSubPctBetter@110",
+   "macro": "\\MvsSubPctBetter{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@110": {
+   "key": "MvsSubRegressed@110",
+   "macro": "\\MvsSubRegressed{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@110": {
+   "key": "MvsSubMedianRatio@110",
+   "macro": "\\MvsSubMedianRatio{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@110": {
+   "key": "MvsSubWeightedRatio@110",
+   "macro": "\\MvsSubWeightedRatio{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@110": {
+   "key": "MvsSubWorstRatio@110",
+   "macro": "\\MvsSubWorstRatio{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@110": {
+   "key": "MvsSubWorstCat@110",
+   "macro": "\\MvsSubWorstCat{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@110": {
+   "key": "MvsSubBestRatio@110",
+   "macro": "\\MvsSubBestRatio{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@110": {
+   "key": "MvsSubRateWMae@110",
+   "macro": "\\MvsSubRateWMae{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@110": {
+   "key": "MvsSubChampWMae@110",
+   "macro": "\\MvsSubChampWMae{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@110": {
+   "key": "MvsPartAMib@110",
+   "macro": "\\MvsPartAMib{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@110": {
+   "key": "MvsPartBMib@110",
+   "macro": "\\MvsPartBMib{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@110": {
+   "key": "MvsZeroInfl@110",
+   "macro": "\\MvsZeroInfl{110}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@110": {
+   "key": "MvsFtNine@110",
+   "macro": "\\MvsFtNine{110}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@3": {
+   "key": "MvsValName@3",
+   "macro": "\\MvsValName{3}",
+   "formatted": "NOx",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@3": {
+   "key": "MvsValLabel@3",
+   "macro": "\\MvsValLabel{3}",
+   "formatted": "NO_x",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@3": {
+   "key": "MvsValTrees@3",
+   "macro": "\\MvsValTrees{3}",
+   "formatted": "100",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@3": {
+   "key": "MvsValMeanY@3",
+   "macro": "\\MvsValMeanY{3}",
+   "formatted": "2.545",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@3": {
+   "key": "MvsChampMae@3",
+   "macro": "\\MvsChampMae{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@3": {
+   "key": "MvsChampMaePct@3",
+   "macro": "\\MvsChampMaePct{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@3": {
+   "key": "MvsChampRSq@3",
+   "macro": "\\MvsChampRSq{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@3": {
+   "key": "MvsChampRmse@3",
+   "macro": "\\MvsChampRmse{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@3": {
+   "key": "MvsChampRmsePct@3",
+   "macro": "\\MvsChampRmsePct{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@3": {
+   "key": "MvsChampNeg@3",
+   "macro": "\\MvsChampNeg{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@3": {
+   "key": "MvsChampCalib@3",
+   "macro": "\\MvsChampCalib{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@3": {
+   "key": "MvsChampCalibErr@3",
+   "macro": "\\MvsChampCalibErr{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@3": {
+   "key": "MvsChampBTwo@3",
+   "macro": "\\MvsChampBTwo{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@3": {
+   "key": "MvsRateMae@3",
+   "macro": "\\MvsRateMae{3}",
+   "formatted": "0.0762",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@3": {
+   "key": "MvsRateMaePct@3",
+   "macro": "\\MvsRateMaePct{3}",
+   "formatted": "3.0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@3": {
+   "key": "MvsRateRSq@3",
+   "macro": "\\MvsRateRSq{3}",
+   "formatted": "0.9994",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@3": {
+   "key": "MvsRateRmse@3",
+   "macro": "\\MvsRateRmse{3}",
+   "formatted": "1.1134",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@3": {
+   "key": "MvsRateRmsePct@3",
+   "macro": "\\MvsRateRmsePct{3}",
+   "formatted": "44",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@3": {
+   "key": "MvsRateMaePctRange@3",
+   "macro": "\\MvsRateMaePctRange{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@3": {
+   "key": "MvsRateNeg@3",
+   "macro": "\\MvsRateNeg{3}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@3": {
+   "key": "MvsRateCalib@3",
+   "macro": "\\MvsRateCalib{3}",
+   "formatted": "0.9997",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@3": {
+   "key": "MvsRateCalibErr@3",
+   "macro": "\\MvsRateCalibErr{3}",
+   "formatted": "-0.03",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@3": {
+   "key": "StatCalibAbsPct@3",
+   "macro": "\\StatCalibAbsPct{3}",
+   "formatted": "0.03",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@3": {
+   "key": "MvsRateBTwo@3",
+   "macro": "\\MvsRateBTwo{3}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@3": {
+   "key": "MvsImpMaeFactor@3",
+   "macro": "\\MvsImpMaeFactor{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@3": {
+   "key": "MvsImpMaePct@3",
+   "macro": "\\MvsImpMaePct{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@3": {
+   "key": "MvsImpRmseFactor@3",
+   "macro": "\\MvsImpRmseFactor{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@3": {
+   "key": "MvsImpRSqGain@3",
+   "macro": "\\MvsImpRSqGain{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@3": {
+   "key": "MvsImpNegFixed@3",
+   "macro": "\\MvsImpNegFixed{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@3": {
+   "key": "MvsImpBTwoFixed@3",
+   "macro": "\\MvsImpBTwoFixed{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@3": {
+   "key": "MvsImpCalibFactor@3",
+   "macro": "\\MvsImpCalibFactor{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@3": {
+   "key": "MvsSubTotal@3",
+   "macro": "\\MvsSubTotal{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@3": {
+   "key": "MvsSubComparable@3",
+   "macro": "\\MvsSubComparable{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@3": {
+   "key": "MvsSubRemoved@3",
+   "macro": "\\MvsSubRemoved{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@3": {
+   "key": "MvsSubBetter@3",
+   "macro": "\\MvsSubBetter{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@3": {
+   "key": "MvsSubPctBetter@3",
+   "macro": "\\MvsSubPctBetter{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@3": {
+   "key": "MvsSubRegressed@3",
+   "macro": "\\MvsSubRegressed{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@3": {
+   "key": "MvsSubMedianRatio@3",
+   "macro": "\\MvsSubMedianRatio{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@3": {
+   "key": "MvsSubWeightedRatio@3",
+   "macro": "\\MvsSubWeightedRatio{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@3": {
+   "key": "MvsSubWorstRatio@3",
+   "macro": "\\MvsSubWorstRatio{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@3": {
+   "key": "MvsSubWorstCat@3",
+   "macro": "\\MvsSubWorstCat{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@3": {
+   "key": "MvsSubBestRatio@3",
+   "macro": "\\MvsSubBestRatio{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@3": {
+   "key": "MvsSubRateWMae@3",
+   "macro": "\\MvsSubRateWMae{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@3": {
+   "key": "MvsSubChampWMae@3",
+   "macro": "\\MvsSubChampWMae{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@3": {
+   "key": "MvsPartAMib@3",
+   "macro": "\\MvsPartAMib{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@3": {
+   "key": "MvsPartBMib@3",
+   "macro": "\\MvsPartBMib{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@3": {
+   "key": "MvsZeroInfl@3",
+   "macro": "\\MvsZeroInfl{3}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@3": {
+   "key": "MvsFtNine@3",
+   "macro": "\\MvsFtNine{3}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@33": {
+   "key": "MvsValName@33",
+   "macro": "\\MvsValName{33}",
+   "formatted": "NO2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@33": {
+   "key": "MvsValLabel@33",
+   "macro": "\\MvsValLabel{33}",
+   "formatted": "NO_2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@33": {
+   "key": "MvsValTrees@33",
+   "macro": "\\MvsValTrees{33}",
+   "formatted": "100",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@33": {
+   "key": "MvsValMeanY@33",
+   "macro": "\\MvsValMeanY{33}",
+   "formatted": "0.1921",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@33": {
+   "key": "MvsChampMae@33",
+   "macro": "\\MvsChampMae{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@33": {
+   "key": "MvsChampMaePct@33",
+   "macro": "\\MvsChampMaePct{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@33": {
+   "key": "MvsChampRSq@33",
+   "macro": "\\MvsChampRSq{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@33": {
+   "key": "MvsChampRmse@33",
+   "macro": "\\MvsChampRmse{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@33": {
+   "key": "MvsChampRmsePct@33",
+   "macro": "\\MvsChampRmsePct{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@33": {
+   "key": "MvsChampNeg@33",
+   "macro": "\\MvsChampNeg{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@33": {
+   "key": "MvsChampCalib@33",
+   "macro": "\\MvsChampCalib{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@33": {
+   "key": "MvsChampCalibErr@33",
+   "macro": "\\MvsChampCalibErr{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@33": {
+   "key": "MvsChampBTwo@33",
+   "macro": "\\MvsChampBTwo{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@33": {
+   "key": "MvsRateMae@33",
+   "macro": "\\MvsRateMae{33}",
+   "formatted": "0.0062",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@33": {
+   "key": "MvsRateMaePct@33",
+   "macro": "\\MvsRateMaePct{33}",
+   "formatted": "3.2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@33": {
+   "key": "MvsRateRSq@33",
+   "macro": "\\MvsRateRSq{33}",
+   "formatted": "0.9992",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@33": {
+   "key": "MvsRateRmse@33",
+   "macro": "\\MvsRateRmse{33}",
+   "formatted": "0.0818",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@33": {
+   "key": "MvsRateRmsePct@33",
+   "macro": "\\MvsRateRmsePct{33}",
+   "formatted": "43",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@33": {
+   "key": "MvsRateMaePctRange@33",
+   "macro": "\\MvsRateMaePctRange{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@33": {
+   "key": "MvsRateNeg@33",
+   "macro": "\\MvsRateNeg{33}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@33": {
+   "key": "MvsRateCalib@33",
+   "macro": "\\MvsRateCalib{33}",
+   "formatted": "0.9995",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@33": {
+   "key": "MvsRateCalibErr@33",
+   "macro": "\\MvsRateCalibErr{33}",
+   "formatted": "-0.05",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@33": {
+   "key": "StatCalibAbsPct@33",
+   "macro": "\\StatCalibAbsPct{33}",
+   "formatted": "0.05",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@33": {
+   "key": "MvsRateBTwo@33",
+   "macro": "\\MvsRateBTwo{33}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@33": {
+   "key": "MvsImpMaeFactor@33",
+   "macro": "\\MvsImpMaeFactor{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@33": {
+   "key": "MvsImpMaePct@33",
+   "macro": "\\MvsImpMaePct{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@33": {
+   "key": "MvsImpRmseFactor@33",
+   "macro": "\\MvsImpRmseFactor{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@33": {
+   "key": "MvsImpRSqGain@33",
+   "macro": "\\MvsImpRSqGain{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@33": {
+   "key": "MvsImpNegFixed@33",
+   "macro": "\\MvsImpNegFixed{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@33": {
+   "key": "MvsImpBTwoFixed@33",
+   "macro": "\\MvsImpBTwoFixed{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@33": {
+   "key": "MvsImpCalibFactor@33",
+   "macro": "\\MvsImpCalibFactor{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@33": {
+   "key": "MvsSubTotal@33",
+   "macro": "\\MvsSubTotal{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@33": {
+   "key": "MvsSubComparable@33",
+   "macro": "\\MvsSubComparable{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@33": {
+   "key": "MvsSubRemoved@33",
+   "macro": "\\MvsSubRemoved{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@33": {
+   "key": "MvsSubBetter@33",
+   "macro": "\\MvsSubBetter{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@33": {
+   "key": "MvsSubPctBetter@33",
+   "macro": "\\MvsSubPctBetter{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@33": {
+   "key": "MvsSubRegressed@33",
+   "macro": "\\MvsSubRegressed{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@33": {
+   "key": "MvsSubMedianRatio@33",
+   "macro": "\\MvsSubMedianRatio{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@33": {
+   "key": "MvsSubWeightedRatio@33",
+   "macro": "\\MvsSubWeightedRatio{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@33": {
+   "key": "MvsSubWorstRatio@33",
+   "macro": "\\MvsSubWorstRatio{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@33": {
+   "key": "MvsSubWorstCat@33",
+   "macro": "\\MvsSubWorstCat{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@33": {
+   "key": "MvsSubBestRatio@33",
+   "macro": "\\MvsSubBestRatio{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@33": {
+   "key": "MvsSubRateWMae@33",
+   "macro": "\\MvsSubRateWMae{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@33": {
+   "key": "MvsSubChampWMae@33",
+   "macro": "\\MvsSubChampWMae{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@33": {
+   "key": "MvsPartAMib@33",
+   "macro": "\\MvsPartAMib{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@33": {
+   "key": "MvsPartBMib@33",
+   "macro": "\\MvsPartBMib{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@33": {
+   "key": "MvsZeroInfl@33",
+   "macro": "\\MvsZeroInfl{33}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@33": {
+   "key": "MvsFtNine@33",
+   "macro": "\\MvsFtNine{33}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@2": {
+   "key": "MvsValName@2",
+   "macro": "\\MvsValName{2}",
+   "formatted": "CO",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@2": {
+   "key": "MvsValLabel@2",
+   "macro": "\\MvsValLabel{2}",
+   "formatted": "CO",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@2": {
+   "key": "MvsValTrees@2",
+   "macro": "\\MvsValTrees{2}",
+   "formatted": "100",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@2": {
+   "key": "MvsValMeanY@2",
+   "macro": "\\MvsValMeanY{2}",
+   "formatted": "12.91",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@2": {
+   "key": "MvsChampMae@2",
+   "macro": "\\MvsChampMae{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@2": {
+   "key": "MvsChampMaePct@2",
+   "macro": "\\MvsChampMaePct{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@2": {
+   "key": "MvsChampRSq@2",
+   "macro": "\\MvsChampRSq{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@2": {
+   "key": "MvsChampRmse@2",
+   "macro": "\\MvsChampRmse{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@2": {
+   "key": "MvsChampRmsePct@2",
+   "macro": "\\MvsChampRmsePct{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@2": {
+   "key": "MvsChampNeg@2",
+   "macro": "\\MvsChampNeg{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@2": {
+   "key": "MvsChampCalib@2",
+   "macro": "\\MvsChampCalib{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@2": {
+   "key": "MvsChampCalibErr@2",
+   "macro": "\\MvsChampCalibErr{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@2": {
+   "key": "MvsChampBTwo@2",
+   "macro": "\\MvsChampBTwo{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@2": {
+   "key": "MvsRateMae@2",
+   "macro": "\\MvsRateMae{2}",
+   "formatted": "0.3731",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@2": {
+   "key": "MvsRateMaePct@2",
+   "macro": "\\MvsRateMaePct{2}",
+   "formatted": "2.9",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@2": {
+   "key": "MvsRateRSq@2",
+   "macro": "\\MvsRateRSq{2}",
+   "formatted": "0.9970",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@2": {
+   "key": "MvsRateRmse@2",
+   "macro": "\\MvsRateRmse{2}",
+   "formatted": "17.0907",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@2": {
+   "key": "MvsRateRmsePct@2",
+   "macro": "\\MvsRateRmsePct{2}",
+   "formatted": "132",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@2": {
+   "key": "MvsRateMaePctRange@2",
+   "macro": "\\MvsRateMaePctRange{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@2": {
+   "key": "MvsRateNeg@2",
+   "macro": "\\MvsRateNeg{2}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@2": {
+   "key": "MvsRateCalib@2",
+   "macro": "\\MvsRateCalib{2}",
+   "formatted": "1.0009",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@2": {
+   "key": "MvsRateCalibErr@2",
+   "macro": "\\MvsRateCalibErr{2}",
+   "formatted": "+0.09",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@2": {
+   "key": "StatCalibAbsPct@2",
+   "macro": "\\StatCalibAbsPct{2}",
+   "formatted": "0.09",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@2": {
+   "key": "MvsRateBTwo@2",
+   "macro": "\\MvsRateBTwo{2}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@2": {
+   "key": "MvsImpMaeFactor@2",
+   "macro": "\\MvsImpMaeFactor{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@2": {
+   "key": "MvsImpMaePct@2",
+   "macro": "\\MvsImpMaePct{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@2": {
+   "key": "MvsImpRmseFactor@2",
+   "macro": "\\MvsImpRmseFactor{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@2": {
+   "key": "MvsImpRSqGain@2",
+   "macro": "\\MvsImpRSqGain{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@2": {
+   "key": "MvsImpNegFixed@2",
+   "macro": "\\MvsImpNegFixed{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@2": {
+   "key": "MvsImpBTwoFixed@2",
+   "macro": "\\MvsImpBTwoFixed{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@2": {
+   "key": "MvsImpCalibFactor@2",
+   "macro": "\\MvsImpCalibFactor{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@2": {
+   "key": "MvsSubTotal@2",
+   "macro": "\\MvsSubTotal{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@2": {
+   "key": "MvsSubComparable@2",
+   "macro": "\\MvsSubComparable{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@2": {
+   "key": "MvsSubRemoved@2",
+   "macro": "\\MvsSubRemoved{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@2": {
+   "key": "MvsSubBetter@2",
+   "macro": "\\MvsSubBetter{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@2": {
+   "key": "MvsSubPctBetter@2",
+   "macro": "\\MvsSubPctBetter{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@2": {
+   "key": "MvsSubRegressed@2",
+   "macro": "\\MvsSubRegressed{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@2": {
+   "key": "MvsSubMedianRatio@2",
+   "macro": "\\MvsSubMedianRatio{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@2": {
+   "key": "MvsSubWeightedRatio@2",
+   "macro": "\\MvsSubWeightedRatio{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@2": {
+   "key": "MvsSubWorstRatio@2",
+   "macro": "\\MvsSubWorstRatio{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@2": {
+   "key": "MvsSubWorstCat@2",
+   "macro": "\\MvsSubWorstCat{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@2": {
+   "key": "MvsSubBestRatio@2",
+   "macro": "\\MvsSubBestRatio{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@2": {
+   "key": "MvsSubRateWMae@2",
+   "macro": "\\MvsSubRateWMae{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@2": {
+   "key": "MvsSubChampWMae@2",
+   "macro": "\\MvsSubChampWMae{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@2": {
+   "key": "MvsPartAMib@2",
+   "macro": "\\MvsPartAMib{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@2": {
+   "key": "MvsPartBMib@2",
+   "macro": "\\MvsPartBMib{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@2": {
+   "key": "MvsZeroInfl@2",
+   "macro": "\\MvsZeroInfl{2}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@2": {
+   "key": "MvsFtNine@2",
+   "macro": "\\MvsFtNine{2}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@31": {
+   "key": "MvsValName@31",
+   "macro": "\\MvsValName{31}",
+   "formatted": "SO2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@31": {
+   "key": "MvsValLabel@31",
+   "macro": "\\MvsValLabel{31}",
+   "formatted": "SO_2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@31": {
+   "key": "MvsValTrees@31",
+   "macro": "\\MvsValTrees{31}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@31": {
+   "key": "MvsValMeanY@31",
+   "macro": "\\MvsValMeanY{31}",
+   "formatted": "0.006450",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@31": {
+   "key": "MvsChampMae@31",
+   "macro": "\\MvsChampMae{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@31": {
+   "key": "MvsChampMaePct@31",
+   "macro": "\\MvsChampMaePct{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@31": {
+   "key": "MvsChampRSq@31",
+   "macro": "\\MvsChampRSq{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@31": {
+   "key": "MvsChampRmse@31",
+   "macro": "\\MvsChampRmse{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@31": {
+   "key": "MvsChampRmsePct@31",
+   "macro": "\\MvsChampRmsePct{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@31": {
+   "key": "MvsChampNeg@31",
+   "macro": "\\MvsChampNeg{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@31": {
+   "key": "MvsChampCalib@31",
+   "macro": "\\MvsChampCalib{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@31": {
+   "key": "MvsChampCalibErr@31",
+   "macro": "\\MvsChampCalibErr{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@31": {
+   "key": "MvsChampBTwo@31",
+   "macro": "\\MvsChampBTwo{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@31": {
+   "key": "MvsRateMae@31",
+   "macro": "\\MvsRateMae{31}",
+   "formatted": "0.0001",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@31": {
+   "key": "MvsRateMaePct@31",
+   "macro": "\\MvsRateMaePct{31}",
+   "formatted": "1.4",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@31": {
+   "key": "MvsRateRSq@31",
+   "macro": "\\MvsRateRSq{31}",
+   "formatted": "0.9998",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@31": {
+   "key": "MvsRateRmse@31",
+   "macro": "\\MvsRateRmse{31}",
+   "formatted": "0.0015",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@31": {
+   "key": "MvsRateRmsePct@31",
+   "macro": "\\MvsRateRmsePct{31}",
+   "formatted": "24",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@31": {
+   "key": "MvsRateMaePctRange@31",
+   "macro": "\\MvsRateMaePctRange{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@31": {
+   "key": "MvsRateNeg@31",
+   "macro": "\\MvsRateNeg{31}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@31": {
+   "key": "MvsRateCalib@31",
+   "macro": "\\MvsRateCalib{31}",
+   "formatted": "0.9988",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@31": {
+   "key": "MvsRateCalibErr@31",
+   "macro": "\\MvsRateCalibErr{31}",
+   "formatted": "-0.12",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@31": {
+   "key": "StatCalibAbsPct@31",
+   "macro": "\\StatCalibAbsPct{31}",
+   "formatted": "0.12",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@31": {
+   "key": "MvsRateBTwo@31",
+   "macro": "\\MvsRateBTwo{31}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@31": {
+   "key": "MvsImpMaeFactor@31",
+   "macro": "\\MvsImpMaeFactor{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@31": {
+   "key": "MvsImpMaePct@31",
+   "macro": "\\MvsImpMaePct{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@31": {
+   "key": "MvsImpRmseFactor@31",
+   "macro": "\\MvsImpRmseFactor{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@31": {
+   "key": "MvsImpRSqGain@31",
+   "macro": "\\MvsImpRSqGain{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@31": {
+   "key": "MvsImpNegFixed@31",
+   "macro": "\\MvsImpNegFixed{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@31": {
+   "key": "MvsImpBTwoFixed@31",
+   "macro": "\\MvsImpBTwoFixed{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@31": {
+   "key": "MvsImpCalibFactor@31",
+   "macro": "\\MvsImpCalibFactor{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@31": {
+   "key": "MvsSubTotal@31",
+   "macro": "\\MvsSubTotal{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@31": {
+   "key": "MvsSubComparable@31",
+   "macro": "\\MvsSubComparable{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@31": {
+   "key": "MvsSubRemoved@31",
+   "macro": "\\MvsSubRemoved{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@31": {
+   "key": "MvsSubBetter@31",
+   "macro": "\\MvsSubBetter{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@31": {
+   "key": "MvsSubPctBetter@31",
+   "macro": "\\MvsSubPctBetter{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@31": {
+   "key": "MvsSubRegressed@31",
+   "macro": "\\MvsSubRegressed{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@31": {
+   "key": "MvsSubMedianRatio@31",
+   "macro": "\\MvsSubMedianRatio{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@31": {
+   "key": "MvsSubWeightedRatio@31",
+   "macro": "\\MvsSubWeightedRatio{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@31": {
+   "key": "MvsSubWorstRatio@31",
+   "macro": "\\MvsSubWorstRatio{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@31": {
+   "key": "MvsSubWorstCat@31",
+   "macro": "\\MvsSubWorstCat{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@31": {
+   "key": "MvsSubBestRatio@31",
+   "macro": "\\MvsSubBestRatio{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@31": {
+   "key": "MvsSubRateWMae@31",
+   "macro": "\\MvsSubRateWMae{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@31": {
+   "key": "MvsSubChampWMae@31",
+   "macro": "\\MvsSubChampWMae{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@31": {
+   "key": "MvsPartAMib@31",
+   "macro": "\\MvsPartAMib{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@31": {
+   "key": "MvsPartBMib@31",
+   "macro": "\\MvsPartBMib{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@31": {
+   "key": "MvsZeroInfl@31",
+   "macro": "\\MvsZeroInfl{31}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@31": {
+   "key": "MvsFtNine@31",
+   "macro": "\\MvsFtNine{31}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@100": {
+   "key": "MvsValName@100",
+   "macro": "\\MvsValName{100}",
+   "formatted": "PM10 exhaust",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@100": {
+   "key": "MvsValLabel@100",
+   "macro": "\\MvsValLabel{100}",
+   "formatted": "PM_{10}",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@100": {
+   "key": "MvsValTrees@100",
+   "macro": "\\MvsValTrees{100}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@100": {
+   "key": "MvsValMeanY@100",
+   "macro": "\\MvsValMeanY{100}",
+   "formatted": "0.07235",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@100": {
+   "key": "MvsChampMae@100",
+   "macro": "\\MvsChampMae{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@100": {
+   "key": "MvsChampMaePct@100",
+   "macro": "\\MvsChampMaePct{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@100": {
+   "key": "MvsChampRSq@100",
+   "macro": "\\MvsChampRSq{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@100": {
+   "key": "MvsChampRmse@100",
+   "macro": "\\MvsChampRmse{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@100": {
+   "key": "MvsChampRmsePct@100",
+   "macro": "\\MvsChampRmsePct{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@100": {
+   "key": "MvsChampNeg@100",
+   "macro": "\\MvsChampNeg{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@100": {
+   "key": "MvsChampCalib@100",
+   "macro": "\\MvsChampCalib{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@100": {
+   "key": "MvsChampCalibErr@100",
+   "macro": "\\MvsChampCalibErr{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@100": {
+   "key": "MvsChampBTwo@100",
+   "macro": "\\MvsChampBTwo{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@100": {
+   "key": "MvsRateMae@100",
+   "macro": "\\MvsRateMae{100}",
+   "formatted": "0.0036",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@100": {
+   "key": "MvsRateMaePct@100",
+   "macro": "\\MvsRateMaePct{100}",
+   "formatted": "5.0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@100": {
+   "key": "MvsRateRSq@100",
+   "macro": "\\MvsRateRSq{100}",
+   "formatted": "0.9971",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@100": {
+   "key": "MvsRateRmse@100",
+   "macro": "\\MvsRateRmse{100}",
+   "formatted": "0.0597",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@100": {
+   "key": "MvsRateRmsePct@100",
+   "macro": "\\MvsRateRmsePct{100}",
+   "formatted": "83",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@100": {
+   "key": "MvsRateMaePctRange@100",
+   "macro": "\\MvsRateMaePctRange{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@100": {
+   "key": "MvsRateNeg@100",
+   "macro": "\\MvsRateNeg{100}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@100": {
+   "key": "MvsRateCalib@100",
+   "macro": "\\MvsRateCalib{100}",
+   "formatted": "0.9972",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@100": {
+   "key": "MvsRateCalibErr@100",
+   "macro": "\\MvsRateCalibErr{100}",
+   "formatted": "-0.28",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@100": {
+   "key": "StatCalibAbsPct@100",
+   "macro": "\\StatCalibAbsPct{100}",
+   "formatted": "0.28",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@100": {
+   "key": "MvsRateBTwo@100",
+   "macro": "\\MvsRateBTwo{100}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@100": {
+   "key": "MvsImpMaeFactor@100",
+   "macro": "\\MvsImpMaeFactor{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@100": {
+   "key": "MvsImpMaePct@100",
+   "macro": "\\MvsImpMaePct{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@100": {
+   "key": "MvsImpRmseFactor@100",
+   "macro": "\\MvsImpRmseFactor{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@100": {
+   "key": "MvsImpRSqGain@100",
+   "macro": "\\MvsImpRSqGain{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@100": {
+   "key": "MvsImpNegFixed@100",
+   "macro": "\\MvsImpNegFixed{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@100": {
+   "key": "MvsImpBTwoFixed@100",
+   "macro": "\\MvsImpBTwoFixed{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@100": {
+   "key": "MvsImpCalibFactor@100",
+   "macro": "\\MvsImpCalibFactor{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@100": {
+   "key": "MvsSubTotal@100",
+   "macro": "\\MvsSubTotal{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@100": {
+   "key": "MvsSubComparable@100",
+   "macro": "\\MvsSubComparable{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@100": {
+   "key": "MvsSubRemoved@100",
+   "macro": "\\MvsSubRemoved{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@100": {
+   "key": "MvsSubBetter@100",
+   "macro": "\\MvsSubBetter{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@100": {
+   "key": "MvsSubPctBetter@100",
+   "macro": "\\MvsSubPctBetter{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@100": {
+   "key": "MvsSubRegressed@100",
+   "macro": "\\MvsSubRegressed{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@100": {
+   "key": "MvsSubMedianRatio@100",
+   "macro": "\\MvsSubMedianRatio{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@100": {
+   "key": "MvsSubWeightedRatio@100",
+   "macro": "\\MvsSubWeightedRatio{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@100": {
+   "key": "MvsSubWorstRatio@100",
+   "macro": "\\MvsSubWorstRatio{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@100": {
+   "key": "MvsSubWorstCat@100",
+   "macro": "\\MvsSubWorstCat{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@100": {
+   "key": "MvsSubBestRatio@100",
+   "macro": "\\MvsSubBestRatio{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@100": {
+   "key": "MvsSubRateWMae@100",
+   "macro": "\\MvsSubRateWMae{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@100": {
+   "key": "MvsSubChampWMae@100",
+   "macro": "\\MvsSubChampWMae{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@100": {
+   "key": "MvsPartAMib@100",
+   "macro": "\\MvsPartAMib{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@100": {
+   "key": "MvsPartBMib@100",
+   "macro": "\\MvsPartBMib{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@100": {
+   "key": "MvsZeroInfl@100",
+   "macro": "\\MvsZeroInfl{100}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@100": {
+   "key": "MvsFtNine@100",
+   "macro": "\\MvsFtNine{100}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@116": {
+   "key": "MvsValName@116",
+   "macro": "\\MvsValName{116}",
+   "formatted": "PM2.5 brakewear",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@116": {
+   "key": "MvsValLabel@116",
+   "macro": "\\MvsValLabel{116}",
+   "formatted": "PM_{2.5} BW",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@116": {
+   "key": "MvsValTrees@116",
+   "macro": "\\MvsValTrees{116}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@116": {
+   "key": "MvsValMeanY@116",
+   "macro": "\\MvsValMeanY{116}",
+   "formatted": "0.01104",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@116": {
+   "key": "MvsChampMae@116",
+   "macro": "\\MvsChampMae{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@116": {
+   "key": "MvsChampMaePct@116",
+   "macro": "\\MvsChampMaePct{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@116": {
+   "key": "MvsChampRSq@116",
+   "macro": "\\MvsChampRSq{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@116": {
+   "key": "MvsChampRmse@116",
+   "macro": "\\MvsChampRmse{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@116": {
+   "key": "MvsChampRmsePct@116",
+   "macro": "\\MvsChampRmsePct{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@116": {
+   "key": "MvsChampNeg@116",
+   "macro": "\\MvsChampNeg{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@116": {
+   "key": "MvsChampCalib@116",
+   "macro": "\\MvsChampCalib{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@116": {
+   "key": "MvsChampCalibErr@116",
+   "macro": "\\MvsChampCalibErr{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@116": {
+   "key": "MvsChampBTwo@116",
+   "macro": "\\MvsChampBTwo{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@116": {
+   "key": "MvsRateMae@116",
+   "macro": "\\MvsRateMae{116}",
+   "formatted": "0.0001",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@116": {
+   "key": "MvsRateMaePct@116",
+   "macro": "\\MvsRateMaePct{116}",
+   "formatted": "1.1",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@116": {
+   "key": "MvsRateRSq@116",
+   "macro": "\\MvsRateRSq{116}",
+   "formatted": "0.9999",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@116": {
+   "key": "MvsRateRmse@116",
+   "macro": "\\MvsRateRmse{116}",
+   "formatted": "0.0015",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@116": {
+   "key": "MvsRateRmsePct@116",
+   "macro": "\\MvsRateRmsePct{116}",
+   "formatted": "14",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@116": {
+   "key": "MvsRateMaePctRange@116",
+   "macro": "\\MvsRateMaePctRange{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@116": {
+   "key": "MvsRateNeg@116",
+   "macro": "\\MvsRateNeg{116}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@116": {
+   "key": "MvsRateCalib@116",
+   "macro": "\\MvsRateCalib{116}",
+   "formatted": "0.9992",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@116": {
+   "key": "MvsRateCalibErr@116",
+   "macro": "\\MvsRateCalibErr{116}",
+   "formatted": "-0.08",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@116": {
+   "key": "StatCalibAbsPct@116",
+   "macro": "\\StatCalibAbsPct{116}",
+   "formatted": "0.08",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@116": {
+   "key": "MvsRateBTwo@116",
+   "macro": "\\MvsRateBTwo{116}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@116": {
+   "key": "MvsImpMaeFactor@116",
+   "macro": "\\MvsImpMaeFactor{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@116": {
+   "key": "MvsImpMaePct@116",
+   "macro": "\\MvsImpMaePct{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@116": {
+   "key": "MvsImpRmseFactor@116",
+   "macro": "\\MvsImpRmseFactor{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@116": {
+   "key": "MvsImpRSqGain@116",
+   "macro": "\\MvsImpRSqGain{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@116": {
+   "key": "MvsImpNegFixed@116",
+   "macro": "\\MvsImpNegFixed{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@116": {
+   "key": "MvsImpBTwoFixed@116",
+   "macro": "\\MvsImpBTwoFixed{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@116": {
+   "key": "MvsImpCalibFactor@116",
+   "macro": "\\MvsImpCalibFactor{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@116": {
+   "key": "MvsSubTotal@116",
+   "macro": "\\MvsSubTotal{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@116": {
+   "key": "MvsSubComparable@116",
+   "macro": "\\MvsSubComparable{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@116": {
+   "key": "MvsSubRemoved@116",
+   "macro": "\\MvsSubRemoved{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@116": {
+   "key": "MvsSubBetter@116",
+   "macro": "\\MvsSubBetter{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@116": {
+   "key": "MvsSubPctBetter@116",
+   "macro": "\\MvsSubPctBetter{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@116": {
+   "key": "MvsSubRegressed@116",
+   "macro": "\\MvsSubRegressed{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@116": {
+   "key": "MvsSubMedianRatio@116",
+   "macro": "\\MvsSubMedianRatio{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@116": {
+   "key": "MvsSubWeightedRatio@116",
+   "macro": "\\MvsSubWeightedRatio{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@116": {
+   "key": "MvsSubWorstRatio@116",
+   "macro": "\\MvsSubWorstRatio{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@116": {
+   "key": "MvsSubWorstCat@116",
+   "macro": "\\MvsSubWorstCat{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@116": {
+   "key": "MvsSubBestRatio@116",
+   "macro": "\\MvsSubBestRatio{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@116": {
+   "key": "MvsSubRateWMae@116",
+   "macro": "\\MvsSubRateWMae{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@116": {
+   "key": "MvsSubChampWMae@116",
+   "macro": "\\MvsSubChampWMae{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@116": {
+   "key": "MvsPartAMib@116",
+   "macro": "\\MvsPartAMib{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@116": {
+   "key": "MvsPartBMib@116",
+   "macro": "\\MvsPartBMib{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@116": {
+   "key": "MvsZeroInfl@116",
+   "macro": "\\MvsZeroInfl{116}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@116": {
+   "key": "MvsFtNine@116",
+   "macro": "\\MvsFtNine{116}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@117": {
+   "key": "MvsValName@117",
+   "macro": "\\MvsValName{117}",
+   "formatted": "PM2.5 tirewear",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@117": {
+   "key": "MvsValLabel@117",
+   "macro": "\\MvsValLabel{117}",
+   "formatted": "PM_{2.5} TW",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@117": {
+   "key": "MvsValTrees@117",
+   "macro": "\\MvsValTrees{117}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@117": {
+   "key": "MvsValMeanY@117",
+   "macro": "\\MvsValMeanY{117}",
+   "formatted": "0.003851",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@117": {
+   "key": "MvsChampMae@117",
+   "macro": "\\MvsChampMae{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@117": {
+   "key": "MvsChampMaePct@117",
+   "macro": "\\MvsChampMaePct{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@117": {
+   "key": "MvsChampRSq@117",
+   "macro": "\\MvsChampRSq{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@117": {
+   "key": "MvsChampRmse@117",
+   "macro": "\\MvsChampRmse{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@117": {
+   "key": "MvsChampRmsePct@117",
+   "macro": "\\MvsChampRmsePct{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@117": {
+   "key": "MvsChampNeg@117",
+   "macro": "\\MvsChampNeg{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@117": {
+   "key": "MvsChampCalib@117",
+   "macro": "\\MvsChampCalib{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@117": {
+   "key": "MvsChampCalibErr@117",
+   "macro": "\\MvsChampCalibErr{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@117": {
+   "key": "MvsChampBTwo@117",
+   "macro": "\\MvsChampBTwo{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@117": {
+   "key": "MvsRateMae@117",
+   "macro": "\\MvsRateMae{117}",
+   "formatted": "0.0000",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@117": {
+   "key": "MvsRateMaePct@117",
+   "macro": "\\MvsRateMaePct{117}",
+   "formatted": "0.2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@117": {
+   "key": "MvsRateRSq@117",
+   "macro": "\\MvsRateRSq{117}",
+   "formatted": "1.0000",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@117": {
+   "key": "MvsRateRmse@117",
+   "macro": "\\MvsRateRmse{117}",
+   "formatted": "0.0002",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@117": {
+   "key": "MvsRateRmsePct@117",
+   "macro": "\\MvsRateRmsePct{117}",
+   "formatted": "5",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@117": {
+   "key": "MvsRateMaePctRange@117",
+   "macro": "\\MvsRateMaePctRange{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@117": {
+   "key": "MvsRateNeg@117",
+   "macro": "\\MvsRateNeg{117}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@117": {
+   "key": "MvsRateCalib@117",
+   "macro": "\\MvsRateCalib{117}",
+   "formatted": "0.9999",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@117": {
+   "key": "MvsRateCalibErr@117",
+   "macro": "\\MvsRateCalibErr{117}",
+   "formatted": "-0.01",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@117": {
+   "key": "StatCalibAbsPct@117",
+   "macro": "\\StatCalibAbsPct{117}",
+   "formatted": "0.01",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@117": {
+   "key": "MvsRateBTwo@117",
+   "macro": "\\MvsRateBTwo{117}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@117": {
+   "key": "MvsImpMaeFactor@117",
+   "macro": "\\MvsImpMaeFactor{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@117": {
+   "key": "MvsImpMaePct@117",
+   "macro": "\\MvsImpMaePct{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@117": {
+   "key": "MvsImpRmseFactor@117",
+   "macro": "\\MvsImpRmseFactor{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@117": {
+   "key": "MvsImpRSqGain@117",
+   "macro": "\\MvsImpRSqGain{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@117": {
+   "key": "MvsImpNegFixed@117",
+   "macro": "\\MvsImpNegFixed{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@117": {
+   "key": "MvsImpBTwoFixed@117",
+   "macro": "\\MvsImpBTwoFixed{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@117": {
+   "key": "MvsImpCalibFactor@117",
+   "macro": "\\MvsImpCalibFactor{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@117": {
+   "key": "MvsSubTotal@117",
+   "macro": "\\MvsSubTotal{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@117": {
+   "key": "MvsSubComparable@117",
+   "macro": "\\MvsSubComparable{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@117": {
+   "key": "MvsSubRemoved@117",
+   "macro": "\\MvsSubRemoved{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@117": {
+   "key": "MvsSubBetter@117",
+   "macro": "\\MvsSubBetter{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@117": {
+   "key": "MvsSubPctBetter@117",
+   "macro": "\\MvsSubPctBetter{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@117": {
+   "key": "MvsSubRegressed@117",
+   "macro": "\\MvsSubRegressed{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@117": {
+   "key": "MvsSubMedianRatio@117",
+   "macro": "\\MvsSubMedianRatio{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@117": {
+   "key": "MvsSubWeightedRatio@117",
+   "macro": "\\MvsSubWeightedRatio{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@117": {
+   "key": "MvsSubWorstRatio@117",
+   "macro": "\\MvsSubWorstRatio{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@117": {
+   "key": "MvsSubWorstCat@117",
+   "macro": "\\MvsSubWorstCat{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@117": {
+   "key": "MvsSubBestRatio@117",
+   "macro": "\\MvsSubBestRatio{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@117": {
+   "key": "MvsSubRateWMae@117",
+   "macro": "\\MvsSubRateWMae{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@117": {
+   "key": "MvsSubChampWMae@117",
+   "macro": "\\MvsSubChampWMae{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@117": {
+   "key": "MvsPartAMib@117",
+   "macro": "\\MvsPartAMib{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@117": {
+   "key": "MvsPartBMib@117",
+   "macro": "\\MvsPartBMib{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@117": {
+   "key": "MvsZeroInfl@117",
+   "macro": "\\MvsZeroInfl{117}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@117": {
+   "key": "MvsFtNine@117",
+   "macro": "\\MvsFtNine{117}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@106": {
+   "key": "MvsValName@106",
+   "macro": "\\MvsValName{106}",
+   "formatted": "PM10 brakewear",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@106": {
+   "key": "MvsValLabel@106",
+   "macro": "\\MvsValLabel{106}",
+   "formatted": "PM_{10} BW",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@106": {
+   "key": "MvsValTrees@106",
+   "macro": "\\MvsValTrees{106}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@106": {
+   "key": "MvsValMeanY@106",
+   "macro": "\\MvsValMeanY{106}",
+   "formatted": "0.04911",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@106": {
+   "key": "MvsChampMae@106",
+   "macro": "\\MvsChampMae{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@106": {
+   "key": "MvsChampMaePct@106",
+   "macro": "\\MvsChampMaePct{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@106": {
+   "key": "MvsChampRSq@106",
+   "macro": "\\MvsChampRSq{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@106": {
+   "key": "MvsChampRmse@106",
+   "macro": "\\MvsChampRmse{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@106": {
+   "key": "MvsChampRmsePct@106",
+   "macro": "\\MvsChampRmsePct{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@106": {
+   "key": "MvsChampNeg@106",
+   "macro": "\\MvsChampNeg{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@106": {
+   "key": "MvsChampCalib@106",
+   "macro": "\\MvsChampCalib{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@106": {
+   "key": "MvsChampCalibErr@106",
+   "macro": "\\MvsChampCalibErr{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@106": {
+   "key": "MvsChampBTwo@106",
+   "macro": "\\MvsChampBTwo{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@106": {
+   "key": "MvsRateMae@106",
+   "macro": "\\MvsRateMae{106}",
+   "formatted": "0.0006",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@106": {
+   "key": "MvsRateMaePct@106",
+   "macro": "\\MvsRateMaePct{106}",
+   "formatted": "1.2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@106": {
+   "key": "MvsRateRSq@106",
+   "macro": "\\MvsRateRSq{106}",
+   "formatted": "0.9998",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@106": {
+   "key": "MvsRateRmse@106",
+   "macro": "\\MvsRateRmse{106}",
+   "formatted": "0.0163",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@106": {
+   "key": "MvsRateRmsePct@106",
+   "macro": "\\MvsRateRmsePct{106}",
+   "formatted": "33",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@106": {
+   "key": "MvsRateMaePctRange@106",
+   "macro": "\\MvsRateMaePctRange{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@106": {
+   "key": "MvsRateNeg@106",
+   "macro": "\\MvsRateNeg{106}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@106": {
+   "key": "MvsRateCalib@106",
+   "macro": "\\MvsRateCalib{106}",
+   "formatted": "0.9991",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@106": {
+   "key": "MvsRateCalibErr@106",
+   "macro": "\\MvsRateCalibErr{106}",
+   "formatted": "-0.09",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@106": {
+   "key": "StatCalibAbsPct@106",
+   "macro": "\\StatCalibAbsPct{106}",
+   "formatted": "0.09",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@106": {
+   "key": "MvsRateBTwo@106",
+   "macro": "\\MvsRateBTwo{106}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@106": {
+   "key": "MvsImpMaeFactor@106",
+   "macro": "\\MvsImpMaeFactor{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@106": {
+   "key": "MvsImpMaePct@106",
+   "macro": "\\MvsImpMaePct{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@106": {
+   "key": "MvsImpRmseFactor@106",
+   "macro": "\\MvsImpRmseFactor{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@106": {
+   "key": "MvsImpRSqGain@106",
+   "macro": "\\MvsImpRSqGain{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@106": {
+   "key": "MvsImpNegFixed@106",
+   "macro": "\\MvsImpNegFixed{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@106": {
+   "key": "MvsImpBTwoFixed@106",
+   "macro": "\\MvsImpBTwoFixed{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@106": {
+   "key": "MvsImpCalibFactor@106",
+   "macro": "\\MvsImpCalibFactor{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@106": {
+   "key": "MvsSubTotal@106",
+   "macro": "\\MvsSubTotal{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@106": {
+   "key": "MvsSubComparable@106",
+   "macro": "\\MvsSubComparable{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@106": {
+   "key": "MvsSubRemoved@106",
+   "macro": "\\MvsSubRemoved{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@106": {
+   "key": "MvsSubBetter@106",
+   "macro": "\\MvsSubBetter{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@106": {
+   "key": "MvsSubPctBetter@106",
+   "macro": "\\MvsSubPctBetter{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@106": {
+   "key": "MvsSubRegressed@106",
+   "macro": "\\MvsSubRegressed{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@106": {
+   "key": "MvsSubMedianRatio@106",
+   "macro": "\\MvsSubMedianRatio{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@106": {
+   "key": "MvsSubWeightedRatio@106",
+   "macro": "\\MvsSubWeightedRatio{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@106": {
+   "key": "MvsSubWorstRatio@106",
+   "macro": "\\MvsSubWorstRatio{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@106": {
+   "key": "MvsSubWorstCat@106",
+   "macro": "\\MvsSubWorstCat{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@106": {
+   "key": "MvsSubBestRatio@106",
+   "macro": "\\MvsSubBestRatio{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@106": {
+   "key": "MvsSubRateWMae@106",
+   "macro": "\\MvsSubRateWMae{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@106": {
+   "key": "MvsSubChampWMae@106",
+   "macro": "\\MvsSubChampWMae{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@106": {
+   "key": "MvsPartAMib@106",
+   "macro": "\\MvsPartAMib{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@106": {
+   "key": "MvsPartBMib@106",
+   "macro": "\\MvsPartBMib{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@106": {
+   "key": "MvsZeroInfl@106",
+   "macro": "\\MvsZeroInfl{106}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@106": {
+   "key": "MvsFtNine@106",
+   "macro": "\\MvsFtNine{106}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValName@107": {
+   "key": "MvsValName@107",
+   "macro": "\\MvsValName{107}",
+   "formatted": "PM10 tirewear",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValLabel@107": {
+   "key": "MvsValLabel@107",
+   "macro": "\\MvsValLabel{107}",
+   "formatted": "PM_{10} TW",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValTrees@107": {
+   "key": "MvsValTrees@107",
+   "macro": "\\MvsValTrees{107}",
+   "formatted": "50",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsValMeanY@107": {
+   "key": "MvsValMeanY@107",
+   "macro": "\\MvsValMeanY{107}",
+   "formatted": "0.02568",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMae@107": {
+   "key": "MvsChampMae@107",
+   "macro": "\\MvsChampMae{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampMaePct@107": {
+   "key": "MvsChampMaePct@107",
+   "macro": "\\MvsChampMaePct{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRSq@107": {
+   "key": "MvsChampRSq@107",
+   "macro": "\\MvsChampRSq{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmse@107": {
+   "key": "MvsChampRmse@107",
+   "macro": "\\MvsChampRmse{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampRmsePct@107": {
+   "key": "MvsChampRmsePct@107",
+   "macro": "\\MvsChampRmsePct{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampNeg@107": {
+   "key": "MvsChampNeg@107",
+   "macro": "\\MvsChampNeg{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalib@107": {
+   "key": "MvsChampCalib@107",
+   "macro": "\\MvsChampCalib{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampCalibErr@107": {
+   "key": "MvsChampCalibErr@107",
+   "macro": "\\MvsChampCalibErr{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsChampBTwo@107": {
+   "key": "MvsChampBTwo@107",
+   "macro": "\\MvsChampBTwo{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMae@107": {
+   "key": "MvsRateMae@107",
+   "macro": "\\MvsRateMae{107}",
+   "formatted": "0.0000",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePct@107": {
+   "key": "MvsRateMaePct@107",
+   "macro": "\\MvsRateMaePct{107}",
+   "formatted": "0.2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRSq@107": {
+   "key": "MvsRateRSq@107",
+   "macro": "\\MvsRateRSq{107}",
+   "formatted": "1.0000",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmse@107": {
+   "key": "MvsRateRmse@107",
+   "macro": "\\MvsRateRmse{107}",
+   "formatted": "0.0006",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateRmsePct@107": {
+   "key": "MvsRateRmsePct@107",
+   "macro": "\\MvsRateRmsePct{107}",
+   "formatted": "2",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateMaePctRange@107": {
+   "key": "MvsRateMaePctRange@107",
+   "macro": "\\MvsRateMaePctRange{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateNeg@107": {
+   "key": "MvsRateNeg@107",
+   "macro": "\\MvsRateNeg{107}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalib@107": {
+   "key": "MvsRateCalib@107",
+   "macro": "\\MvsRateCalib{107}",
+   "formatted": "0.9999",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateCalibErr@107": {
+   "key": "MvsRateCalibErr@107",
+   "macro": "\\MvsRateCalibErr{107}",
+   "formatted": "-0.01",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCalibAbsPct@107": {
+   "key": "StatCalibAbsPct@107",
+   "macro": "\\StatCalibAbsPct{107}",
+   "formatted": "0.01",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsRateBTwo@107": {
+   "key": "MvsRateBTwo@107",
+   "macro": "\\MvsRateBTwo{107}",
+   "formatted": "0",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaeFactor@107": {
+   "key": "MvsImpMaeFactor@107",
+   "macro": "\\MvsImpMaeFactor{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpMaePct@107": {
+   "key": "MvsImpMaePct@107",
+   "macro": "\\MvsImpMaePct{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRmseFactor@107": {
+   "key": "MvsImpRmseFactor@107",
+   "macro": "\\MvsImpRmseFactor{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpRSqGain@107": {
+   "key": "MvsImpRSqGain@107",
+   "macro": "\\MvsImpRSqGain{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpNegFixed@107": {
+   "key": "MvsImpNegFixed@107",
+   "macro": "\\MvsImpNegFixed{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpBTwoFixed@107": {
+   "key": "MvsImpBTwoFixed@107",
+   "macro": "\\MvsImpBTwoFixed{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsImpCalibFactor@107": {
+   "key": "MvsImpCalibFactor@107",
+   "macro": "\\MvsImpCalibFactor{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubTotal@107": {
+   "key": "MvsSubTotal@107",
+   "macro": "\\MvsSubTotal{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubComparable@107": {
+   "key": "MvsSubComparable@107",
+   "macro": "\\MvsSubComparable{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRemoved@107": {
+   "key": "MvsSubRemoved@107",
+   "macro": "\\MvsSubRemoved{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBetter@107": {
+   "key": "MvsSubBetter@107",
+   "macro": "\\MvsSubBetter{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubPctBetter@107": {
+   "key": "MvsSubPctBetter@107",
+   "macro": "\\MvsSubPctBetter{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRegressed@107": {
+   "key": "MvsSubRegressed@107",
+   "macro": "\\MvsSubRegressed{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubMedianRatio@107": {
+   "key": "MvsSubMedianRatio@107",
+   "macro": "\\MvsSubMedianRatio{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWeightedRatio@107": {
+   "key": "MvsSubWeightedRatio@107",
+   "macro": "\\MvsSubWeightedRatio{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstRatio@107": {
+   "key": "MvsSubWorstRatio@107",
+   "macro": "\\MvsSubWorstRatio{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubWorstCat@107": {
+   "key": "MvsSubWorstCat@107",
+   "macro": "\\MvsSubWorstCat{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubBestRatio@107": {
+   "key": "MvsSubBestRatio@107",
+   "macro": "\\MvsSubBestRatio{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubRateWMae@107": {
+   "key": "MvsSubRateWMae@107",
+   "macro": "\\MvsSubRateWMae{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsSubChampWMae@107": {
+   "key": "MvsSubChampWMae@107",
+   "macro": "\\MvsSubChampWMae{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartAMib@107": {
+   "key": "MvsPartAMib@107",
+   "macro": "\\MvsPartAMib{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsPartBMib@107": {
+   "key": "MvsPartBMib@107",
+   "macro": "\\MvsPartBMib{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsZeroInfl@107": {
+   "key": "MvsZeroInfl@107",
+   "macro": "\\MvsZeroInfl{107}",
+   "formatted": "--",
+   "source": "results/block/_stats.tex"
+  },
+  "MvsFtNine@107": {
+   "key": "MvsFtNine@107",
+   "macro": "\\MvsFtNine{107}",
+   "formatted": "yes",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestName@98": {
+   "key": "StatStratumBestName@98",
+   "macro": "\\StatStratumBestName{98}",
+   "formatted": "School Bus (43) --- Compressed Natural Gas (CNG) (3)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestRmse@98": {
+   "key": "StatStratumBestRmse@98",
+   "macro": "\\StatStratumBestRmse{98}",
+   "formatted": "1.38",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstName@98": {
+   "key": "StatStratumWorstName@98",
+   "macro": "\\StatStratumWorstName{98}",
+   "formatted": "Passenger Car (21) --- Gasoline (1)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstRmse@98": {
+   "key": "StatStratumWorstRmse@98",
+   "macro": "\\StatStratumWorstRmse{98}",
+   "formatted": "2,147.95",
+   "source": "results/block/_stats.tex"
+  },
+  "StatOverallRmse@98": {
+   "key": "StatOverallRmse@98",
+   "macro": "\\StatOverallRmse{98}",
+   "formatted": "281.72",
+   "source": "results/block/_stats.tex"
+  },
+  "StatGeneratedAt@98": {
+   "key": "StatGeneratedAt@98",
+   "macro": "\\StatGeneratedAt{98}",
+   "formatted": "2026-10-05 18:34:59.873416",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestName@3": {
+   "key": "StatStratumBestName@3",
+   "macro": "\\StatStratumBestName{3}",
+   "formatted": "School Bus (43) --- Compressed Natural Gas (CNG) (3)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestRmse@3": {
+   "key": "StatStratumBestRmse@3",
+   "macro": "\\StatStratumBestRmse{3}",
+   "formatted": "0.00460",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstName@3": {
+   "key": "StatStratumWorstName@3",
+   "macro": "\\StatStratumWorstName{3}",
+   "formatted": "Passenger Car (21) --- Gasoline (1)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstRmse@3": {
+   "key": "StatStratumWorstRmse@3",
+   "macro": "\\StatStratumWorstRmse{3}",
+   "formatted": "5.96",
+   "source": "results/block/_stats.tex"
+  },
+  "StatOverallRmse@3": {
+   "key": "StatOverallRmse@3",
+   "macro": "\\StatOverallRmse{3}",
+   "formatted": "1.11",
+   "source": "results/block/_stats.tex"
+  },
+  "StatGeneratedAt@3": {
+   "key": "StatGeneratedAt@3",
+   "macro": "\\StatGeneratedAt{3}",
+   "formatted": "2026-10-05 17:37:21.213337",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestName@110": {
+   "key": "StatStratumBestName@110",
+   "macro": "\\StatStratumBestName{110}",
+   "formatted": "Single Unit Long-haul Truck (53) --- Compressed Natural Gas (CNG) (3)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumBestRmse@110": {
+   "key": "StatStratumBestRmse@110",
+   "macro": "\\StatStratumBestRmse{110}",
+   "formatted": "0.0000616",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstName@110": {
+   "key": "StatStratumWorstName@110",
+   "macro": "\\StatStratumWorstName{110}",
+   "formatted": "Passenger Car (21) --- Gasoline (1)",
+   "source": "results/block/_stats.tex"
+  },
+  "StatStratumWorstRmse@110": {
+   "key": "StatStratumWorstRmse@110",
+   "macro": "\\StatStratumWorstRmse{110}",
+   "formatted": "0.384",
+   "source": "results/block/_stats.tex"
+  },
+  "StatOverallRmse@110": {
+   "key": "StatOverallRmse@110",
+   "macro": "\\StatOverallRmse{110}",
+   "formatted": "0.0582",
+   "source": "results/block/_stats.tex"
+  },
+  "StatGeneratedAt@110": {
+   "key": "StatGeneratedAt@110",
+   "macro": "\\StatGeneratedAt{110}",
+   "formatted": "2026-10-05 18:41:37.723878",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovTotal@98": {
+   "key": "StatCovTotal@98",
+   "macro": "\\StatCovTotal{98}",
+   "formatted": "99.0",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovRowOOS@98": {
+   "key": "StatCovRowOOS@98",
+   "macro": "\\StatCovRowOOS{98}",
+   "formatted": "95.8",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovLargeRow@98": {
+   "key": "StatCovLargeRow@98",
+   "macro": "\\StatCovLargeRow{98}",
+   "formatted": "97",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovTotal@3": {
+   "key": "StatCovTotal@3",
+   "macro": "\\StatCovTotal{3}",
+   "formatted": "99.4",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovRowOOS@3": {
+   "key": "StatCovRowOOS@3",
+   "macro": "\\StatCovRowOOS{3}",
+   "formatted": "96.1",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovLargeRow@3": {
+   "key": "StatCovLargeRow@3",
+   "macro": "\\StatCovLargeRow{3}",
+   "formatted": "94",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovTotal@110": {
+   "key": "StatCovTotal@110",
+   "macro": "\\StatCovTotal{110}",
+   "formatted": "99.3",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovRowOOS@110": {
+   "key": "StatCovRowOOS@110",
+   "macro": "\\StatCovRowOOS{110}",
+   "formatted": "96.2",
+   "source": "results/block/_stats.tex"
+  },
+  "StatCovLargeRow@110": {
+   "key": "StatCovLargeRow@110",
+   "macro": "\\StatCovLargeRow{110}",
+   "formatted": "93",
+   "source": "results/block/_stats.tex"
+  }
+ },
+ "claims": {
+  "tompkins_total_98": {
+   "key": "tompkins_total_98",
+   "value": 411235.8158,
+   "unit": "US tons",
+   "ci_lo": 403889.603759899,
+   "ci_hi": 418582.027840101,
+   "se": null,
+   "formatted": "411.2 thousand US tons",
+   "formatted_ci": "[403.9, 418.6] thousand US tons",
+   "pollutant": "98",
+   "year": 2026,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_total_3": {
+   "key": "tompkins_total_3",
+   "value": 351.6893,
+   "unit": "US tons",
+   "ci_lo": 292.887226750153,
+   "ci_hi": 410.491373249847,
+   "se": null,
+   "formatted": "352 US tons",
+   "formatted_ci": "[293, 410] US tons",
+   "pollutant": "3",
+   "year": 2026,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_total_110": {
+   "key": "tompkins_total_110",
+   "value": 9.5983007321,
+   "unit": "US tons",
+   "ci_lo": 6.91317054327942,
+   "ci_hi": 12.2834309209206,
+   "se": null,
+   "formatted": "9.6 US tons",
+   "formatted_ci": "[6.9, 12.3] US tons",
+   "pollutant": "110",
+   "year": 2026,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_5_98": {
+   "key": "texas_pc_5_98",
+   "value": -757063.527800001,
+   "unit": "US tons",
+   "ci_lo": -763747.396939316,
+   "ci_hi": -750379.658660687,
+   "se": null,
+   "formatted": "-757.1 thousand US tons",
+   "formatted_ci": "[-763.7, -750.4] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_10_98": {
+   "key": "texas_pc_10_98",
+   "value": -1514127.0549,
+   "unit": "US tons",
+   "ci_lo": -1527494.79317863,
+   "ci_hi": -1500759.31662137,
+   "se": null,
+   "formatted": "-1,514.1 thousand US tons",
+   "formatted_ci": "[-1,527.5, -1,500.8] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_5_3": {
+   "key": "texas_pc_5_3",
+   "value": -260.2839,
+   "unit": "US tons",
+   "ci_lo": -282.901142743405,
+   "ci_hi": -237.666657256595,
+   "se": null,
+   "formatted": "-260 US tons",
+   "formatted_ci": "[-283, -238] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_10_3": {
+   "key": "texas_pc_10_3",
+   "value": -520.5682,
+   "unit": "US tons",
+   "ci_lo": -565.80268548681,
+   "ci_hi": -475.33371451319,
+   "se": null,
+   "formatted": "-521 US tons",
+   "formatted_ci": "[-566, -475] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_5_110": {
+   "key": "texas_pc_5_110",
+   "value": -8.6829,
+   "unit": "US tons",
+   "ci_lo": -9.9130514763635,
+   "ci_hi": -7.4527485236365,
+   "se": null,
+   "formatted": "-8.7 US tons",
+   "formatted_ci": "[-9.9, -7.5] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "texas_pc_10_110": {
+   "key": "texas_pc_10_110",
+   "value": -17.3661,
+   "unit": "US tons",
+   "ci_lo": -19.826402952727,
+   "ci_hi": -14.905797047273,
+   "se": null,
+   "formatted": "-17.4 US tons",
+   "formatted_ci": "[-19.8, -14.9] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_31": {
+   "key": "tompkins_src_98_31",
+   "value": 180264.7728,
+   "unit": "US tons",
+   "ci_lo": 173765.724574331,
+   "ci_hi": 186763.821025669,
+   "se": null,
+   "formatted": "180.3 thousand US tons",
+   "formatted_ci": "[173.8, 186.8] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_21": {
+   "key": "tompkins_src_98_21",
+   "value": 102033.8679,
+   "unit": "US tons",
+   "ci_lo": 100020.16936655,
+   "ci_hi": 104047.56643345,
+   "se": null,
+   "formatted": "102.0 thousand US tons",
+   "formatted_ci": "[100.0, 104.0] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_52": {
+   "key": "tompkins_src_98_52",
+   "value": 51379.6117,
+   "unit": "US tons",
+   "ci_lo": 49491.1095384483,
+   "ci_hi": 53268.1138615517,
+   "se": null,
+   "formatted": "51.4 thousand US tons",
+   "formatted_ci": "[49.5, 53.3] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_62": {
+   "key": "tompkins_src_98_62",
+   "value": 26960.112,
+   "unit": "US tons",
+   "ci_lo": 26122.7903877485,
+   "ci_hi": 27797.4336122515,
+   "se": null,
+   "formatted": "27.0 thousand US tons",
+   "formatted_ci": "[26.1, 27.8] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_32": {
+   "key": "tompkins_src_98_32",
+   "value": 15184.1767,
+   "unit": "US tons",
+   "ci_lo": 14515.6904437982,
+   "ci_hi": 15852.6629562018,
+   "se": null,
+   "formatted": "15.2 thousand US tons",
+   "formatted_ci": "[14.5, 15.9] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_61": {
+   "key": "tompkins_src_98_61",
+   "value": 11290.6574,
+   "unit": "US tons",
+   "ci_lo": 10191.3438273984,
+   "ci_hi": 12389.9709726016,
+   "se": null,
+   "formatted": "11.3 thousand US tons",
+   "formatted_ci": "[10.2, 12.4] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_43": {
+   "key": "tompkins_src_98_43",
+   "value": 5983.4696,
+   "unit": "US tons",
+   "ci_lo": 5557.13100453196,
+   "ci_hi": 6409.80819546804,
+   "se": null,
+   "formatted": "6.0 thousand US tons",
+   "formatted_ci": "[5.6, 6.4] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_41": {
+   "key": "tompkins_src_98_41",
+   "value": 5097.867,
+   "unit": "US tons",
+   "ci_lo": 3918.79851374029,
+   "ci_hi": 6276.93548625971,
+   "se": null,
+   "formatted": "5.1 thousand US tons",
+   "formatted_ci": "[3.9, 6.3] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_11": {
+   "key": "tompkins_src_98_11",
+   "value": 3552.555,
+   "unit": "US tons",
+   "ci_lo": 3448.20884237404,
+   "ci_hi": 3656.90115762596,
+   "se": null,
+   "formatted": "3.6 thousand US tons",
+   "formatted_ci": "[3.4, 3.7] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_51": {
+   "key": "tompkins_src_98_51",
+   "value": 2665.2956,
+   "unit": "US tons",
+   "ci_lo": 2385.24858500135,
+   "ci_hi": 2945.34261499865,
+   "se": null,
+   "formatted": "2.7 thousand US tons",
+   "formatted_ci": "[2.4, 2.9] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_54": {
+   "key": "tompkins_src_98_54",
+   "value": 2531.2019,
+   "unit": "US tons",
+   "ci_lo": 2319.13118084139,
+   "ci_hi": 2743.27261915861,
+   "se": null,
+   "formatted": "2.5 thousand US tons",
+   "formatted_ci": "[2.3, 2.7] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_53": {
+   "key": "tompkins_src_98_53",
+   "value": 2353.2416,
+   "unit": "US tons",
+   "ci_lo": 2183.59872633059,
+   "ci_hi": 2522.88447366941,
+   "se": null,
+   "formatted": "2.4 thousand US tons",
+   "formatted_ci": "[2.2, 2.5] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_98_42": {
+   "key": "tompkins_src_98_42",
+   "value": 1938.9866,
+   "unit": "US tons",
+   "ci_lo": 1811.41162690622,
+   "ci_hi": 2066.56157309378,
+   "se": null,
+   "formatted": "1.9 thousand US tons",
+   "formatted_ci": "[1.8, 2.1] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_31": {
+   "key": "tompkins_src_3_31",
+   "value": 106.0548,
+   "unit": "US tons",
+   "ci_lo": 64.4365901100306,
+   "ci_hi": 147.673009889969,
+   "se": null,
+   "formatted": "106 US tons",
+   "formatted_ci": "[64, 148] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_62": {
+   "key": "tompkins_src_3_62",
+   "value": 61.8049,
+   "unit": "US tons",
+   "ci_lo": 35.389622435588,
+   "ci_hi": 88.220177564412,
+   "se": null,
+   "formatted": "62 US tons",
+   "formatted_ci": "[35, 88] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_52": {
+   "key": "tompkins_src_3_52",
+   "value": 57.4771,
+   "unit": "US tons",
+   "ci_lo": 40.1168474574413,
+   "ci_hi": 74.8373525425587,
+   "se": null,
+   "formatted": "57 US tons",
+   "formatted_ci": "[40, 75] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_21": {
+   "key": "tompkins_src_3_21",
+   "value": 39.5786,
+   "unit": "US tons",
+   "ci_lo": 33.2336714955961,
+   "ci_hi": 45.9235285044039,
+   "se": null,
+   "formatted": "40 US tons",
+   "formatted_ci": "[33, 46] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_61": {
+   "key": "tompkins_src_3_61",
+   "value": 23.7938,
+   "unit": "US tons",
+   "ci_lo": 8.9230380648073,
+   "ci_hi": 38.6645619351927,
+   "se": null,
+   "formatted": "24 US tons",
+   "formatted_ci": "[9, 39] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_41": {
+   "key": "tompkins_src_3_41",
+   "value": 19.0791,
+   "unit": "US tons",
+   "ci_lo": 9.0666642211037,
+   "ci_hi": 29.0915357788963,
+   "se": null,
+   "formatted": "19 US tons",
+   "formatted_ci": "[9, 29] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_43": {
+   "key": "tompkins_src_3_43",
+   "value": 11.2789,
+   "unit": "US tons",
+   "ci_lo": -5.9806392860657,
+   "ci_hi": 28.5384392860657,
+   "se": null,
+   "formatted": "11 US tons",
+   "formatted_ci": "[-6, 29] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_32": {
+   "key": "tompkins_src_3_32",
+   "value": 8.6872,
+   "unit": "US tons",
+   "ci_lo": 6.62679701417079,
+   "ci_hi": 10.7476029858292,
+   "se": null,
+   "formatted": "9 US tons",
+   "formatted_ci": "[7, 11] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_11": {
+   "key": "tompkins_src_3_11",
+   "value": 7.0179,
+   "unit": "US tons",
+   "ci_lo": 6.450254036597,
+   "ci_hi": 7.585545963403,
+   "se": null,
+   "formatted": "7 US tons",
+   "formatted_ci": "[6, 8] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_51": {
+   "key": "tompkins_src_3_51",
+   "value": 6.6159,
+   "unit": "US tons",
+   "ci_lo": -0.40776640463735,
+   "ci_hi": 13.6395664046373,
+   "se": null,
+   "formatted": "7 US tons",
+   "formatted_ci": "[0, 14] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_54": {
+   "key": "tompkins_src_3_54",
+   "value": 5.0081,
+   "unit": "US tons",
+   "ci_lo": 1.71672118989553,
+   "ci_hi": 8.29947881010447,
+   "se": null,
+   "formatted": "5 US tons",
+   "formatted_ci": "[2, 8] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_42": {
+   "key": "tompkins_src_3_42",
+   "value": 2.8037,
+   "unit": "US tons",
+   "ci_lo": 2.01331032696624,
+   "ci_hi": 3.59408967303376,
+   "se": null,
+   "formatted": "3 US tons",
+   "formatted_ci": "[2, 4] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_3_53": {
+   "key": "tompkins_src_3_53",
+   "value": 2.4893,
+   "unit": "US tons",
+   "ci_lo": 1.23723787642104,
+   "ci_hi": 3.74136212357896,
+   "se": null,
+   "formatted": "2 US tons",
+   "formatted_ci": "[1, 4] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_31": {
+   "key": "tompkins_src_110_31",
+   "value": 3.5935,
+   "unit": "US tons",
+   "ci_lo": 2.34483052502439,
+   "ci_hi": 4.84216947497561,
+   "se": null,
+   "formatted": "3.6 US tons",
+   "formatted_ci": "[2.3, 4.8] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_21": {
+   "key": "tompkins_src_110_21",
+   "value": 1.5016,
+   "unit": "US tons",
+   "ci_lo": 1.12797479251036,
+   "ci_hi": 1.87522520748964,
+   "se": null,
+   "formatted": "1.5 US tons",
+   "formatted_ci": "[1.1, 1.9] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_52": {
+   "key": "tompkins_src_110_52",
+   "value": 1.3454,
+   "unit": "US tons",
+   "ci_lo": 0.609451481071123,
+   "ci_hi": 2.08134851892888,
+   "se": null,
+   "formatted": "1.3 US tons",
+   "formatted_ci": "[0.6, 2.1] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_62": {
+   "key": "tompkins_src_110_62",
+   "value": 1.1106,
+   "unit": "US tons",
+   "ci_lo": -0.07439937144662,
+   "ci_hi": 2.29559937144662,
+   "se": null,
+   "formatted": "1.1 US tons",
+   "formatted_ci": "[-0.1, 2.3] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_41": {
+   "key": "tompkins_src_110_41",
+   "value": 0.5263041593,
+   "unit": "US tons",
+   "ci_lo": -0.3138205615547,
+   "ci_hi": 1.3664288801547,
+   "se": null,
+   "formatted": "0.5 US tons",
+   "formatted_ci": "[-0.3, 1.4] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_43": {
+   "key": "tompkins_src_110_43",
+   "value": 0.334117664,
+   "unit": "US tons",
+   "ci_lo": -0.99166146304913,
+   "ci_hi": 1.65989679104913,
+   "se": null,
+   "formatted": "0.3 US tons",
+   "formatted_ci": "[-1.0, 1.7] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_61": {
+   "key": "tompkins_src_110_61",
+   "value": 0.324809887,
+   "unit": "US tons",
+   "ci_lo": -0.399472132971246,
+   "ci_hi": 1.04909190697125,
+   "se": null,
+   "formatted": "0.3 US tons",
+   "formatted_ci": "[-0.4, 1.0] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_32": {
+   "key": "tompkins_src_110_32",
+   "value": 0.3162,
+   "unit": "US tons",
+   "ci_lo": 0.238447094425353,
+   "ci_hi": 0.393952905574647,
+   "se": null,
+   "formatted": "0.3 US tons",
+   "formatted_ci": "[0.2, 0.4] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_11": {
+   "key": "tompkins_src_110_11",
+   "value": 0.1861,
+   "unit": "US tons",
+   "ci_lo": 0.173122549289434,
+   "ci_hi": 0.199077450710566,
+   "se": null,
+   "formatted": "0.19 US tons",
+   "formatted_ci": "[0.17, 0.20] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_54": {
+   "key": "tompkins_src_110_54",
+   "value": 0.1662031166,
+   "unit": "US tons",
+   "ci_lo": 0.0800113668094949,
+   "ci_hi": 0.252394866390505,
+   "se": null,
+   "formatted": "0.2 US tons",
+   "formatted_ci": "[0.1, 0.3] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_51": {
+   "key": "tompkins_src_110_51",
+   "value": 0.09612434716,
+   "unit": "US tons",
+   "ci_lo": -0.646369734678873,
+   "ci_hi": 0.838618428998873,
+   "se": null,
+   "formatted": "0.1 US tons",
+   "formatted_ci": "[-0.6, 0.8] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_53": {
+   "key": "tompkins_src_110_53",
+   "value": 0.0777176537,
+   "unit": "US tons",
+   "ci_lo": -0.026658111550845,
+   "ci_hi": 0.182093418950845,
+   "se": null,
+   "formatted": "0.1 US tons",
+   "formatted_ci": "[0.0, 0.2] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "tompkins_src_110_42": {
+   "key": "tompkins_src_110_42",
+   "value": 0.01962390439,
+   "unit": "US tons",
+   "ci_lo": -0.0176608335060912,
+   "ci_hi": 0.0569086422860912,
+   "se": null,
+   "formatted": "0.0 US tons",
+   "formatted_ci": "[0.0, 0.1] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": "36109",
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2000": {
+   "key": "national_co2e_2000",
+   "value": 1958067971.64622,
+   "unit": "US tons",
+   "ci_lo": 1956891139.36636,
+   "ci_hi": 1959244803.92609,
+   "se": null,
+   "formatted": "1,958.1 million US tons",
+   "formatted_ci": "[1,956.9, 1,959.2] million US tons",
+   "pollutant": "98",
+   "year": 2000,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2005": {
+   "key": "national_co2e_2005",
+   "value": 2014186825.39665,
+   "unit": "US tons",
+   "ci_lo": 2012957804.79687,
+   "ci_hi": 2015415845.99642,
+   "se": null,
+   "formatted": "2,014.2 million US tons",
+   "formatted_ci": "[2,013.0, 2,015.4] million US tons",
+   "pollutant": "98",
+   "year": 2005,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2010": {
+   "key": "national_co2e_2010",
+   "value": 1951649896.77576,
+   "unit": "US tons",
+   "ci_lo": 1950436806.10063,
+   "ci_hi": 1952862987.4509,
+   "se": null,
+   "formatted": "1,951.6 million US tons",
+   "formatted_ci": "[1,950.4, 1,952.9] million US tons",
+   "pollutant": "98",
+   "year": 2010,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2015": {
+   "key": "national_co2e_2015",
+   "value": 1877321427.9423,
+   "unit": "US tons",
+   "ci_lo": 1876061891.57938,
+   "ci_hi": 1878580964.30522,
+   "se": null,
+   "formatted": "1,877.3 million US tons",
+   "formatted_ci": "[1,876.1, 1,878.6] million US tons",
+   "pollutant": "98",
+   "year": 2015,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2020": {
+   "key": "national_co2e_2020",
+   "value": 1731870230.593,
+   "unit": "US tons",
+   "ci_lo": 1730483923.36259,
+   "ci_hi": 1733256537.82341,
+   "se": null,
+   "formatted": "1,731.9 million US tons",
+   "formatted_ci": "[1,730.5, 1,733.3] million US tons",
+   "pollutant": "98",
+   "year": 2020,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2025": {
+   "key": "national_co2e_2025",
+   "value": 1722642379.47075,
+   "unit": "US tons",
+   "ci_lo": 1721074659.54588,
+   "ci_hi": 1724210099.39561,
+   "se": null,
+   "formatted": "1,722.6 million US tons",
+   "formatted_ci": "[1,721.1, 1,724.2] million US tons",
+   "pollutant": "98",
+   "year": 2025,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2030": {
+   "key": "national_co2e_2030",
+   "value": 1495212604.46936,
+   "unit": "US tons",
+   "ci_lo": 1493686084.3215,
+   "ci_hi": 1496739124.61722,
+   "se": null,
+   "formatted": "1,495.2 million US tons",
+   "formatted_ci": "[1,493.7, 1,496.7] million US tons",
+   "pollutant": "98",
+   "year": 2030,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2035": {
+   "key": "national_co2e_2035",
+   "value": 1216105124.57606,
+   "unit": "US tons",
+   "ci_lo": 1214672242.46389,
+   "ci_hi": 1217538006.68823,
+   "se": null,
+   "formatted": "1,216.1 million US tons",
+   "formatted_ci": "[1,214.7, 1,217.5] million US tons",
+   "pollutant": "98",
+   "year": 2035,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2040": {
+   "key": "national_co2e_2040",
+   "value": 1025123298.5059,
+   "unit": "US tons",
+   "ci_lo": 1023794446.83831,
+   "ci_hi": 1026452150.17349,
+   "se": null,
+   "formatted": "1,025.1 million US tons",
+   "formatted_ci": "[1,023.8, 1,026.5] million US tons",
+   "pollutant": "98",
+   "year": 2040,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2045": {
+   "key": "national_co2e_2045",
+   "value": 897969019.19643,
+   "unit": "US tons",
+   "ci_lo": 896712562.362681,
+   "ci_hi": 899225476.030179,
+   "se": null,
+   "formatted": "898.0 million US tons",
+   "formatted_ci": "[896.7, 899.2] million US tons",
+   "pollutant": "98",
+   "year": 2045,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2050": {
+   "key": "national_co2e_2050",
+   "value": 861350941.921412,
+   "unit": "US tons",
+   "ci_lo": 860125175.859836,
+   "ci_hi": 862576707.982988,
+   "se": null,
+   "formatted": "861.4 million US tons",
+   "formatted_ci": "[860.1, 862.6] million US tons",
+   "pollutant": "98",
+   "year": 2050,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2055": {
+   "key": "national_co2e_2055",
+   "value": 867816249.326563,
+   "unit": "US tons",
+   "ci_lo": 866608172.72944,
+   "ci_hi": 869024325.923686,
+   "se": null,
+   "formatted": "867.8 million US tons",
+   "formatted_ci": "[866.6, 869.0] million US tons",
+   "pollutant": "98",
+   "year": 2055,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "national_co2e_2060": {
+   "key": "national_co2e_2060",
+   "value": 891108476.458026,
+   "unit": "US tons",
+   "ci_lo": 889903300.260155,
+   "ci_hi": 892313652.655897,
+   "se": null,
+   "formatted": "891.1 million US tons",
+   "formatted_ci": "[889.9, 892.3] million US tons",
+   "pollutant": "98",
+   "year": 2060,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_1": {
+   "key": "ladder_98_1",
+   "value": -27660.6392999887,
+   "unit": "US tons",
+   "ci_lo": -28826.2404680189,
+   "ci_hi": -26495.0381319585,
+   "se": null,
+   "formatted": "-27.7 thousand US tons",
+   "formatted_ci": "[-28.8, -26.5] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_1": {
+   "key": "ladder_3_1",
+   "value": -81.2085,
+   "unit": "US tons",
+   "ci_lo": -91.5779344087348,
+   "ci_hi": -70.8390655912652,
+   "se": null,
+   "formatted": "-81 US tons",
+   "formatted_ci": "[-92, -71] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_1": {
+   "key": "ladder_110_1",
+   "value": -2.046,
+   "unit": "US tons",
+   "ci_lo": -2.93550948618569,
+   "ci_hi": -1.15649051381431,
+   "se": null,
+   "formatted": "-2.0 US tons",
+   "formatted_ci": "[-2.9, -1.2] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_5": {
+   "key": "ladder_98_5",
+   "value": -138303.190200031,
+   "unit": "US tons",
+   "ci_lo": -144131.19604018,
+   "ci_hi": -132475.184359882,
+   "se": null,
+   "formatted": "-138.3 thousand US tons",
+   "formatted_ci": "[-144.1, -132.5] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_5": {
+   "key": "ladder_3_5",
+   "value": -406.0392,
+   "unit": "US tons",
+   "ci_lo": -457.886372043659,
+   "ci_hi": -354.192027956341,
+   "se": null,
+   "formatted": "-406 US tons",
+   "formatted_ci": "[-458, -354] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_5": {
+   "key": "ladder_110_5",
+   "value": -10.2248,
+   "unit": "US tons",
+   "ci_lo": -14.6723474309271,
+   "ci_hi": -5.7772525690729,
+   "se": null,
+   "formatted": "-10.2 US tons",
+   "formatted_ci": "[-14.7, -5.8] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_10": {
+   "key": "ladder_98_10",
+   "value": -276606.375800013,
+   "unit": "US tons",
+   "ci_lo": -288262.387480312,
+   "ci_hi": -264950.364119715,
+   "se": null,
+   "formatted": "-276.6 thousand US tons",
+   "formatted_ci": "[-288.3, -265.0] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_10": {
+   "key": "ladder_3_10",
+   "value": -812.077,
+   "unit": "US tons",
+   "ci_lo": -915.771344087313,
+   "ci_hi": -708.382655912687,
+   "se": null,
+   "formatted": "-812 US tons",
+   "formatted_ci": "[-916, -708] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_10": {
+   "key": "ladder_110_10",
+   "value": -20.4477,
+   "unit": "US tons",
+   "ci_lo": -29.3427948618538,
+   "ci_hi": -11.5526051381462,
+   "se": null,
+   "formatted": "-20.4 US tons",
+   "formatted_ci": "[-29.3, -11.6] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_25": {
+   "key": "ladder_98_25",
+   "value": -691515.949200034,
+   "unit": "US tons",
+   "ci_lo": -720655.978400779,
+   "ci_hi": -662375.919999289,
+   "se": null,
+   "formatted": "-691.5 thousand US tons",
+   "formatted_ci": "[-720.7, -662.4] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_25": {
+   "key": "ladder_3_25",
+   "value": -2030.1888,
+   "unit": "US tons",
+   "ci_lo": -2289.42466021828,
+   "ci_hi": -1770.95293978172,
+   "se": null,
+   "formatted": "-2,030 US tons",
+   "formatted_ci": "[-2,289, -1,771] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_25": {
+   "key": "ladder_110_25",
+   "value": -51.1122,
+   "unit": "US tons",
+   "ci_lo": -73.3499371546343,
+   "ci_hi": -28.8744628453657,
+   "se": null,
+   "formatted": "-51.1 US tons",
+   "formatted_ci": "[-73.3, -28.9] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_50": {
+   "key": "ladder_98_50",
+   "value": -1383031.8976,
+   "unit": "US tons",
+   "ci_lo": -1441311.95600148,
+   "ci_hi": -1324751.83919851,
+   "se": null,
+   "formatted": "-1,383.0 thousand US tons",
+   "formatted_ci": "[-1,441.3, -1,324.8] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_50": {
+   "key": "ladder_3_50",
+   "value": -4060.3805,
+   "unit": "US tons",
+   "ci_lo": -4578.85222043656,
+   "ci_hi": -3541.90877956344,
+   "se": null,
+   "formatted": "-4,060 US tons",
+   "formatted_ci": "[-4,579, -3,542] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_50": {
+   "key": "ladder_110_50",
+   "value": -102.2278,
+   "unit": "US tons",
+   "ci_lo": -146.703274309268,
+   "ci_hi": -57.7523256907316,
+   "se": null,
+   "formatted": "-102.2 US tons",
+   "formatted_ci": "[-146.7, -57.8] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_98_100": {
+   "key": "ladder_98_100",
+   "value": -2766063.79449999,
+   "unit": "US tons",
+   "ci_lo": -2882623.91130297,
+   "ci_hi": -2649503.67769701,
+   "se": null,
+   "formatted": "-2,766.1 thousand US tons",
+   "formatted_ci": "[-2,882.6, -2,649.5] thousand US tons",
+   "pollutant": "98",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_3_100": {
+   "key": "ladder_3_100",
+   "value": -8120.76,
+   "unit": "US tons",
+   "ci_lo": -9157.70344087312,
+   "ci_hi": -7083.81655912688,
+   "se": null,
+   "formatted": "-8,121 US tons",
+   "formatted_ci": "[-9,158, -7,084] US tons",
+   "pollutant": "3",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  },
+  "ladder_110_100": {
+   "key": "ladder_110_100",
+   "value": -204.4483,
+   "unit": "US tons",
+   "ci_lo": -293.399248618537,
+   "ci_hi": -115.497351381463,
+   "se": null,
+   "formatted": "-204.4 US tons",
+   "formatted_ci": "[-293.4, -115.5] US tons",
+   "pollutant": "110",
+   "year": null,
+   "geoid": null,
+   "description": "",
+   "source": "results/data/paper_intervals.json"
+  }
+ }
+}

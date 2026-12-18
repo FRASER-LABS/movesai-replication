@@ -1,0 +1,107 @@
+{
+  "_comment": "Figure registry. id -> HTML source (figures/src), data files (figures/data, injected as window.FIGDATA.<key>), authored CSS width, and the PNG the LaTeX includes (path relative to 03_paper). Render: node figures/render.mjs [idFilter]",
+  "figures": [
+    {
+      "id": "smoke",
+      "src": "fig_smoke.html",
+      "out": "figures/out/fig_smoke.png",
+      "width": 940,
+      "data": {
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "overview",
+      "src": "fig_overview.html",
+      "out": "figures/out/fig_overview.png",
+      "width": 1680,
+      "data": {
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "national",
+      "src": "fig_national.html",
+      "out": "figures/out/fig_national.png",
+      "width": 940,
+      "data": {
+        "traj": "co2e_trajectory.json",
+        "iv": "paper_intervals.json",
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "countymap",
+      "src": "fig_county_map.html",
+      "out": "figures/out/fig_county_map.png",
+      "width": 1400,
+      "data": {
+        "map": "county_map_2025.json",
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "animations",
+      "src": "fig_animations.html",
+      "out": "figures/out/fig_animations.png",
+      "width": 1680,
+      "data": {
+        "cap": "capture_animations.json"
+      }
+    },
+    {
+      "id": "app",
+      "src": "fig_app.html",
+      "out": "figures/out/fig_app.png",
+      "width": 1680,
+      "data": {
+        "cap": "capture_app.json"
+      }
+    },
+    {
+      "id": "q6a-tompkins",
+      "src": "fig_q6a_tompkins.html",
+      "out": "figures/out/fig_q6a_tompkins.png",
+      "width": 940,
+      "data": {
+        "cs1": "case_study_1.json",
+        "iv": "paper_intervals.json",
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "q6b-ladder",
+      "src": "fig_q6b_ladder.html",
+      "out": "figures/out/fig_q6b_ladder.png",
+      "width": 940,
+      "data": {
+        "ladder": "perturbation_ladder.json",
+        "stats": "paper_stats.json"
+      }
+    },
+    {
+      "id": "q6c-texas",
+      "src": "fig_q6c_texas.html",
+      "out": "figures/out/fig_q6c_texas.png",
+      "width": 940,
+      "data": {
+        "cs3": "case_study_3.json",
+        "iv": "paper_intervals.json",
+        "stats": "paper_stats.json"
+      }
+    }
+  ],
+  "captures": [
+    {
+      "script": "figures/capture/capture_neighborhood.mjs",
+      "note": "Real screenshots of the Neighborhood tab (Figures 8a, 8b, 9, 10, A1); not rendered from figures/src. Run with the app and API proxy up.",
+      "out": [
+        "figures/out/figure8a.png",
+        "figures/out/figure8b2.png",
+        "figures/out/fig_neighborhood_trends.png",
+        "figures/out/fig_neighborhood_model_error2.png",
+        "figures/out/fig_neighborhood_robustness.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figure 6c Texas travel cut</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* Figure 6 house style: identical block in fig_q6a, fig_q6b, fig_q6c */
+  #fig { width: 940px; padding-bottom: 8px; }
+  .head { display: flex; align-items: center; min-height: 34px; margin-bottom: 16px; }
+  .head .eyebrow sub { font-size: 1em; vertical-align: -0.22em; line-height: 0; }
+  .head .eyebrow .lc { text-transform: none; }
+  .head .eyebrow { text-wrap: balance; }
+  .sub sub { font-size: 1em; vertical-align: -0.22em; line-height: 0; }
+  .sub { font-size: var(--fs-note); color: var(--ink-muted); line-height: 1.4; margin: 0 0 12px; text-wrap: balance; }
+  .note { font-size: var(--fs-note); color: var(--ink-muted); line-height: 1.4; margin-top: 6px; }
+  .blk + .blk { margin-top: 18px; }
+  /* pollutant header matches panel b: bold, coloured, aligned to the plot's left edge */
+  .bh { font-size: 20px; font-weight: 700; line-height: 26px; padding-left: 128px; position: relative; }
+  .bh .pc { position: absolute; left: 612px; top: 0; font-weight: 600; color: var(--ink-muted); }
+  .bh .bu { font-weight: 400; color: var(--ink-muted); }
+  .bh sub { font-size: 0.95em; vertical-align: baseline; position: relative; top: 0.22em; line-height: 0; }
+</style>
+</head>
+<body>
+<div id="fig">
+  <div class="head">
+    <!-- single-panel figure since the Figure 6/7 split: no panel letter -->
+    <span class="eyebrow" id="eyebrow">&nbsp;</span>
+  </div>
+  <div id="blocks"></div>
+</div>
+<script>
+(function () {
+  /* Keys are pointers into FIGDATA; every printed number is read or computed
+     from them. Names and colours are display labels, not data. */
+  var POLS = [
+    /* display spec (unit and decimals, not data): CO2e in thousand US tons
+       to 1 decimal, NOx in US tons to 0 decimals, PM2.5 in US tons to 1
+       decimal. Estimate, interval and axis ticks all use the block's spec;
+       honestDp() adds a decimal if rounding would make an interval that
+       excludes zero print as one that touches or crosses it. */
+    { code: '98',  name: 'CO<sub>2</sub>e',   colour: 'var(--c-co2e)', div: 1000, unit: 'thousand US tons', dp: 1 },
+    { code: '3',   name: 'NO<sub>x</sub>',    colour: 'var(--c-nox)',  div: 1,    unit: 'US tons',          dp: 0 },
+    { code: '110', name: 'PM<sub>2.5</sub>',  colour: 'var(--c-pm25)', div: 1,    unit: 'US tons',          dp: 1 }
+  ];
+  var PCT_DP = 1;
+  var CUTS = [ { k: '5', ck: 'pct5' }, { k: '10', ck: 'pct10' } ];
+  var NS = 'http://www.w3.org/2000/svg';
+  var MINUS = '−';
+  function el(tag, attrs, parent, text) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function mn(s) { return String(s).split('-').join(MINUS); }
+  function fmtN(v) { return mn(v.toLocaleString('en-US')); }
+  function niceTicks(lo, hi, n) {
+    var span = hi - lo, raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw)));
+    var f = raw / p, step = (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * p;
+    var out = [];
+    for (var t = Math.ceil(lo / step) * step; t <= hi + step * 1e-9; t += step) out.push(Math.round(t / step) * step);
+    return { ticks: out, step: step };
+  }
+  function fx(v, dp) { /* fixed decimals, thousands separators, true minus, no negative zero */
+    var r = Number(v.toFixed(dp)); if (r === 0) r = 0;
+    return mn(r.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }));
+  }
+  /* smallest dp >= base such that every interval that excludes zero still
+     excludes zero after rounding (rounded bound must not be 0 or change sign) */
+  function honestDp(ivs, base) {
+    for (var dp = base; dp < base + 4; dp++) {
+      var ok = ivs.every(function (iv) {
+        if (iv[0] <= 0 && iv[1] >= 0) return true;
+        var lo = Number(iv[0].toFixed(dp)), hi = Number(iv[1].toFixed(dp));
+        return iv[1] < 0 ? hi < 0 : lo > 0;
+      });
+      if (ok) return dp;
+    }
+    return base + 4;
+  }
+  var ROUNDING = [];
+
+  var cs = (window.FIGDATA.cs3 || {}).by_pollutant || {};
+  var firstCs = cs[POLS[0].code] || {};
+  document.getElementById('eyebrow').textContent =
+    /* each separator dot is held to the word before it (no-break space), so a wrapped line never starts with one */
+    'What if\u00a0· 5 highest-emitting Texas counties\u00a0· passenger-car travel cut ' + CUTS.map(function (c) { return c.k + '%'; }).join(' and ') + '\u00a0· ' + (firstCs.year != null ? firstCs.year : '--');
+
+  var W = 940, X0 = 128, X1 = 586, TX = 612, ROW = 66, TOP = 10, AX = TOP + ROW * 2 + 6, H = AX + 36;
+  var host = document.getElementById('blocks');
+  var PARITY = [];
+  var overflow = [];
+
+  POLS.forEach(function (p) {
+    var base = (cs[p.code] || {}).baseline;
+    var rows = CUTS.map(function (c) {
+      var cl = CLAIM('texas_pc_' + c.k + '_' + p.code);
+      return { cut: c, claim: cl };
+    });
+    var blk = document.createElement('div'); blk.className = 'blk';
+    var bh = document.createElement('div'); bh.className = 'bh';
+    bh.style.color = p.colour;
+    bh.innerHTML = p.name + ' <span class="bu">' + p.unit + '</span><span class="pc">Percent change</span>';
+    blk.appendChild(bh);
+    /* block decimals: the spec, bumped only if rounding would be dishonest */
+    var D = p.div;
+    var dpT = honestDp(rows.filter(function (r) { return r.claim; }).map(function (r) { return [r.claim.ci_lo / D, r.claim.ci_hi / D]; }), p.dp);
+    var dpP = honestDp(rows.filter(function (r) { return r.claim; }).map(function (r) { return [r.claim.ci_lo / base * 100, r.claim.ci_hi / base * 100]; }), PCT_DP);
+    if (dpT !== p.dp || dpP !== PCT_DP) ROUNDING.push(p.code + ': tons dp ' + p.dp + '->' + dpT + ', pct dp ' + PCT_DP + '->' + dpP);
+
+    var los = rows.map(function (r) { return r.claim ? r.claim.ci_lo : 0; });
+    var his = rows.map(function (r) { return r.claim ? r.claim.ci_hi : 0; });
+    var dlo = Math.min.apply(null, los.concat([0])), dhi = Math.max.apply(null, his.concat([0]));
+    var span = dhi - dlo;
+    dlo = dlo === 0 ? -span * 0.05 : dlo - span * 0.05;
+    dhi = dhi <= 0 ? span * 0.08 : dhi + span * 0.05;
+    var nt = niceTicks(dlo, dhi, 4);
+    /* keep every tick label inside the plot: a tick that sits on the domain
+       edge would hang its label past the axis start */
+    if (nt.ticks[0] - dlo < nt.step * 0.3) dlo = nt.ticks[0] - nt.step * 0.3;
+    if (dhi - nt.ticks[nt.ticks.length - 1] < nt.step * 0.3) dhi = nt.ticks[nt.ticks.length - 1] + nt.step * 0.3;
+    var x = function (v) { return X0 + (v - dlo) / (dhi - dlo) * (X1 - X0); };
+    /* ticks in the block's unit; decimals only as many as the step needs */
+    var stepU = nt.step / D, tickDp = stepU >= 1 ? 0 : Math.ceil(-Math.log10(stepU) - 1e-9);
+
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H });
+    nt.ticks.forEach(function (t) {
+      if (t === 0) return;
+      el('line', { x1: x(t), x2: x(t), y1: TOP, y2: AX, class: 'gridline' }, svg);
+    });
+    el('line', { x1: X0, x2: X1, y1: AX, y2: AX, class: 'axis-rule' }, svg);
+    nt.ticks.forEach(function (t) {
+      el('line', { x1: x(t), x2: x(t), y1: AX, y2: AX + 6, class: 'axis-rule' }, svg);
+      el('text', { x: x(t), y: AX + 30, 'text-anchor': 'middle', 'font-size': 19, fill: 'var(--ink-muted)' }, svg, fx(t / D, tickDp));
+    });
+    /* zero line: 1px ink */
+    el('line', { x1: x(0), x2: x(0), y1: TOP - 2, y2: AX + 6, stroke: 'var(--ink)', 'stroke-width': 1 }, svg);
+
+    rows.forEach(function (r, i) {
+      var c = r.claim, cy = TOP + ROW * i + ROW - 24;
+      var pctBase = base;
+      var label = r.cut.k + '% cut';
+      el('text', { x: 0, y: cy + 7, 'font-size': 20 }, svg, label);
+      if (!c) { el('text', { x: X0, y: cy + 7, 'font-size': 19 }, svg, '--'); return; }
+      var hollow = c.ci_lo <= 0 && c.ci_hi >= 0;
+      var col = p.colour;
+      /* interval grammar shared with panel b: 2px colour whisker, short caps, paper-edged point */
+      el('line', { x1: x(c.ci_lo), x2: x(c.ci_hi), y1: cy, y2: cy, stroke: col, 'stroke-width': 2, 'stroke-linecap': 'butt' }, svg);
+      el('line', { x1: x(c.ci_lo), x2: x(c.ci_lo), y1: cy - 7, y2: cy + 7, stroke: col, 'stroke-width': 2 }, svg);
+      el('line', { x1: x(c.ci_hi), x2: x(c.ci_hi), y1: cy - 7, y2: cy + 7, stroke: col, 'stroke-width': 2 }, svg);
+      el('circle', { cx: x(c.value), cy: cy, r: 7.5, fill: hollow ? 'var(--paper)' : col, stroke: hollow ? col : 'var(--paper)', 'stroke-width': 2.5 }, svg);
+      var tons = fx(c.value / D, dpT) + '  [' + fx(c.ci_lo / D, dpT) + ', ' + fx(c.ci_hi / D, dpT) + ']';
+      var pv = (c.value / pctBase * 100), pl = (c.ci_lo / pctBase * 100), ph = (c.ci_hi / pctBase * 100);
+      var pcs = fx(pv, dpP) + '%  [' + fx(pl, dpP) + ', ' + fx(ph, dpP) + ']';
+      /* amount sits just above its point, centred on it (clamped inside the plot band);
+         the right column carries only the percent change and its interval */
+      var ax = Math.min(Math.max(x(c.value), 100), TX - 90);
+      var t1 = el('text', { x: ax, y: cy - 17, 'font-size': 20, 'font-weight': 600, 'text-anchor': 'middle', class: 'num', fill: 'var(--ink)', stroke: 'var(--paper)', 'stroke-width': 4, 'paint-order': 'stroke' }, svg, tons);
+      var pv = (c.value / pctBase * 100), pl = (c.ci_lo / pctBase * 100), ph = (c.ci_hi / pctBase * 100);
+      var pcs = fx(pv, dpP) + '%  [' + fx(pl, dpP) + ', ' + fx(ph, dpP) + ']';
+      var t2 = el('text', { x: TX, y: cy + 7, 'font-size': 20, 'font-weight': 600, class: 'num' }, svg, pcs);
+      PARITY.push({ pol: p.code, cut: r.cut.k, raw: [c.value, c.ci_lo, c.ci_hi], printed: tons, printedPct: pcs, tons: c.formatted, tonsCI: c.formatted_ci, pct: pv.toFixed(2), pctCI: [pl.toFixed(2), ph.toFixed(2)], hollow: hollow,
+        widthPx: Math.abs(x(c.ci_hi) - x(c.ci_lo)) });
+      [t1, t2].forEach(function (t) { var b = t.getBBox(); if (b.x + b.width > W) overflow.push(p.code + '/' + r.cut.k + ' ' + Math.round(b.x + b.width)); });
+    });
+    blk.appendChild(svg);
+    host.appendChild(blk);
+  });
+
+  /* cut definition, county ranking, whisker and percent-base notes live in the
+     caption's second line (Tim, 2026-10-03); the hollow-point path stays for
+     any interval that includes zero */
+
+  window.PARITY = PARITY; window.OVERFLOW = overflow; window.ROUNDING = ROUNDING;
+  console.log('FIGOUT ' + JSON.stringify({ rounding: ROUNDING, rows: PARITY.map(function (q) { return [q.pol, q.cut, q.raw, q.printed, q.printedPct]; }) }));
+  if (overflow.length) console.warn('text overflow: ' + overflow.join(', '));
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>

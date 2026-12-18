@@ -1,0 +1,59 @@
+/* =============================================================================
+   MOVESAI paper-figure design tokens (plan section 3). The ONLY allowed colours.
+   Mirrors the app stylesheet movesai/app/web/src/styles/colors_and_type.css.
+   Figures and figure.css reference these custom properties; never write a raw
+   hex outside this file. No green, no teal, no red. White ground, no gradients,
+   no shadows, nothing fetched from a font host.
+   ============================================================================= */
+:root {
+  /* ink and surfaces */
+  --ink:        #1A1A17;   /* body text, axis text */
+  --line-ink:   #0B0D10;   /* card outlines: 1.5px, radius 14 */
+  --ink-muted:  #6E6D63;   /* secondary text, ticks */
+  --line:       #E5E4DD;   /* hairlines, gridlines */
+  --paper:      #FFFFFF;   /* the ground */
+  --bg-elev-2:  #F8F8F6;   /* quiet panel fill */
+
+  /* hues (IBM colourblind-safe family) */
+  --cat-yellow: #FFB000;   /* MOVESAI itself / highlight; never a series on white without an ink outline */
+  --cat-blue:   #648FFF;   /* baseline, CO2e */
+  --cat-orange: #FE6100;   /* scenario, change */
+  --cat-purple: #785EF0;   /* NOx */
+  --cat-pink:   #DC267F;   /* PM2.5 */
+
+  /* tints (fills) and their pill text */
+  --tint-blue:    #CFE2F3;  --pill-blue:   #14367E;
+  --tint-yellow:  #FFF4D6;  --pill-yellow: #5E3F00;
+  --tint-orange:  #FFE3D2;  --pill-orange: #6A2700;
+  --tint-purple:  #EAE3FE;  --pill-purple: #2E1F73;
+  --tint-pink:    #FBE3EE;  --pill-pink:   #6F1141;
+
+  /* map ramp CAT_CHORO_DIVERGE_WHITE, low -> high, white at the centre */
+  --choro-1: #14367E;  --choro-2: #2E5099;  --choro-3: #648FFF;  --choro-4: #CFE2F3;
+  --choro-5: #FFFFFF;
+  --choro-6: #FFC080;  --choro-7: #FE6100;  --choro-8: #B84200;
+
+  /* semantic aliases: use these in figures */
+  --c-baseline: var(--cat-blue);
+  --c-scenario: var(--cat-orange);
+  --c-co2e:     var(--cat-blue);
+  --c-nox:      var(--cat-purple);
+  --c-pm25:     var(--cat-pink);
+  --c-moves:    var(--cat-yellow);
+
+  /* vehicle colours: one fixed colour per type in every chart */
+  --v-motorcycle: var(--cat-purple);
+  --v-car:        var(--cat-blue);
+  --v-lighttruck: var(--cat-yellow);
+  --v-bus:        var(--cat-pink);
+  --v-heavy:      var(--cat-orange);
+
+  /* type: the app's stacks, system fonts only (nothing is fetched) */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* geometry */
+  --card-border: 1.5px;
+  --card-radius: 14px;
+  --eyebrow-tracking: 0.06em;
+}

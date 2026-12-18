@@ -1,0 +1,104 @@
+/* =============================================================================
+   Shared print-figure stylesheet for the MOVESAI manuscript.
+   Figures are authored as HTML, screenshotted by figures/render.mjs at 3x and
+   embedded as PNG. White ground, ink text, no gradients, no shadows, no
+   animation. Every colour comes from tokens.css; do not write a raw hex here or
+   in a figure. Type floor: 19px at the 940px authored width.
+   ============================================================================= */
+@import url("tokens.css");
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The renderer screenshots #fig exactly. Set its width per figure (940px). */
+#fig { background: var(--paper); padding: 4px 2px 2px; }
+
+/* ---- type scale. 940px authored width prints at about 0.5pt per CSS px, so
+   nothing below 19px. Sizes are custom properties so a figure can scale all. */
+:root {
+  --fs-title:  30px;
+  --fs-sub:    24px;
+  --fs-panel:  26px;
+  --fs-small:  21px;
+  --fs-note:   20px;
+  --fs-legend: 21px;
+  --fs-mark:   19px;   /* floor for any text drawn inside an SVG */
+}
+
+.fig-title { font-size: var(--fs-title); font-weight: 700; letter-spacing: -0.01em; line-height: 1.22; }
+.fig-sub   { font-size: var(--fs-sub); color: var(--ink-muted); margin-top: 6px; line-height: 1.4; }
+
+/* Eyebrow: system mono, uppercase, 0.06em tracking. */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mark);
+  text-transform: uppercase;
+  letter-spacing: var(--eyebrow-tracking);
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+/* Panel letter (A, B, C) sits beside the eyebrow. */
+.panel-letter {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.5em; height: 1.5em; border-radius: 50%;
+  background: var(--ink); color: var(--paper);
+  font-size: var(--fs-small); font-weight: 700; margin-right: 10px;
+}
+.panel-label { font-size: var(--fs-panel); font-weight: 700; }
+.axis-note   { font-size: var(--fs-note); color: var(--ink-muted); line-height: 1.4; }
+.num         { font-variant-numeric: tabular-nums; }
+.mono        { font-family: var(--font-mono); }
+
+/* ---- card: 1.5px line-ink outline, radius 14, white or quiet fill ---- */
+.card {
+  border: var(--card-border) solid var(--line-ink);
+  border-radius: var(--card-radius);
+  background: var(--paper);
+  padding: 18px 20px;
+}
+.card.quiet { background: var(--bg-elev-2); }
+
+/* ---- pills: tint fill with the matching dark text ---- */
+.pill { display: inline-block; border-radius: 999px; padding: 3px 12px;
+        font-size: var(--fs-note); font-weight: 600; }
+.pill.blue   { background: var(--tint-blue);   color: var(--pill-blue); }
+.pill.yellow { background: var(--tint-yellow); color: var(--pill-yellow); }
+.pill.orange { background: var(--tint-orange); color: var(--pill-orange); }
+.pill.purple { background: var(--tint-purple); color: var(--pill-purple); }
+.pill.pink   { background: var(--tint-pink);   color: var(--pill-pink); }
+
+/* ---- legend ---- */
+.legend { display: flex; gap: 18px; flex-wrap: wrap; align-items: center;
+          font-size: var(--fs-legend); color: var(--ink-muted); }
+/* Swatches are .sw, never a bare element selector (figure text uses <i>). */
+.legend .sw { display: inline-block; width: 0.85em; height: 0.85em; border-radius: 2px;
+              margin-right: 7px; vertical-align: -1px; }
+.legend .sw.dot { border-radius: 50%; }
+/* yellow is never a series on white without an ink outline */
+.sw.outlined, .mark-outlined { stroke: var(--line-ink); stroke-width: 1.5; outline: 1.5px solid var(--line-ink); outline-offset: -1.5px; }
+
+/* ---- series fills (HTML and SVG) ---- */
+.fill-baseline { fill: var(--c-baseline); background: var(--c-baseline); }
+.fill-scenario { fill: var(--c-scenario); background: var(--c-scenario); }
+.fill-co2e { fill: var(--c-co2e); background: var(--c-co2e); }
+.fill-nox  { fill: var(--c-nox);  background: var(--c-nox); }
+.fill-pm25 { fill: var(--c-pm25); background: var(--c-pm25); }
+.fill-moves { fill: var(--c-moves); background: var(--c-moves); }
+
+/* ---- mark specs: 2px lines, hairline SOLID grid, 2px surface ring ---- */
+.gridline, .axis-rule { stroke: var(--line); stroke-width: 1; }
+.mark-line { stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mark-ring { stroke: var(--paper); stroke-width: 2; }
+
+svg { display: block; overflow: visible; }
+svg text { font-family: var(--font-sans); }
+/* default ink for SVG labels only where the element has no colour of its own */
+svg text:not([fill]) { fill: var(--ink); }
+svg text.eyebrow { font-family: var(--font-mono); fill: var(--ink-muted); }

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figure 6b buses to electric</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* Figure 6 house style: identical block in fig_q6a, fig_q6b, fig_q6c */
+  #fig { width: 940px; }
+  .head { display: flex; align-items: center; height: 34px; margin-bottom: 20px; }
+  .head .eyebrow sub { font-size: 1em; vertical-align: -0.22em; line-height: 0; }
+  .head .eyebrow .lc { text-transform: none; }
+  .note { font-size: var(--fs-note); color: var(--ink-muted); line-height: 1.4; margin-top: 6px; }
+  #sub { margin: 0 0 20px; line-height: 1.35; }
+  #sub sub { font-size: 0.8em; vertical-align: -0.22em; line-height: 0; }
+</style>
+</head>
+<body>
+<div id="fig">
+  <div class="head"><span class="panel-letter">b</span><span class="eyebrow" id="eyebrow">&nbsp;</span></div>
+  <div id="host"></div>
+</div>
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  var MINUS = '−';
+  function el(tag, attrs, parent, text) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  /* sub-/superscript-free names: tspans give the real subscripts */
+  function nameInto(t, code) {
+    if (code === '98') { t.appendChild(document.createTextNode('CO')); sub(t, '2'); t.appendChild(document.createTextNode('e')); }
+    else if (code === '3') { t.appendChild(document.createTextNode('NO')); sub(t, 'x'); }
+    else { t.appendChild(document.createTextNode('PM')); sub(t, '2.5'); }
+  }
+  function sub(t, s) {
+    var ts = document.createElementNS(NS, 'tspan'); ts.setAttribute('font-size', '19'); ts.setAttribute('dy', '5'); ts.textContent = s; t.appendChild(ts);
+    var back = document.createElementNS(NS, 'tspan'); back.setAttribute('dy', '-5'); back.textContent = '​'; t.appendChild(back); }
+  function num(v) { var a = Math.abs(v); var s = a >= 1 ? a.toFixed(2) : a.toPrecision(3); return (v < 0 ? MINUS : '') + s; }
+
+  var L = window.FIGDATA.ladder;
+  /* display order, colour tokens and the data's pollutant codes; names are labels only */
+  var SERIES = [
+    { code: '98',  colour: 'var(--c-co2e)' },
+    { code: '3',   colour: 'var(--c-nox)' },
+    { code: '110', colour: 'var(--c-pm25)' }
+  ];
+  SERIES.forEach(function (s) {
+    s.rows = (L.by_pollutant[s.code] || []).slice()
+      .sort(function (a, b) { return a.pct - b.pct; })
+      .map(function (r) {
+        /* official intervals: the paper's ladder claims (US tons), converted with the same baseline as the point */
+        var c = CLAIM('ladder_' + s.code + '_' + Math.round(r.pct * 100));
+        var base = r.country_baseline;
+        return { share: r.pct * 100, v: r.pct_change * 100,
+          lo: c ? c.ci_lo / base * 100 : NaN, hi: c ? c.ci_hi / base * 100 : NaN,
+          diff: r.country_diff, base: base, elec: r.electric_emissions_raw }; });
+  });
+
+  var W = 940, H = 566, ML = 96, MR = 150, MT = 12, MB = 80;
+  var PW = W - ML - MR, PH = H - MT - MB;
+  var shares = SERIES[0].rows.map(function (r) { return r.share; });
+  var xmin = Math.log10(shares[0]) - 0.14, xmax = Math.log10(shares[shares.length - 1]) + 0.14;
+  /* x position: exact log10 of the share for every series; no dodge, no jitter */
+  function X(s) { return ML + (Math.log10(s) - xmin) / (xmax - xmin) * PW; }
+  var worst = 0;
+  SERIES.forEach(function (s) { s.rows.forEach(function (r) { worst = Math.max(worst, Math.abs(r.lo), Math.abs(r.hi), Math.abs(r.v)); }); });
+  var ymin = -Math.ceil(worst * 2) / 2;               /* axis floor, data-driven */
+  function Y(v) { return MT + (0 - v) / (0 - ymin) * PH; }
+
+  var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H }, document.getElementById('host'));
+
+  /* horizontal grid + y tick labels */
+  for (var t = 0; t >= ymin; t -= 1) {
+    if (t !== 0) el('line', { x1: ML, x2: ML + PW, y1: Y(t), y2: Y(t), class: 'gridline' }, svg);
+    el('text', { x: ML - 12, y: Y(t) + 7, 'text-anchor': 'end', 'font-size': 19, fill: 'var(--ink-muted)' }, svg, t === 0 ? '0' : MINUS + Math.abs(t) + '%');
+  }
+  /* x ticks at the six steps */
+  shares.forEach(function (s) {
+    el('line', { x1: X(s), x2: X(s), y1: MT, y2: MT + PH, class: 'gridline' }, svg);
+    el('text', { x: X(s), y: MT + PH + 28, 'text-anchor': 'middle', 'font-size': 19, fill: 'var(--ink-muted)' }, svg, s + '%');
+  });
+  el('text', { x: ML + PW / 2, y: MT + PH + 66, 'text-anchor': 'middle', 'font-size': 20, fill: 'var(--ink)' }, svg,
+     'Share of diesel bus activity shifted to electric (log scale)');
+  var yl = el('text', { transform: 'translate(24,' + (MT + PH / 2) + ') rotate(-90)', 'text-anchor': 'middle', 'font-size': 20, fill: 'var(--ink)' }, svg,
+     'Change in ' + L.cohort.n_counties + '-county total');
+  document.getElementById('eyebrow').textContent =
+    'What if · ' + L.cohort.n_counties + ' US counties · diesel buses go electric from ' + L.year;
+  /* county selection, bus types and the band legend live in the caption's second
+     line (Tim, 2026-10-03) */
+
+  /* interval bands (light tints layered CO2e, NOx, PM2.5), then lines, whiskers, points */
+  var out = [];
+  SERIES.forEach(function (s) {
+    var up = s.rows.map(function (r) { return X(r.share) + ',' + Y(r.hi); });
+    var dn = s.rows.slice().reverse().map(function (r) { return X(r.share) + ',' + Y(r.lo); });
+    el('polygon', { points: up.concat(dn).join(' '), fill: s.colour, 'fill-opacity': 0.2, stroke: 'none' }, svg);
+  });
+  /* zero line: 1px ink */
+  el('line', { x1: ML, x2: ML + PW, y1: Y(0), y2: Y(0), stroke: 'var(--ink)', 'stroke-width': 1 }, svg);
+
+  SERIES.forEach(function (s) {
+    el('polyline', { points: s.rows.map(function (r) { return X(r.share) + ',' + Y(r.v); }).join(' '), fill: 'none', stroke: s.colour, class: 'mark-line' }, svg);
+    s.rows.forEach(function (r) {
+      var x = X(r.share);
+      el('line', { x1: x, x2: x, y1: Y(r.lo), y2: Y(r.hi), stroke: s.colour, 'stroke-width': 2 }, svg);
+      el('line', { x1: x - 5, x2: x + 5, y1: Y(r.lo), y2: Y(r.lo), stroke: s.colour, 'stroke-width': 2 }, svg);
+      el('line', { x1: x - 5, x2: x + 5, y1: Y(r.hi), y2: Y(r.hi), stroke: s.colour, 'stroke-width': 2 }, svg);
+    });
+  });
+  /* 10% rings sit beneath the points so the closely spaced NOx and PM2.5 rings never cover a point */
+  var ringLayer = el('g', {}, svg);
+  /* points last, in draw order CO2e behind, NOx, PM2.5 on top; coincident points stay
+     exactly placed and a thin paper outline keeps each one distinguishable */
+  SERIES.forEach(function (s) {
+    s.rows.forEach(function (r) {
+      var x = X(r.share);
+      var hollow = r.lo <= 0 && r.hi >= 0;   /* interval includes zero */
+      el('circle', { cx: x, cy: Y(r.v), r: 5.5, fill: hollow ? 'var(--paper)' : s.colour, stroke: hollow ? s.colour : 'var(--paper)', 'stroke-width': 2 }, svg);
+      out.push({ code: s.code, share: r.share, v: r.v, lo: r.lo, hi: r.hi, hollow: hollow, x: x });
+    });
+  });
+
+  /* 10% point: rings, one vertical leader down the 10% gridline, and an aligned
+     value block to the right of that gridline, below the lines (no crossings) */
+  var ringShare = shares.filter(function (s) { return Math.abs(s - 10) < 1e-9; })[0];
+  var ringed = SERIES.map(function (s) { return { s: s, r: s.rows.filter(function (r) { return r.share === ringShare; })[0] }; });
+  ringed.forEach(function (o) { el('circle', { cx: X(ringShare), cy: Y(o.r.v), r: 8.5, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 }, ringLayer); });
+  var order = ringed.slice().sort(function (a, b) { return b.r.v - a.r.v; });   /* same top-to-bottom order as the points */
+  var lowest = Math.min.apply(null, ringed.map(function (o) { return o.r.v; }));
+  var bx = X(ringShare) + 10, by = Y(ymin * 0.5);
+  el('line', { x1: X(ringShare), x2: X(ringShare), y1: Y(lowest) + 11, y2: by + 8, stroke: 'var(--ink)', 'stroke-width': 1 }, svg);
+  el('text', { x: bx, y: by, 'font-size': 20, fill: 'var(--ink-muted)' }, svg, ringShare + '% shifted');
+  order.forEach(function (o, i) {
+    var ty = by + 30 + i * 28;
+    var t1 = el('text', { x: bx, y: ty, 'font-size': 20, fill: 'var(--ink)' }, svg);
+    nameInto(t1, o.s.code);
+    el('text', { x: bx + 172, y: ty, 'text-anchor': 'end', 'font-size': 20, fill: 'var(--ink)', class: 'num' }, svg, num(o.r.v) + '%');
+  });
+
+  /* direct labels at the line ends */
+  SERIES.forEach(function (s) {
+    var last = s.rows[s.rows.length - 1];
+    var x = X(last.share) + 14, y = Y(last.v);
+    el('line', { x1: X(last.share) + 8, x2: x - 2, y1: y, y2: y, stroke: s.colour, 'stroke-width': 2 }, svg);
+    var t1 = el('text', { x: x + 2, y: y - 3, 'font-size': 20, 'font-weight': 700, fill: 'var(--ink)' }, svg);
+    nameInto(t1, s.code);
+    el('text', { x: x + 2, y: y + 21, 'font-size': 20, fill: 'var(--ink-muted)' }, svg, num(last.v) + '%');
+  });
+
+  /* the 100% end value already equals diesel buses' share of the total, so no separate
+     share block is printed; the figure's one note line is printed under panel c */
+  window.FIGOUT = out;
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>
