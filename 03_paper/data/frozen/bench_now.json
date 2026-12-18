@@ -24,6 +24,6 @@
   "price_monthly_idle_floor": null,
   "price_monthly_realistic": null,
   "price_monthly_always_active_max": null,
-  "base_url": "https://hueptymcna.us-east-1.awsapprunner.com",
+  "base_url": "https://<movesai-api>",
   "note": "Country-tier genuine no-snapshot compute from the named verify dir. DRAFT. Cost fields left null -- P7 is Tim's AWS bill read, not this file."
 }

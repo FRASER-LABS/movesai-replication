@@ -1,5 +1,5 @@
 {
-  "source": "https://rvrrnlkwjgbtcxskuynp.supabase.co/storage/v1/object/public/movesai-snapshots/snapshots/current.json",
+  "source": "https://<public-results-store>/storage/v1/object/public/movesai-snapshots/snapshots/current.json",
   "fingerprint": "71f85c39bcde9faa",
   "published_at": "2026-12-15T19:56:15Z",
   "n_objects": 32,

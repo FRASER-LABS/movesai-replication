@@ -1,7 +1,7 @@
 {
   "meta": {
     "service": "movesai-ml-api",
-    "base_url": "https://hueptymcna.us-east-1.awsapprunner.com",
+    "base_url": "https://<movesai-api>",
     "instance_config_benchmarked": "AWS App Runner, 2 vCPU / 4096 MB, always-on (min instances=1, no scale-to-zero)",
     "auth_header_used": "Authorization: Bearer <redacted, fetched from Secrets Manager movesai/ml-api-key>",
     "pollutant": "98 (CO2e) \u2014 only pollutant with models loaded by default",

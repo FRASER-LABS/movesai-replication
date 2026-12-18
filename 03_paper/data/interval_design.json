@@ -84,7 +84,7 @@
   },
   "method": "duckdb CTAS (insertion order) + numpy RandomState(42).permutation(N); val = positions [int(0.8N):]; fingerprint = sha256(sorted int64 val index)[:16] (lightGBM_demo/experiments/bench/harness.py:506-515; lightGBM_demo/lightgbm_dataparser.py:60-101)"
  },
- "api_base": "https://hueptymcna.us-east-1.awsapprunner.com",
+ "api_base": "https://<movesai-api>",
  "z95": 1.959963984540054,
  "samples": {
   "seed": 20261002,
@@ -9355,7 +9355,7 @@
     ],
     "n_rows": 2230,
     "n_pc_rows": 80,
-    "snapshot_url": "https://rvrrnlkwjgbtcxskuynp.supabase.co/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/co2e/2026.json",
+    "snapshot_url": "https://<public-results-store>/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/co2e/2026.json",
     "fingerprint": "e25518bb94195d93"
    },
    "bus_98": {
@@ -9375,7 +9375,7 @@
     ],
     "n_rows": 2230,
     "n_pc_rows": 80,
-    "snapshot_url": "https://rvrrnlkwjgbtcxskuynp.supabase.co/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/nox/2026.json",
+    "snapshot_url": "https://<public-results-store>/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/nox/2026.json",
     "fingerprint": "e25518bb94195d93"
    },
    "bus_3": {
@@ -9395,7 +9395,7 @@
     ],
     "n_rows": 2230,
     "n_pc_rows": 80,
-    "snapshot_url": "https://rvrrnlkwjgbtcxskuynp.supabase.co/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/pm25/2026.json",
+    "snapshot_url": "https://<public-results-store>/storage/v1/object/public/movesai-snapshots/snapshots/e25518bb94195d93/pm25/2026.json",
     "fingerprint": "e25518bb94195d93"
    },
    "bus_110": {
