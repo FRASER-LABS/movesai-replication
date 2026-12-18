@@ -26,8 +26,11 @@ if (!nzchar(root)) root = getwd()
 src_dir = file.path(root, "02_activity", "results")
 f_metrics = "finals_s1_cap_b_summary_metrics.csv"
 f_tract = "finals_s1_cap_b_summary_tract.csv"
-out_tab = file.path(root, "03_paper", "tables")
-out_blk = file.path(root, "03_paper", "block")
+# Offline runs (MOVESAI_OFFLINE=1) write under 03_paper/out/ and never into the frozen files;
+# check_stats_equal.py then compares out/block with the frozen 03_paper/block.
+out_base = if (identical(Sys.getenv("MOVESAI_OFFLINE"), "1")) file.path(root, "03_paper", "out") else file.path(root, "03_paper")
+out_tab = file.path(out_base, "tables")
+out_blk = file.path(out_base, "block")
 dir.create(out_tab, showWarnings = FALSE, recursive = TRUE)
 dir.create(out_blk, showWarnings = FALSE, recursive = TRUE)
 
