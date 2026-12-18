@@ -1271,24 +1271,20 @@ if (!is.null(nb)) {
 }
 
 # Paper constants and sanity-check macros (contract P15: no typed numbers) ---
-# StatNTrainRows: total training records. No machine-readable summary carries
-# it (data_summary.json is the served-cube shape), so it is parsed from the
-# single place the repo states it: docs/TRAINING_DATA.md ("expected: **N** rows").
-# Frozen: data/frozen/training_rows.txt is the one line of docs/TRAINING_DATA.md
-# of the MOVESAI repo that states the count.
-td_path = file.path(DATA_DIR, "frozen", "training_rows.txt")
+# StatNTrainRows: total training records, read from the production run's
+# report.json field corpus.rows_clean (machine-readable; never a typed doc number).
+td_path = file.path(REPO_ROOT, "01_emissions", "production_run", "98", "report.json")
 n_train = NA_real_
 if (file.exists(td_path)) {
-  td_txt = paste(readLines(td_path, warn = FALSE), collapse = " ")
-  td_m = regmatches(td_txt, regexec("expected:[[:space:]]*[*][*]([0-9,]+)[*][*][[:space:]]*rows", td_txt))[[1]]
-  if (length(td_m) == 2) n_train = as.numeric(gsub(",", "", td_m[2]))
+  td_rep = jsonlite::fromJSON(td_path, simplifyVector = TRUE)
+  if (!is.null(td_rep$corpus$rows_clean)) n_train = as.numeric(td_rep$corpus$rows_clean)
 }
 pc = c("% --- Paper constants and national sanity check (P15) ---")
 if (is.finite(n_train)) {
-  pc = c(pc, "% source: docs/TRAINING_DATA.md (row-count line, parsed at run time)",
+  pc = c(pc, "% source: 01_emissions/production_run/98/report.json (field corpus.rows_clean)",
          newcmd("StatNTrainRows", fmt_int(n_train)))
 } else {
-  log_warn("StatNTrainRows: could not parse docs/TRAINING_DATA.md - skipped")
+  log_warn("StatNTrainRows: rows_clean missing from report.json - skipped")
 }
 
 # StatUSTonToMetric*: definition, 1 US (short) ton = 0.90718474 metric tons

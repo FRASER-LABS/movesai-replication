@@ -606,7 +606,7 @@
   "StatNTrainRows": {
    "key": "StatNTrainRows",
    "macro": "\\StatNTrainRows",
-   "formatted": "29,918,082",
+   "formatted": "29,918,081",
    "source": "results/block/_stats.tex"
   },
   "StatUSTonToMetric": {

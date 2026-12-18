@@ -120,7 +120,7 @@ StatNbhdShortHaulRMSEShare	1.8
 StatNbhdRobustSixteenTen	71.75
 StatNbhdRobustSixteenTwenty	77.73
 StatNbhdRobustTenTwenty	55.50
-StatNTrainRows	29\,918\,082
+StatNTrainRows	29\,918\,081
 StatUSTonToMetric	0.907
 StatUSTonToMetricFull	0.907185
 StatMaxTreesTried	500
