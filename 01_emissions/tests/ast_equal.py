@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check that a cleaned Python file differs from the original only where an allow file says so.
 
-    python tests/ast_equal.py <original> <cleaned> --allow <allowfile> [--write-allow]
+    python 01_emissions/tests/ast_equal.py <original> <cleaned> --allow <allowfile> [--write-allow]
 
 Both files are parsed, docstrings are dropped (comments never reach the syntax tree), and each
 tree is printed back to source with ast.unparse, one statement per line. The two listings are

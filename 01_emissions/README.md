@@ -16,7 +16,7 @@ records of the production run. The models themselves are in `models/emissions/`.
 | `make_split.py` | Rebuilds the fixed train/test split and checks its fingerprint |
 | `score_models.py` | Scores the published models on the test rows and compares with the production reports |
 | `production_run/` | Small records of training run 37335170702-1 (2026-10-05) |
-| `tests/allow_*.txt` | Every line that differs from the original code; checked by `tests/ast_equal.py` |
+| `tests/allow_*.txt` | Every line that differs from the original code; checked by `01_emissions/tests/ast_equal.py` |
 
 Install the pinned packages first: `pip install -r environment/requirements.txt` (Python 3.12.10).
 
@@ -78,12 +78,12 @@ reproduced because those models are not published.
 
 ## Checking the copy of the code
 
-    python tests/ast_equal.py <original file> 01_emissions/<file> --allow 01_emissions/tests/allow_<file>.txt
+    python 01_emissions/tests/ast_equal.py <original file> 01_emissions/<file> --allow 01_emissions/tests/allow_<file>.txt
 
 compares the two files after dropping comments and docstrings and fails on any difference not listed
 in the allow file. The five support modules have empty allow files (identical code).
 
 ---
-For agents: do not edit the six copied `.py` files except to fix a path; `tests/ast_equal.py` will fail
+For agents: do not edit the six copied `.py` files except to fix a path; `01_emissions/tests/ast_equal.py` will fail
 and the replication claim depends on it. Run scoring one pollutant at a time; loading the corpus
 takes several GB.

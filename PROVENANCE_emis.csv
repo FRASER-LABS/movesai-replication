@@ -8,7 +8,7 @@ public_path,source_repo,source_commit,source_path,source_sha256,change_class
 01_emissions/make_split.py,,,,,new_wrapper
 01_emissions/score_models.py,,,,,new_wrapper
 01_emissions/README.md,,,,,new_doc
-tests/ast_equal.py,,,,,new_wrapper
+01_emissions/tests/ast_equal.py,,,,,new_wrapper
 01_emissions/tests/allow_train_rate_v2.txt,,,,,new_doc
 01_emissions/tests/allow_harness.txt,,,,,new_doc
 01_emissions/tests/allow_rate_score.txt,,,,,new_doc
