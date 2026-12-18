@@ -12,7 +12,7 @@ cd "$(dirname "$0")/.."
 
 # Folders written on other branches of the same release. A link into one that does not exist yet is reported
 # as "pending (other branch)", not as a failure. Empty this list once they are merged.
-PENDING="02_activity models/activity"
+PENDING=""
 
 FILES="CLAUDE.md AGENTS.md $(ls .claude/skills/*/SKILL.md)"
 fail=0
