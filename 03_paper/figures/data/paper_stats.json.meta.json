@@ -1,8 +1,8 @@
 {
-  "source_repo_path": "(private source repository; see source_git_commit)",
+  "source_repo_path": "movesai",
   "source_file": "results/data/paper_stats.json",
-  "source_git_commit": "5ff4193a84a3810e2ba9f6f70e6bcf2e7f620acd",
+  "source_git_commit": "adecf9261e8f475a02be65596ab3d2154fba6b43",
   "snapshot_fingerprint": "71f85c39bcde9faa",
   "snapshot_fingerprint_from": "_meta.snapshot_fingerprint",
-  "synced_utc": "2026-12-15T21:27:49Z"
+  "synced_utc": "2026-12-18T04:35:43Z"
 }

@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "generated": "2026-12-15T21:24:35Z",
+  "generated": "2026-12-18T04:35:15Z",
   "generator": "results/write_paper_stats.py",
   "unit": "US tons per year for every mass",
   "snapshot_fingerprint": "71f85c39bcde9faa",
   "image": "unknown",
-  "n_macros": 956,
+  "n_macros": 959,
   "n_claims": 79
  },
  "macros": {
@@ -132,19 +132,19 @@
   "StatBenchCountyMs": {
    "key": "StatBenchCountyMs",
    "macro": "\\StatBenchCountyMs",
-   "formatted": "311",
+   "formatted": "220",
    "source": "results/block/_stats.tex"
   },
   "StatBenchStateMs": {
    "key": "StatBenchStateMs",
    "macro": "\\StatBenchStateMs",
-   "formatted": "284",
+   "formatted": "544",
    "source": "results/block/_stats.tex"
   },
   "StatBenchCountryWallS": {
    "key": "StatBenchCountryWallS",
    "macro": "\\StatBenchCountryWallS",
-   "formatted": "28.9",
+   "formatted": "16.1",
    "source": "results/block/_stats.tex"
   },
   "StatBenchCalcWarmMs": {
@@ -174,19 +174,19 @@
   "StatBenchCountryWireMB": {
    "key": "StatBenchCountryWireMB",
    "macro": "\\StatBenchCountryWireMB",
-   "formatted": "20.7",
+   "formatted": "22.7",
    "source": "results/block/_stats.tex"
   },
   "StatBenchCountryDecodedMB": {
    "key": "StatBenchCountryDecodedMB",
    "macro": "\\StatBenchCountryDecodedMB",
-   "formatted": "235",
+   "formatted": "281",
    "source": "results/block/_stats.tex"
   },
   "StatBenchCountryRows": {
    "key": "StatBenchCountryRows",
    "macro": "\\StatBenchCountryRows",
-   "formatted": "1,804,452",
+   "formatted": "1,756,937",
    "source": "results/block/_stats.tex"
   },
   "StatStorageConnectMs": {
@@ -270,7 +270,7 @@
   "StatBenchCountryServerS": {
    "key": "StatBenchCountryServerS",
    "macro": "\\StatBenchCountryServerS",
-   "formatted": "13.6",
+   "formatted": "15.8",
    "source": "results/block/_stats.tex"
   },
   "StatBenchPriceTarget": {
@@ -282,13 +282,13 @@
   "StatSpeedCountyMs": {
    "key": "StatSpeedCountyMs",
    "macro": "\\StatSpeedCountyMs",
-   "formatted": "311",
+   "formatted": "220",
    "source": "results/block/_stats.tex"
   },
   "StatSpeedStateMs": {
    "key": "StatSpeedStateMs",
    "macro": "\\StatSpeedStateMs",
-   "formatted": "284",
+   "formatted": "544",
    "source": "results/block/_stats.tex"
   },
   "StatSpeedNationCOtwoeS": {
@@ -312,7 +312,7 @@
   "StatSpeedProbesCountyState": {
    "key": "StatSpeedProbesCountyState",
    "macro": "\\StatSpeedProbesCountyState",
-   "formatted": "1",
+   "formatted": "10",
    "source": "results/block/_stats.tex"
   },
   "StatSpeedDate": {
@@ -330,7 +330,7 @@
   "StatSpeedNationCounties": {
    "key": "StatSpeedNationCounties",
    "macro": "\\StatSpeedNationCounties",
-   "formatted": "3,228",
+   "formatted": "3,143",
    "source": "results/block/_stats.tex"
   },
   "StatMovesCountyMinLow": {
@@ -366,13 +366,13 @@
   "StatMovesNationDaysLow": {
    "key": "StatMovesNationDaysLow",
    "macro": "\\StatMovesNationDaysLow",
-   "formatted": "11.2",
+   "formatted": "10.9",
    "source": "results/block/_stats.tex"
   },
   "StatMovesNationDaysHigh": {
    "key": "StatMovesNationDaysHigh",
    "macro": "\\StatMovesNationDaysHigh",
-   "formatted": "22.4",
+   "formatted": "21.8",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdYear": {
@@ -546,43 +546,61 @@
   "StatNbhdRMSE": {
    "key": "StatNbhdRMSE",
    "macro": "\\StatNbhdRMSE",
-   "formatted": "307.43",
+   "formatted": "101.73",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdSensitivityRMS": {
+   "key": "StatNbhdSensitivityRMS",
+   "macro": "\\StatNbhdSensitivityRMS",
+   "formatted": "3,755.81",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdPassengerTruckRMSEShare": {
    "key": "StatNbhdPassengerTruckRMSEShare",
    "macro": "\\StatNbhdPassengerTruckRMSEShare",
-   "formatted": "79.7",
+   "formatted": "83.1",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdLongHaulRMSEShare": {
    "key": "StatNbhdLongHaulRMSEShare",
    "macro": "\\StatNbhdLongHaulRMSEShare",
-   "formatted": "0.9",
+   "formatted": "1.4",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdShortHaulRMSEShare": {
    "key": "StatNbhdShortHaulRMSEShare",
    "macro": "\\StatNbhdShortHaulRMSEShare",
-   "formatted": "1.8",
+   "formatted": "1.5",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdRobustSixteenTen": {
    "key": "StatNbhdRobustSixteenTen",
    "macro": "\\StatNbhdRobustSixteenTen",
-   "formatted": "71.75",
+   "formatted": "0.88",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdRobustSixteenTwenty": {
    "key": "StatNbhdRobustSixteenTwenty",
    "macro": "\\StatNbhdRobustSixteenTwenty",
-   "formatted": "77.73",
+   "formatted": "0.54",
    "source": "results/block/_stats.tex"
   },
   "StatNbhdRobustTenTwenty": {
    "key": "StatNbhdRobustTenTwenty",
    "macro": "\\StatNbhdRobustTenTwenty",
-   "formatted": "55.50",
+   "formatted": "0.37",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdSingleShortRMSEShare": {
+   "key": "StatNbhdSingleShortRMSEShare",
+   "macro": "\\StatNbhdSingleShortRMSEShare",
+   "formatted": "8.1",
+   "source": "results/block/_stats.tex"
+  },
+  "StatNbhdCarRMSEShare": {
+   "key": "StatNbhdCarRMSEShare",
+   "macro": "\\StatNbhdCarRMSEShare",
+   "formatted": "3.6",
    "source": "results/block/_stats.tex"
   },
   "StatNTrainRows": {
