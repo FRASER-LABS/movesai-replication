@@ -1,0 +1,110 @@
+{
+  "98_2020": {
+    "pollutant": "98",
+    "year": 2020,
+    "seconds": 99.8298718929,
+    "error": null
+  },
+  "98_2025": {
+    "pollutant": "98",
+    "year": 2025,
+    "seconds": 121.1407248974,
+    "error": null
+  },
+  "98_2026": {
+    "pollutant": "98",
+    "year": 2026,
+    "seconds": 123.5069680214,
+    "error": null
+  },
+  "2_2020": {
+    "pollutant": "2",
+    "year": 2020,
+    "seconds": 162.4848191738,
+    "error": null
+  },
+  "2_2025": {
+    "pollutant": "2",
+    "year": 2025,
+    "seconds": 200.2968850136,
+    "error": null
+  },
+  "2_2026": {
+    "pollutant": "2",
+    "year": 2026,
+    "seconds": 125.9231898785,
+    "error": null
+  },
+  "3_2020": {
+    "pollutant": "3",
+    "year": 2020,
+    "seconds": 119.0769610405,
+    "error": null
+  },
+  "3_2025": {
+    "pollutant": "3",
+    "year": 2025,
+    "seconds": 146.3842511177,
+    "error": null
+  },
+  "3_2026": {
+    "pollutant": "3",
+    "year": 2026,
+    "seconds": 145.1964211464,
+    "error": null
+  },
+  "31_2020": {
+    "pollutant": "31",
+    "year": 2020,
+    "seconds": 111.2561740875,
+    "error": null
+  },
+  "31_2025": {
+    "pollutant": "31",
+    "year": 2025,
+    "seconds": 112.1866300106,
+    "error": null
+  },
+  "31_2026": {
+    "pollutant": "31",
+    "year": 2026,
+    "seconds": 115.0298979282,
+    "error": null
+  },
+  "33_2020": {
+    "pollutant": "33",
+    "year": 2020,
+    "seconds": 132.2106599808,
+    "error": null
+  },
+  "33_2025": {
+    "pollutant": "33",
+    "year": 2025,
+    "seconds": 124.7910978794,
+    "error": null
+  },
+  "33_2026": {
+    "pollutant": "33",
+    "year": 2026,
+    "seconds": 122.8652288914,
+    "error": null
+  },
+  "110_2020": {
+    "pollutant": "110",
+    "year": 2020,
+    "seconds": 107.9109449387,
+    "error": null
+  },
+  "110_2025": {
+    "pollutant": "110",
+    "year": 2025,
+    "seconds": 117.5642161369,
+    "error": null
+  },
+  "110_2026": {
+    "pollutant": "110",
+    "year": 2026,
+    "seconds": 109.9205770493,
+    "error": null
+  }
+}

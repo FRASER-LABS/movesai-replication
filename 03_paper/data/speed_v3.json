@@ -1,0 +1,29 @@
+{
+  "source": ["speed_v3.csv (genuine rows only: snapshot_taken == FALSE)", "speed_county_state.csv (county and state, emissions requests)"],
+  "measured_at": "2026-12-15",
+  "country_ms_by_pollutant": {
+    "110": 17721,
+    "3": 23199,
+    "98": 15833
+  },
+  "country_n": 5,
+  "county_ms": 220.5,
+  "county_n": 10,
+  "tracts_ms": 896,
+  "tracts_n": 1,
+  "hosts": "https:",
+  "threads": [],
+  "state_ms": 543.5,
+  "state_n": 10,
+  "state_counties": 62,
+  "country_counties": 3143,
+  "country_wall_ms_co2e": 16077,
+  "country_wall_n": 5,
+  "activity_county_ms": 311,
+  "activity_county_n": 1,
+  "county_min_ms": 218,
+  "county_max_ms": 222,
+  "state_min_ms": 535,
+  "state_max_ms": 557,
+  "county_state_measured_at": "2026-12-15"
+}

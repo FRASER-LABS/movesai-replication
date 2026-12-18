@@ -1,0 +1,396 @@
+{
+ "year": 2025,
+ "snapshot_fingerprint": "e25518bb94195d93",
+ "training_csv": "data1_v2.csv",
+ "n_training_county_years": 61639,
+ "n_possible_county_years": 196725,
+ "n_counties_in_both": 734,
+ "sum_moves_vmt_bn": 855.9506741944,
+ "sum_served_vmt_bn": 329.2155319688104,
+ "sum_moves_co2e_mt": 453.8379026,
+ "sum_served_co2e_mt": 170.19417444479998,
+ "max_served_vmt_bn_any_county": 2.6937017502535,
+ "max_moves_vmt_bn": 43.02281776159999,
+ "bands": [
+  {
+   "band": "smallest quarter",
+   "n": 183,
+   "moves_vmt_bn_min": 0.007718080899999998,
+   "moves_vmt_bn_max": 0.20797755119999986,
+   "median_served_over_moves_vmt": 0.8819315702400499,
+   "median_served_over_moves_co2e": 0.8552317721948692
+  },
+  {
+   "band": "second quarter",
+   "n": 184,
+   "moves_vmt_bn_min": 0.2080881718000001,
+   "moves_vmt_bn_max": 0.4385854323000002,
+   "median_served_over_moves_vmt": 0.6535581359853002,
+   "median_served_over_moves_co2e": 0.6416328073075552
+  },
+  {
+   "band": "third quarter",
+   "n": 183,
+   "moves_vmt_bn_min": 0.44503353770000026,
+   "moves_vmt_bn_max": 1.0334971073,
+   "median_served_over_moves_vmt": 0.46087185080527365,
+   "median_served_over_moves_co2e": 0.4556612530218721
+  },
+  {
+   "band": "75th to 95th percentile",
+   "n": 147,
+   "moves_vmt_bn_min": 1.0343886843999996,
+   "moves_vmt_bn_max": 4.3288656211999985,
+   "median_served_over_moves_vmt": 0.5056107625647266,
+   "median_served_over_moves_co2e": 0.4938636491141019
+  },
+  {
+   "band": "largest 5%",
+   "n": 37,
+   "moves_vmt_bn_min": 4.516754501199999,
+   "moves_vmt_bn_max": 43.02281776159999,
+   "median_served_over_moves_vmt": 0.2704967811309154,
+   "median_served_over_moves_co2e": 0.26051403169712334
+  }
+ ],
+ "examples": {
+  "48201": {
+   "moves_vmt_bn": 43.02281776159999,
+   "served_vmt_bn": 2.3661402334959,
+   "moves_co2e_tons": 20794054.20000001,
+   "served_co2e_tons": 1168884.1556
+  },
+  "17031": {
+   "moves_vmt_bn": 30.156940573100005,
+   "served_vmt_bn": 2.2931734994021,
+   "moves_co2e_tons": 14949370.199999994,
+   "served_co2e_tons": 1038583.946
+  },
+  "36109": {
+   "moves_vmt_bn": 0.6767007916999995,
+   "served_vmt_bn": 0.44197036815249996,
+   "moves_co2e_tons": 337848.2,
+   "served_co2e_tons": 214202.3641
+  }
+ },
+ "training_counties_by_year": [
+  {
+   "year": 1990,
+   "counties": 5,
+   "vmt_bn": 8.566282548900002
+  },
+  {
+   "year": 1999,
+   "counties": 10,
+   "vmt_bn": 65.71503161940001
+  },
+  {
+   "year": 2000,
+   "counties": 820,
+   "vmt_bn": 889.5957154415022
+  },
+  {
+   "year": 2001,
+   "counties": 795,
+   "vmt_bn": 760.9314610024022
+  },
+  {
+   "year": 2002,
+   "counties": 777,
+   "vmt_bn": 771.9730127093025
+  },
+  {
+   "year": 2003,
+   "counties": 764,
+   "vmt_bn": 791.053346482801
+  },
+  {
+   "year": 2004,
+   "counties": 761,
+   "vmt_bn": 887.6528519832013
+  },
+  {
+   "year": 2005,
+   "counties": 764,
+   "vmt_bn": 847.8925761468014
+  },
+  {
+   "year": 2006,
+   "counties": 758,
+   "vmt_bn": 843.2276314398007
+  },
+  {
+   "year": 2007,
+   "counties": 778,
+   "vmt_bn": 935.3173486841006
+  },
+  {
+   "year": 2008,
+   "counties": 742,
+   "vmt_bn": 881.9309329466012
+  },
+  {
+   "year": 2009,
+   "counties": 733,
+   "vmt_bn": 792.0946797817023
+  },
+  {
+   "year": 2010,
+   "counties": 760,
+   "vmt_bn": 838.7817599353007
+  },
+  {
+   "year": 2011,
+   "counties": 2866,
+   "vmt_bn": 2843.3978711021846
+  },
+  {
+   "year": 2012,
+   "counties": 2814,
+   "vmt_bn": 2798.8319506503803
+  },
+  {
+   "year": 2013,
+   "counties": 2714,
+   "vmt_bn": 2630.6204698536967
+  },
+  {
+   "year": 2014,
+   "counties": 2660,
+   "vmt_bn": 2497.256073591101
+  },
+  {
+   "year": 2015,
+   "counties": 823,
+   "vmt_bn": 700.066919507001
+  },
+  {
+   "year": 2016,
+   "counties": 2642,
+   "vmt_bn": 2501.959479202204
+  },
+  {
+   "year": 2017,
+   "counties": 2676,
+   "vmt_bn": 2620.617336080713
+  },
+  {
+   "year": 2018,
+   "counties": 2699,
+   "vmt_bn": 2481.522793130114
+  },
+  {
+   "year": 2019,
+   "counties": 2662,
+   "vmt_bn": 2561.221929829323
+  },
+  {
+   "year": 2020,
+   "counties": 799,
+   "vmt_bn": 619.2957316057997
+  },
+  {
+   "year": 2021,
+   "counties": 740,
+   "vmt_bn": 855.4589469090002
+  },
+  {
+   "year": 2022,
+   "counties": 749,
+   "vmt_bn": 762.0616936589005
+  },
+  {
+   "year": 2023,
+   "counties": 768,
+   "vmt_bn": 862.6047137633027
+  },
+  {
+   "year": 2024,
+   "counties": 736,
+   "vmt_bn": 960.6144683556043
+  },
+  {
+   "year": 2025,
+   "counties": 735,
+   "vmt_bn": 855.9506741943994
+  },
+  {
+   "year": 2026,
+   "counties": 739,
+   "vmt_bn": 831.6134682743011
+  },
+  {
+   "year": 2027,
+   "counties": 745,
+   "vmt_bn": 820.9015829586007
+  },
+  {
+   "year": 2028,
+   "counties": 747,
+   "vmt_bn": 824.9301752405017
+  },
+  {
+   "year": 2029,
+   "counties": 755,
+   "vmt_bn": 867.1111064330023
+  },
+  {
+   "year": 2030,
+   "counties": 745,
+   "vmt_bn": 871.9760100485004
+  },
+  {
+   "year": 2031,
+   "counties": 748,
+   "vmt_bn": 831.0759364936033
+  },
+  {
+   "year": 2032,
+   "counties": 744,
+   "vmt_bn": 887.3964842378007
+  },
+  {
+   "year": 2033,
+   "counties": 723,
+   "vmt_bn": 843.3444538238003
+  },
+  {
+   "year": 2034,
+   "counties": 740,
+   "vmt_bn": 935.9548608860014
+  },
+  {
+   "year": 2035,
+   "counties": 748,
+   "vmt_bn": 938.8908436818024
+  },
+  {
+   "year": 2036,
+   "counties": 741,
+   "vmt_bn": 841.0574036919008
+  },
+  {
+   "year": 2037,
+   "counties": 752,
+   "vmt_bn": 848.5311820362994
+  },
+  {
+   "year": 2038,
+   "counties": 745,
+   "vmt_bn": 904.2242659024997
+  },
+  {
+   "year": 2039,
+   "counties": 735,
+   "vmt_bn": 758.5425551110997
+  },
+  {
+   "year": 2040,
+   "counties": 742,
+   "vmt_bn": 933.8065104850016
+  },
+  {
+   "year": 2041,
+   "counties": 735,
+   "vmt_bn": 843.8115777776011
+  },
+  {
+   "year": 2042,
+   "counties": 705,
+   "vmt_bn": 965.9437548288021
+  },
+  {
+   "year": 2043,
+   "counties": 733,
+   "vmt_bn": 906.7648078811018
+  },
+  {
+   "year": 2044,
+   "counties": 752,
+   "vmt_bn": 1078.5337793699011
+  },
+  {
+   "year": 2045,
+   "counties": 745,
+   "vmt_bn": 1028.1889082916034
+  },
+  {
+   "year": 2046,
+   "counties": 711,
+   "vmt_bn": 954.6101760919004
+  },
+  {
+   "year": 2047,
+   "counties": 760,
+   "vmt_bn": 1122.4998899100037
+  },
+  {
+   "year": 2048,
+   "counties": 719,
+   "vmt_bn": 1030.9880118620042
+  },
+  {
+   "year": 2049,
+   "counties": 734,
+   "vmt_bn": 1183.5503643634006
+  },
+  {
+   "year": 2050,
+   "counties": 739,
+   "vmt_bn": 1096.1827720328001
+  },
+  {
+   "year": 2051,
+   "counties": 738,
+   "vmt_bn": 1093.9462418572016
+  },
+  {
+   "year": 2052,
+   "counties": 734,
+   "vmt_bn": 1251.2339681498029
+  },
+  {
+   "year": 2053,
+   "counties": 775,
+   "vmt_bn": 1317.3197898475019
+  },
+  {
+   "year": 2054,
+   "counties": 731,
+   "vmt_bn": 1032.674228891001
+  },
+  {
+   "year": 2055,
+   "counties": 754,
+   "vmt_bn": 1174.9593414312033
+  },
+  {
+   "year": 2056,
+   "counties": 738,
+   "vmt_bn": 985.8892029465011
+  },
+  {
+   "year": 2057,
+   "counties": 778,
+   "vmt_bn": 1236.2349859500011
+  },
+  {
+   "year": 2058,
+   "counties": 765,
+   "vmt_bn": 1084.0858842940013
+  },
+  {
+   "year": 2059,
+   "counties": 782,
+   "vmt_bn": 1356.8210266368048
+  },
+  {
+   "year": 2060,
+   "counties": 812,
+   "vmt_bn": 1511.0196388911017
+  }
+ ],
+ "finding": "The MOVES training table is not low: Harris County 2025 is 43.0 bn miles in the table, against 43.4 bn in TxDOT 2023. MOVESAI as served is low because the activity surrogate that fills in each county's vehicles and miles under-predicts, most for large counties: no served county exceeds about 2.7 bn miles. The emission-rate model is not the cause.",
+ "served_over_moves_vmt": 0.3846197472519781,
+ "served_over_moves_co2e": 0.3750109311491428
+}

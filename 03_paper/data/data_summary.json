@@ -1,0 +1,16 @@
+{
+  "N_counties": 3221,
+  "N_states": 52,
+  "N_pollutants_supported": 11,
+  "pollutants_supported": ["2", "3", "31", "33", "98", "100", "106", "107", "110", "116", "117"],
+  "year_min": 2000,
+  "year_max": 2060,
+  "N_years": 61,
+  "rows_per_county_year_pollutant": 559,
+  "N_strata": 559,
+  "total_cells": 1208161669,
+  "probes": {
+    "tompkins_36109_2025_98": 559,
+    "la_06037_2025_98": 559
+  }
+}

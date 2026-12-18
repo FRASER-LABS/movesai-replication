@@ -1,0 +1,397 @@
+{
+  "pollutant": "98",
+  "pollutant_label": "CO2e",
+  "status": "round-1 winner; round-2 refinement in progress",
+  "split": {
+    "kind": "fixed 80/20 random row-level",
+    "fingerprint": "0b570c8c5e33eec1",
+    "n_val": 5983617,
+    "val_mean_y": 1074.4
+  },
+  "scorecard": {
+    "champion": {
+      "label": "Production LightGBM (per-fueltype, direct-y)",
+      "mae": 389.8162337897,
+      "mae_pct_of_mean": 36.2822257809,
+      "rmse": 10644.5393447768,
+      "r2": 0.61812639017,
+      "n_negative_preds": 159923,
+      "neg_pred_frac": 0.02672681089,
+      "min_pred": -22046.7087888283,
+      "sum_ratio": 1.1033286156,
+      "total_bias_pct": 10.3328615579,
+      "monotone_cells": "16/36"
+    },
+    "null_rate": {
+      "label": "Untrained per-cell median-rate lookup",
+      "mae": 246.3977236233,
+      "mae_pct_of_mean": 22.93351858,
+      "rmse": 4608.5054894805,
+      "r2": 0.92842091842,
+      "n_negative_preds": 0,
+      "neg_pred_frac": 0,
+      "sum_ratio": 0.99446987825,
+      "total_bias_pct": -0.55301217538,
+      "monotone_cells": "by construction"
+    },
+    "rate_model": {
+      "label": "Two-part rate model (RA-tweedie-full)",
+      "mae": 43.6848828971,
+      "mae_pct_of_mean": 4.0659794208,
+      "rmse": 1079.9725842088,
+      "r2": 0.99606910571,
+      "n_negative_preds": 0,
+      "neg_pred_frac": 0,
+      "sum_ratio": 1.009555679,
+      "total_bias_pct": 0.95556790338,
+      "monotone_cells": "36/36",
+      "part_a_mae": 45.137,
+      "part_b_mae": 38.872
+    }
+  },
+  "improvement": {
+    "mae_vs_champion": 8.9233668019,
+    "mae_vs_null": 5.6403430039,
+    "rmse_vs_champion": 9.8563051511
+  },
+  "subset_gate": [
+    {
+      "margin": "fueltype",
+      "n_categories": 5,
+      "n_regressed": 1
+    },
+    {
+      "margin": "sourcetype",
+      "n_categories": 13,
+      "n_regressed": 0
+    },
+    {
+      "margin": "regclass",
+      "n_categories": 9,
+      "n_regressed": 0
+    },
+    {
+      "margin": "roadtype",
+      "n_categories": 5,
+      "n_regressed": 0
+    },
+    {
+      "margin": "fueltype_x_sourcetype",
+      "n_categories": 48,
+      "n_regressed": 12
+    }
+  ],
+  "per_fueltype": [
+    {
+      "margin": "fueltype",
+      "category": "9",
+      "n": 1213041,
+      "champ_mae": 0,
+      "rate_mae": 0.032615039664,
+      "delta_pct": null,
+      "champ_r2": null,
+      "rate_r2": null,
+      "regresses": true
+    },
+    {
+      "margin": "fueltype",
+      "category": "2",
+      "n": 2168076,
+      "champ_mae": 204.3885742672,
+      "rate_mae": 22.6861292475,
+      "delta_pct": -88.9004904854,
+      "champ_r2": 0.66673553253,
+      "rate_r2": 0.99915768334,
+      "regresses": false
+    },
+    {
+      "margin": "fueltype",
+      "category": "1",
+      "n": 1968030,
+      "champ_mae": 953.5445307957,
+      "rate_mae": 106.8757272666,
+      "delta_pct": -88.7917424079,
+      "champ_r2": 0.61456280499,
+      "rate_r2": 0.99590360883,
+      "regresses": false
+    },
+    {
+      "margin": "fueltype",
+      "category": "3",
+      "n": 473053,
+      "champ_mae": 23.1805393881,
+      "rate_mae": 3.3304373168,
+      "delta_pct": -85.6326150956,
+      "champ_r2": 0.74585473547,
+      "rate_r2": 0.99784907676,
+      "regresses": false
+    },
+    {
+      "margin": "fueltype",
+      "category": "5",
+      "n": 161417,
+      "champ_mae": 11.2207152664,
+      "rate_mae": 1.6025654974,
+      "delta_pct": -85.7177955298,
+      "champ_r2": 0.67694364002,
+      "rate_r2": 0.99458386515,
+      "regresses": false
+    },
+    {
+      "margin": "fueltype",
+      "category": "overall",
+      "n": 5983617,
+      "champ_mae": 389.8162337897,
+      "rate_mae": 43.6848828971,
+      "delta_pct": -88.7934675084,
+      "champ_r2": 0.61812639017,
+      "rate_r2": 0.99606910571,
+      "regresses": false
+    }
+  ],
+  "per_sourcetype": [
+    {
+      "margin": "sourcetype",
+      "category": "21",
+      "n": 238621,
+      "champ_mae": 3074.0418142883,
+      "rate_mae": 445.1996782495,
+      "delta_pct": -85.517448846,
+      "champ_r2": 0.52509761913,
+      "rate_r2": 0.99385005047,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "32",
+      "n": 390913,
+      "champ_mae": 438.0741290046,
+      "rate_mae": 47.4393844305,
+      "delta_pct": -89.1709230722,
+      "champ_r2": 0.86920620825,
+      "rate_r2": 0.99620402211,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "61",
+      "n": 397034,
+      "champ_mae": 203.7200337531,
+      "rate_mae": 30.4083954951,
+      "delta_pct": -85.0734388097,
+      "champ_r2": 0.66544325178,
+      "rate_r2": 0.99868839787,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "53",
+      "n": 720115,
+      "champ_mae": 40.4825886038,
+      "rate_mae": 5.2062422727,
+      "delta_pct": -87.1395519599,
+      "champ_r2": 0.76844852376,
+      "rate_r2": 0.99683392424,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "52",
+      "n": 720735,
+      "champ_mae": 258.8489161816,
+      "rate_mae": 23.734548051,
+      "delta_pct": -90.8307330774,
+      "champ_r2": 0.69190201743,
+      "rate_r2": 0.99772413169,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "54",
+      "n": 518972,
+      "champ_mae": 50.3202646334,
+      "rate_mae": 2.5868405869,
+      "delta_pct": -94.8592468546,
+      "champ_r2": 0.77363141758,
+      "rate_r2": 0.99383954103,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "62",
+      "n": 280807,
+      "champ_mae": 553.1531302443,
+      "rate_mae": 53.1541734236,
+      "delta_pct": -90.3906946346,
+      "champ_r2": 0.65200957547,
+      "rate_r2": 0.99947333032,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "42",
+      "n": 578473,
+      "champ_mae": 39.594226945,
+      "rate_mae": 2.6997540598,
+      "delta_pct": -93.1814452051,
+      "champ_r2": 0.90631993514,
+      "rate_r2": 0.99585519708,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "41",
+      "n": 578775,
+      "champ_mae": 48.0361258936,
+      "rate_mae": 3.574115473,
+      "delta_pct": -92.5595259682,
+      "champ_r2": 0.93114658736,
+      "rate_r2": 0.99509269906,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "43",
+      "n": 610016,
+      "champ_mae": 36.5191842611,
+      "rate_mae": 2.1498552554,
+      "delta_pct": -94.1130797445,
+      "champ_r2": 0.93755967668,
+      "rate_r2": 0.9988825213,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "31",
+      "n": 391139,
+      "champ_mae": 2143.1252555876,
+      "rate_mae": 202.8251356417,
+      "delta_pct": -90.5360111308,
+      "champ_r2": 0.68540596228,
+      "rate_r2": 0.99787570441,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "51",
+      "n": 496405,
+      "champ_mae": 47.2720132224,
+      "rate_mae": 2.8684272225,
+      "delta_pct": -93.9320815278,
+      "champ_r2": 0.90706320131,
+      "rate_r2": 0.99524769476,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "11",
+      "n": 61612,
+      "champ_mae": 243.1387982682,
+      "rate_mae": 27.9051179105,
+      "delta_pct": -88.5229679059,
+      "champ_r2": 0.93638518531,
+      "rate_r2": 0.99761181734,
+      "regresses": false
+    },
+    {
+      "margin": "sourcetype",
+      "category": "overall",
+      "n": 5983617,
+      "champ_mae": 389.8162337897,
+      "rate_mae": 43.6848828971,
+      "delta_pct": -88.7934675084,
+      "champ_r2": 0.61812639017,
+      "rate_r2": 0.99606910571,
+      "regresses": false
+    }
+  ],
+  "per_roadtype": [
+    {
+      "margin": "roadtype",
+      "category": "2",
+      "n": 1197042,
+      "champ_mae": 260.200256409,
+      "rate_mae": 17.7451423921,
+      "delta_pct": -93.180197961,
+      "champ_r2": 0.75405270351,
+      "rate_r2": 0.99820413704,
+      "regresses": false
+    },
+    {
+      "margin": "roadtype",
+      "category": "1",
+      "n": 1195842,
+      "champ_mae": 680.8433869886,
+      "rate_mae": 45.048126987,
+      "delta_pct": -93.3834817452,
+      "champ_r2": -0.068398985471,
+      "rate_r2": 0.98621948096,
+      "regresses": false
+    },
+    {
+      "margin": "roadtype",
+      "category": "4",
+      "n": 1197678,
+      "champ_mae": 265.1149916972,
+      "rate_mae": 39.5379750584,
+      "delta_pct": -85.0864808492,
+      "champ_r2": 0.70765242018,
+      "rate_r2": 0.99643538681,
+      "regresses": false
+    },
+    {
+      "margin": "roadtype",
+      "category": "3",
+      "n": 1197318,
+      "champ_mae": 267.6887329795,
+      "rate_mae": 41.7634367201,
+      "delta_pct": -84.3985078284,
+      "champ_r2": 0.79184955056,
+      "rate_r2": 0.9962648913,
+      "regresses": false
+    },
+    {
+      "margin": "roadtype",
+      "category": "5",
+      "n": 1195737,
+      "champ_mae": 475.7136051196,
+      "rate_mae": 74.367195726,
+      "delta_pct": -84.3672337882,
+      "champ_r2": 0.573928723,
+      "rate_r2": 0.99612161404,
+      "regresses": false
+    },
+    {
+      "margin": "roadtype",
+      "category": "overall",
+      "n": 5983617,
+      "champ_mae": 389.8162337897,
+      "rate_mae": 43.6848828971,
+      "delta_pct": -88.7934675084,
+      "champ_r2": 0.61812639017,
+      "rate_r2": 0.99606910571,
+      "regresses": false
+    }
+  ],
+  "generalization": {
+    "leave_county_out": {
+      "oos_mae": 32.74,
+      "oos_tree_null": 0.138,
+      "is_tree_null": 0.238,
+      "verdict": "no penalty"
+    },
+    "leave_year_out": {
+      "oos_mae": 95.27,
+      "oos_tree_null": 0.424,
+      "vs_null": 2.4,
+      "vs_champion": 4,
+      "verdict": "bounded penalty"
+    },
+    "note": "Neither regime occurs in production: the corpus enumerates all counties and all years."
+  },
+  "provenance": {
+    "run": "comparator-round1-2026-07-17 (verdict) + rate-family-round1-2026-07-17 (scorecard)",
+    "verified": "independent recompute from saved boosters; leakage audit clean",
+    "sources": ["results/data/rate_scorecard/scorecard-full.json", "results/data/rate_scorecard/verify_subsets.json", "lightGBM_demo/experiments/runs/fair-metric-rescore-2026-07-17/rescore.json"]
+  }
+}

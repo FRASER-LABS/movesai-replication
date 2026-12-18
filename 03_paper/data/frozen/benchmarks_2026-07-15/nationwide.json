@@ -1,0 +1,1431 @@
+{
+  "meta": {
+    "service": "movesai-ml-api",
+    "base_url": "https://hueptymcna.us-east-1.awsapprunner.com",
+    "instance_config_benchmarked": "AWS App Runner, 2 vCPU / 4096 MB, always-on (min instances=1, no scale-to-zero)",
+    "auth_header_used": "Authorization: Bearer <redacted, fetched from Secrets Manager movesai/ml-api-key>",
+    "pollutant": "98 (CO2e) \u2014 only pollutant with models loaded by default",
+    "geoid_count": 3228,
+    "suite": "Suite 1 of 3: BIG NATIONWIDE (1 year + 1 pollutant, full country-tier)",
+    "execution_order": "strictly sequential, ~5-10s pause between calls, no parallel curls",
+    "server_side_env": "AWS App Runner, ~4GB memory. app/volume/cache_snapshots/98__*.rds shipped for years 2000,2005,2010,2015,2020,2025-2030,2035,2040,2045,2050,2055,2060 \u2014 these years bypass genuine LightGBM compute via a pre-aggregated snapshot slice. All 'genuine compute' measurements below deliberately use non-snapshot years (2021-2024, 2031-2033) to avoid this shortcut contaminating the numbers."
+  },
+  "raw_measurements": [
+    {
+      "label": "cold_first_hit",
+      "by": "all",
+      "year": 2021,
+      "http_code": "200",
+      "wall_s": 29.167395,
+      "wire_bytes": 20646973,
+      "decoded_bytes": 234710513,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "27349",
+      "content_encoding": "deflate",
+      "server_total_ms": 20284,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 8,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 18,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 115,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 75,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 537,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 2700,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6096,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 169,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 9073,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1413,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 20193,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 59,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 20258,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 1438350
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 1438350,
+      "error": null
+    },
+    {
+      "label": "warm_bypass_1",
+      "by": "all",
+      "year": 2022,
+      "http_code": "200",
+      "wall_s": 28.901107,
+      "wire_bytes": 20676255,
+      "decoded_bytes": 234790139,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "24849",
+      "content_encoding": "deflate",
+      "server_total_ms": 18353,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 7,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 2,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 114,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 1,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 36,
+          "depth": 3,
+          "n_in": 3224,
+          "n_out": 1437904
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 172,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 973,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6317,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 173,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 8905,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1441,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 18250,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 87,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 18344,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 1438350
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 1438350,
+      "error": null
+    },
+    {
+      "label": "warm_bypass_2",
+      "by": "all",
+      "year": 2023,
+      "http_code": "200",
+      "wall_s": 30.443192,
+      "wire_bytes": 20719180,
+      "decoded_bytes": 234856799,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "26381",
+      "content_encoding": "deflate",
+      "server_total_ms": 19476,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 11,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 0,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 1104,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 37,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 172,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 1499,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 5944,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 173,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 9072,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1384,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 19397,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 62,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 19464,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 1438350
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 1438350,
+      "error": null
+    },
+    {
+      "label": "warm_bypass_3",
+      "by": "all",
+      "year": 2024,
+      "http_code": "200",
+      "wall_s": 26.6595,
+      "wire_bytes": 20732625,
+      "decoded_bytes": 234846244,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "23449",
+      "content_encoding": "deflate",
+      "server_total_ms": 18437,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 9,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 0,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 113,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 36,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 170,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 938,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6236,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 172,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 8861,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1429,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 17969,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 452,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 18426,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 1438350
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 1438350,
+      "error": null
+    },
+    {
+      "label": "repeat_identical",
+      "by": "all",
+      "year": 2024,
+      "http_code": "200",
+      "wall_s": 2.751647,
+      "wire_bytes": 20732625,
+      "decoded_bytes": 234846244,
+      "wire_cache": "hit",
+      "envoy_upstream_ms": "31",
+      "content_encoding": "deflate",
+      "server_total_ms": 18437,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 9,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 0,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 113,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 36,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 170,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 938,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6236,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 172,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 8861,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1429,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 17969,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 452,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 18426,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 1438350
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 1438350,
+      "error": null
+    },
+    {
+      "label": "agg_1",
+      "by": "overall",
+      "year": 2031,
+      "http_code": "200",
+      "wall_s": 20.798078,
+      "wire_bytes": 74415,
+      "decoded_bytes": 367249,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "20562",
+      "content_encoding": "deflate",
+      "server_total_ms": 20529,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 10,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 0,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "agg_cache_lookup",
+          "ms": 504,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 120,
+          "depth": 3,
+          "n_in": 3224,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 37,
+          "depth": 3,
+          "n_in": 3224,
+          "n_out": 1437904
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 235,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 1897,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 5946,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 193,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": 1437904
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 8835,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1427,
+          "depth": 3,
+          "n_in": 1437904,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 18703,
+          "depth": 2,
+          "n_in": 3224,
+          "n_out": 1437904
+        },
+        {
+          "name": "aggregate",
+          "ms": 742,
+          "depth": 2,
+          "n_in": 1437904,
+          "n_out": 3224
+        },
+        {
+          "name": "agg_cache_store",
+          "ms": 562,
+          "depth": 2,
+          "n_in": 3224,
+          "n_out": null
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 20517,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 3225
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 3225,
+      "error": null
+    },
+    {
+      "label": "agg_2",
+      "by": "overall",
+      "year": 2032,
+      "http_code": "502",
+      "wall_s": 4.983125,
+      "wire_bytes": 0,
+      "decoded_bytes": 0,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "4619",
+      "content_encoding": null,
+      "server_total_ms": null,
+      "stages": [],
+      "input_rows": null,
+      "output_rows": null,
+      "error": ""
+    },
+    {
+      "label": "agg_3",
+      "by": "overall",
+      "year": 2033,
+      "http_code": "502",
+      "wall_s": 0.232992,
+      "wire_bytes": 0,
+      "decoded_bytes": 0,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "0",
+      "content_encoding": null,
+      "server_total_ms": null,
+      "stages": [],
+      "input_rows": null,
+      "output_rows": null,
+      "error": ""
+    },
+    {
+      "label": "snapshot_check_2026",
+      "by": "overall",
+      "year": 2026,
+      "http_code": "502",
+      "wall_s": 0.229622,
+      "wire_bytes": 0,
+      "decoded_bytes": 0,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "0",
+      "content_encoding": null,
+      "server_total_ms": null,
+      "stages": [],
+      "input_rows": null,
+      "output_rows": null,
+      "error": ""
+    },
+    {
+      "label": "agg_2_retry",
+      "by": "overall",
+      "year": 2032,
+      "http_code": "200",
+      "wall_s": 24.161365,
+      "wire_bytes": 74623,
+      "decoded_bytes": 367368,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "23864",
+      "content_encoding": "deflate",
+      "server_total_ms": 23742,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 5,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 4,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 17,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 3,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "agg_cache_lookup",
+          "ms": 166,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 155,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 96,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 503,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 2550,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6805,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 162,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 10652,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1508,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 22443,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 258,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 3225
+        },
+        {
+          "name": "agg_cache_store",
+          "ms": 843,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 23716,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 3225
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 3225,
+      "error": null
+    },
+    {
+      "label": "agg_3_retry",
+      "by": "overall",
+      "year": 2033,
+      "http_code": "200",
+      "wall_s": 21.758005,
+      "wire_bytes": 74506,
+      "decoded_bytes": 367810,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "21477",
+      "content_encoding": "deflate",
+      "server_total_ms": 21449,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 7,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 1,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 2,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "dedupe_input",
+          "ms": 2,
+          "depth": 2,
+          "n_in": 3228,
+          "n_out": 3225
+        },
+        {
+          "name": "agg_cache_lookup",
+          "ms": 182,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "cache_lookup",
+          "ms": 173,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "activity.runtime_load",
+          "ms": 0,
+          "depth": 3,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "activity.build_grid",
+          "ms": 40,
+          "depth": 3,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.county_features",
+          "ms": 182,
+          "depth": 3,
+          "n_in": null,
+          "n_out": 348984
+        },
+        {
+          "name": "activity.join_features_and_priors",
+          "ms": 1257,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "activity.predict_vehicles_and_vmt",
+          "ms": 6219,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.to_factors",
+          "ms": 175,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": 1438350
+        },
+        {
+          "name": "emissions.predict",
+          "ms": 10680,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "cache_store",
+          "ms": 1475,
+          "depth": 3,
+          "n_in": 1438350,
+          "n_out": null
+        },
+        {
+          "name": "predict_detail",
+          "ms": 20215,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": 1438350
+        },
+        {
+          "name": "aggregate",
+          "ms": 244,
+          "depth": 2,
+          "n_in": 1438350,
+          "n_out": 3225
+        },
+        {
+          "name": "agg_cache_store",
+          "ms": 793,
+          "depth": 2,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "predict_default_emissions",
+          "ms": 21439,
+          "depth": 1,
+          "n_in": 3228,
+          "n_out": 3225
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 3225,
+      "error": null
+    },
+    {
+      "label": "snapshot_check_2026_retry",
+      "by": "overall",
+      "year": 2026,
+      "http_code": "200",
+      "wall_s": 2.020025,
+      "wire_bytes": 68870,
+      "decoded_bytes": 359231,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "1721",
+      "content_encoding": "deflate",
+      "server_total_ms": 1696,
+      "stages": [
+        {
+          "name": "parse_body",
+          "ms": 7,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "normalize_input",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": 3228
+        },
+        {
+          "name": "wire_cache_lookup",
+          "ms": 0,
+          "depth": 1,
+          "n_in": null,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_load",
+          "ms": 1661,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": null
+        },
+        {
+          "name": "country_snapshot_serve",
+          "ms": 28,
+          "depth": 1,
+          "n_in": 3225,
+          "n_out": 3225
+        }
+      ],
+      "input_rows": 3228,
+      "output_rows": 3225,
+      "error": null
+    }
+  ],
+  "summary": {
+    "cold_first_hit": {
+      "url_shape": "POST /emissions/baseline?by=all  body={by:'all', data:{geoid[3228], year=2021(x3228), pollutant='98'(x3228)}}",
+      "year": 2021,
+      "http_code": "200",
+      "server_total_ms": 20284,
+      "wall_s": 29.167395,
+      "wire_bytes": 20646973,
+      "decoded_bytes": 234710513,
+      "note": "First country-tier call of the session. AWS instance was already warm/healthy (no App-Runner cold start observed \u2014 /health responded 200 pre-benchmark). Non-snapshot year -> genuine LightGBM predict path."
+    },
+    "warm_full_country_by_all_cache_bypassed": {
+      "url_shape": "POST /emissions/baseline?by=all, years 2022/2023/2024 (distinct per call to bypass wire-byte cache; sort(unique(geoids)) unchanged)",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "http_codes": [
+        "200",
+        "200",
+        "200"
+      ],
+      "server_total_ms": {
+        "values": [
+          18353,
+          19476,
+          18437
+        ],
+        "median": 18437,
+        "stdev": 625.5272442774442
+      },
+      "wall_s": {
+        "values": [
+          28.901107,
+          30.443192,
+          26.6595
+        ],
+        "median": 28.901107,
+        "stdev": 1.9025926714415244
+      },
+      "wire_bytes": {
+        "values": [
+          20676255,
+          20719180,
+          20732625
+        ],
+        "median": 20719180,
+        "stdev": 29441.75195760832
+      },
+      "decoded_bytes": {
+        "values": [
+          234790139,
+          234856799,
+          234846244
+        ],
+        "median": 234846244,
+        "stdev": 35830.002907247064
+      },
+      "wire_cache_header": [
+        "miss_or_absent",
+        "miss_or_absent",
+        "miss_or_absent"
+      ]
+    },
+    "warm_full_country_aggregated_by_overall": {
+      "url_shape": "POST /emissions/baseline?by=overall, years 2031/2032/2033 (fresh years, distinct from by=all suite, to avoid detail-cache carryover across suites; matches app/web/src/pages/scenarios/MapTab.tsx:243 by:'overall' usage)",
+      "years": [
+        2031,
+        2032,
+        2033
+      ],
+      "http_codes": [
+        "200",
+        "200",
+        "200"
+      ],
+      "server_total_ms": {
+        "values": [
+          20529,
+          23742,
+          21449
+        ],
+        "median": 21449,
+        "stdev": 1654.6710649954973
+      },
+      "wall_s": {
+        "values": [
+          20.798078,
+          24.161365,
+          21.758005
+        ],
+        "median": 21.758005,
+        "stdev": 1.73249812791135
+      },
+      "wire_bytes": {
+        "values": [
+          74415,
+          74623,
+          74506
+        ],
+        "median": 74506,
+        "stdev": 104.27048160113836
+      },
+      "decoded_bytes": {
+        "values": [
+          367249,
+          367368,
+          367810
+        ],
+        "median": 367368,
+        "stdev": 295.5914973968861
+      },
+      "wire_cache_header": [
+        "miss_or_absent",
+        "miss_or_absent",
+        "miss_or_absent"
+      ],
+      "note": "agg_2 and agg_3 initially 502'd (see anomalies); values here are from the successful retries after the service recovered."
+    },
+    "repeat_identical_wire_cache_hit": {
+      "url_shape": "POST /emissions/baseline?by=all, year=2024 repeated immediately after warm_bypass_3 (identical payload)",
+      "first_occurrence": {
+        "label": "warm_bypass_3",
+        "wall_s": 26.6595,
+        "server_total_ms": 18437
+      },
+      "repeat": {
+        "wall_s": 2.751647,
+        "wire_cache_header": "hit",
+        "envoy_upstream_service_time_ms": "31",
+        "embedded_timing_total_ms_STALE": 18437
+      },
+      "note": "On a wire-cache hit the server returns byte-identical cached bytes (memcpy), so the embedded _timing.total_ms is a STALE copy from the original compute, not this request's real handling time. The honest cache-hit server time is the x-envoy-upstream-service-time header (31ms) vs wall 2.75s (dominated by transferring the same ~20.7MB compressed body again)."
+    },
+    "snapshot_shortcut_bonus_check": {
+      "url_shape": "POST /emissions/baseline?by=overall, year=2026 (a year WITH a shipped app/volume/cache_snapshots/98__2026.rds snapshot)",
+      "server_total_ms": 1696,
+      "wall_s": 2.020025,
+      "comparison_vs_non_snapshot_aggregated_median_ms": 21449,
+      "speedup_factor": 12.6
+    },
+    "biggest_stage": {
+      "name": "predict_detail (rollup) / emissions.predict (leaf)",
+      "predict_detail_ms_range": [
+        18353,
+        19476,
+        18437
+      ],
+      "note": "predict_detail (the full LightGBM activity+emissions compute over 1.44M rows) accounts for ~97-99% of server_total_ms on every non-snapshot call. Within it, emissions.predict (~8.8-9.1s) and activity.predict_vehicles_and_vmt (~5.9-6.3s) are the two largest leaf stages; aggregate/serialize/cache stages are all <1.5s combined."
+    }
+  },
+  "anomalies": [
+    {
+      "type": "HTTP 502 outage mid-benchmark",
+      "detail": "agg_2 (year=2032, by=overall) returned 502 after 4.6s upstream time; agg_3 (2033) and snapshot_check_2026 (2026) returned 502 near-instantly (0ms upstream) immediately after. /health also timed out completely (20s, 0 bytes) on the first post-outage probe, then returned 200 healthy on every subsequent probe ~13s later. Consistent with the R Plumber process crashing (likely OOM) after 6 consecutive full-country compute cycles (cold + 3x warm-bypass + repeat + agg_1, each building a 1.44M-row in-memory detail table before responding) on a 4GB instance, and App Runner replacing the unhealthy instance (~1-2 min recovery). All 3 failed calls were successfully retried once the service recovered (see *_retry records) so the dataset is complete, but this is a real capacity signal, not a benchmarking artifact \u2014 sustained back-to-back full-country traffic can crash this instance size.",
+      "recommendation": "If country-tier traffic is expected in bursts (e.g. multiple users loading the Map tab), consider either sizing up (4 vCPU / 8GB) or adding request throttling/queuing in front of the ML API, or leaning harder on the country-snapshot mechanism (pre-generate snapshots for more years) to avoid the full LightGBM path on hot-path years."
+    },
+    {
+      "type": "Snapshot shortcut applies to 5 of the 8 real years I could have picked",
+      "detail": "pollutant 98 has RDS snapshots for years 2000,2005,2010,2015,2020,2025,2026,2027,2028,2029,2030,2035,2040,2045,2050,2055,2060. The repo's own recheck/probe_warm_country.sh benchmarks years 2025-2028 \u2014 ALL FOUR of which are snapshot years. That local-stack probe script is very likely measuring the country-snapshot fast path, not genuine LightGBM warm-predict performance, despite its purpose being explicitly to measure the predict path. Bonus check here: year=2026 (snapshot) took 1696ms server-side vs a 21449ms median for genuine compute at non-snapshot years (2031-2033) with the same by=overall shape \u2014 a ~12.6x difference. Recommend re-running recheck/probe_warm_country.sh with non-snapshot years (e.g. 2021-2024, 2031-2034) if the goal is truly to measure the predict path.",
+      "recommendation": "Flag to whoever owns recheck/ \u2014 this could mean the documented 28.4s warm full-country baseline in recheck/01_verdict.md is ALSO a snapshot-path number, not a genuine predict-path number. Worth a follow-up verification pass."
+    },
+    {
+      "type": "Response compression is on by default and much better than the README's cost assumption",
+      "detail": "All responses came back Content-Encoding: deflate. Country-tier by=all responses decode to ~234.8MB (matches CLAUDE.md's '~235MB' claim closely) but the actual wire bytes transferred were only ~20.7MB \u2014 an 11.3x compression ratio. deploy/aws-apprunner/README.md's cost section assumes '~235 MB each' for egress cost estimates; actual egress per country-tier call appears to be ~9% of that assumption.",
+      "recommendation": "Informational only \u2014 actual AWS egress costs for country-tier traffic are likely much lower than the README's worst-case estimate suggests."
+    },
+    {
+      "type": "Aggregation (by=overall) is not faster than full detail (by=all) server-side",
+      "detail": "by=overall still computes the full 1.44M-row detail table internally before aggregating down to 3225 rows (see stage breakdown: predict_detail ~18.7-18.9s is present in both by=all and by=overall runs), then pays an additional ~0.7-1.3s for the aggregate+agg_cache_store stages. So by=overall (median 21449ms) is server-side no faster, arguably slightly slower, than by=all (median 18437ms) at genuine (non-snapshot) years \u2014 the only benefit of by=overall is ~280x smaller wire bytes (74.5KB vs 20.7MB), not compute time.",
+      "recommendation": "None needed \u2014 expected given the code path shares predict_default_emissions() regardless of `by`. Worth knowing when reasoning about Map-tab latency: the map's perceived slowness is compute-bound, not serialization-bound."
+    }
+  ]
+}

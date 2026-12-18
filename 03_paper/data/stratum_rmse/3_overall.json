@@ -1,0 +1,21 @@
+{
+  "pollutant": "3",
+  "served_trees": 150,
+  "strategy": "RT-W",
+  "variant": "RT-W-3-150t",
+  "source_file": "lightGBM_demo/experiments/runs/confirm-3-vmtweight-2026-09-03/benchmark.json",
+  "source_trail": "full_curve_detail/2",
+  "fingerprint_partA_sha256": "3249ebf031ff89054ecba690de967bfde8144085567f43a9460f2042f2aba7e9",
+  "split_fingerprint": "0b570c8c5e33eec1",
+  "n": 5983617,
+  "rmse": 1.919949676850959,
+  "mae": 0.0954432649593782,
+  "r2": 0.9980644355577529,
+  "rmse_rate": null,
+  "mae_pct_of_mean": 3.765591265765648,
+  "sum_calibration_ratio": 0.9986078186111618,
+  "overall_rmse_matched_manifest": true,
+  "manifest_rmse": 1.919949676850959,
+  "three_way_exists": false,
+  "p34_note": "Extracted from lab benchmark.json that matches the served rate_v1/manifest.json metrics_full_split.rmse. Not yet published via /snapshots or a fresh /model/summary performance table."
+}

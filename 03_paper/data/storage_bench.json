@@ -1,0 +1,19 @@
+{
+  "source": ["verify/snapshot_storage_bench_2026-09-04/RESULTS.md", "verify/snapshot_storage_flip_2026-09-04/RESULTS.md", "verify/deploy_v18_2026-09-04/RESULTS.md"],
+  "measured_at": "2026-09-04",
+  "connect_cold_ms": 259.1,
+  "storage_cold_ms": 331.5,
+  "storage_warm_ms": 133.8,
+  "wire_mb": 0.43,
+  "decoded_mb": 1.71,
+  "incremental_usd": 0,
+  "first_view_map_s_min": 1.46,
+  "first_view_map_s_max": 1.85,
+  "p35_status": "UNMET",
+  "fingerprint_at_bench": null,
+  "served_first_touch_ms": 4656,
+  "served_warm_ms": 26,
+  "served_first_touch_s": 4.656,
+  "served_final": true,
+  "served_source": "verify/deploy_v18_2026-09-04/RESULTS.md"
+}
