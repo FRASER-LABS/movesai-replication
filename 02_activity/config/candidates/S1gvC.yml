@@ -1,0 +1,11 @@
+# S1gvC (Strategy 1 capped, variant A): S1gv (S1 fit 2 vehicles) with at most 420 trees set during fitting
+label: S1gv at most 420 trees during fitting, learning rate 0.15 (S1 capped A, vehicles)
+hypothesis: "The full-sample S1gv fit early-stopped at 703 trees; a 420-tree ceiling during fitting (about 0.6 x) at the same learning rate brings compiled whole-country time toward 1.25 x live while keeping vehicles accuracy per vehicle type and the tract add-up."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15
+  max_trees: 420

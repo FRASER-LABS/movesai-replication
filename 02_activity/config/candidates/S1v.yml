@@ -1,0 +1,9 @@
+# S1v vehicles: P7's inputs (NEI rate source type x fuel per person, county-level) on density-band rows against county totals
+label: P7 inputs on density-band rows, county-total loss (S1 vehicles)
+hypothesis: "P7 vehicles trained on density-band rows with the county-total loss learns the vehicles-per-person curve at tract-like densities, so tract vehicles add up to the county without adjustment."
+target_kind: aggregate_bands
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15

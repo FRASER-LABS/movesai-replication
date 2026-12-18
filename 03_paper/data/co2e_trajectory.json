@@ -1,0 +1,134 @@
+{
+  "generated": "2026-12-15T20:05:45Z",
+  "fingerprint": "71f85c39bcde9faa",
+  "published_at": "2026-12-15T19:56:15Z",
+  "pollutant": "98",
+  "n_years": 19,
+  "years": [2000, 2005, 2010, 2015, 2020, 2022, 2023, 2025, 2026, 2027, 2028, 2029, 2030, 2035, 2040, 2045, 2050, 2055, 2060],
+  "missing_years": [],
+  "trajectory": [
+    {
+      "pollutant": "98",
+      "year": 2000,
+      "emissions": 1958067971.6462221,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2005,
+      "emissions": 2014186825.3966479,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2010,
+      "emissions": 1951649896.775764,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2015,
+      "emissions": 1877321427.942301,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2020,
+      "emissions": 1731870230.5929971,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2022,
+      "emissions": 1796478637.7969871,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2023,
+      "emissions": 1805176139.492595,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2025,
+      "emissions": 1722642379.470746,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2026,
+      "emissions": 1700367116.1794569,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2027,
+      "emissions": 1653050896.6435411,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2028,
+      "emissions": 1628071489.622546,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2029,
+      "emissions": 1525460208.8501899,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2030,
+      "emissions": 1495212604.469362,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2035,
+      "emissions": 1216105124.5760591,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2040,
+      "emissions": 1025123298.5059021,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2045,
+      "emissions": 897969019.19642997,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2050,
+      "emissions": 861350941.92141199,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2055,
+      "emissions": 867816249.326563,
+      "source": "GET /snapshots -> object national.emissions"
+    },
+    {
+      "pollutant": "98",
+      "year": 2060,
+      "emissions": 891108476.45802605,
+      "source": "GET /snapshots -> object national.emissions"
+    }
+  ],
+  "decline_2000_2060": {
+    "from_year": 2000,
+    "to_year": 2060,
+    "from_emissions": 1958067971.6462221,
+    "to_emissions": 891108476.45802605,
+    "pct_decline": 0.54490421714,
+    "status": "from_snapshot_objects"
+  },
+  "note": "Whole-country CO2e totals from published snapshot objects only. No linear stand-in. No country-tier POST /emissions/baseline. "
+}

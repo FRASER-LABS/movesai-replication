@@ -1,0 +1,5 @@
+# C1f: C1 (no NEI, density shape) with learning rate 0.15 -- fast stage 1 for P4f
+label: Rate, pop-weighted density, fast
+hypothesis: "C1 at a learning rate of 0.15 keeps C1's density shape with about a third of the trees, so the two-model P4 form can be fast enough."
+model:
+  learning_rate: 0.15

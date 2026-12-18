@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<!-- Self-contained: only the shared tokens, stylesheet and helpers. No CDN, no web fonts. -->
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* Authored width: must equal the manifest entry's `width`; the PNG is 3x this. */
+  #fig { width: 940px; }
+</style>
+</head>
+<body>
+<!-- Everything that prints lives inside #fig. render.mjs screenshots #fig alone. -->
+<div id="fig">
+  <div class="card">
+    <div style="display:flex;align-items:center;margin-bottom:12px">
+      <span class="panel-letter">A</span>
+      <span class="eyebrow" id="eyebrow">&nbsp;</span>
+    </div>
+    <div class="fig-title" id="title">__TITLE__</div>
+    <div id="plot"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div>
+<script>
+(function () {
+  /* Read numbers from window.FIGDATA (injected by render.mjs from the manifest
+     entry's `data` map). Helpers from figure.js: CLAIM(key), MACRO(key), S(key),
+     V(key), figMeta(name). Never type a statistic here; draw from the data.
+     Colours: only var(--...) tokens from tokens.css. */
+  var c = CLAIM('REPLACE_WITH_A_CLAIM_KEY');
+  if (!c) { console.error('claim not found in FIGDATA.stats; check the key'); }
+
+  // ... draw into #plot ...
+
+  window.FIG_READY = true;   // set AFTER the numbers have landed, never on DOM ready
+})();
+</script>
+</body>
+</html>

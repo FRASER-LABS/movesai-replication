@@ -1,0 +1,438 @@
+{
+  "generated": "2026-07-17T17:07:20Z",
+  "pollutant": "98",
+  "scale": "full",
+  "sample_rows": 23934464,
+  "split_fingerprint": "0b570c8c5e33eec1",
+  "references": {
+    "champion": {
+      "mae": 389.816233789718,
+      "mae_clipped": 386.6639532397637,
+      "rmse": 10644.539344776753,
+      "r2": 0.6181263901697629,
+      "n": 5983617,
+      "n_negative_preds": 159923,
+      "sum_calibration": {
+        "overall_ratio": 1.1033286155788256,
+        "sum_y": 6428336052.9,
+        "sum_yhat": 7092567117.721608,
+        "top5_cells_by_sum_y": [
+          {
+            "cell": "31|1",
+            "sum_y": 2332319921.8,
+            "sum_yhat": 2564712583.3606324,
+            "ratio": 1.0996401305792045,
+            "n_val": 123450
+          },
+          {
+            "cell": "21|1",
+            "sum_y": 1564499604.9,
+            "sum_yhat": 1786886952.256237,
+            "ratio": 1.1421459913826257,
+            "n_val": 61646
+          },
+          {
+            "cell": "62|2",
+            "sum_y": 829310797.3,
+            "sum_yhat": 755077521.6297599,
+            "ratio": 0.9104879908570798,
+            "n_val": 177670
+          },
+          {
+            "cell": "61|2",
+            "sum_y": 445508729.3,
+            "sum_yhat": 409484423.0890292,
+            "ratio": 0.9191389442187282,
+            "n_val": 177985
+          },
+          {
+            "cell": "32|1",
+            "sum_y": 366897562.5,
+            "sum_yhat": 455787327.70030063,
+            "ratio": 1.2422740685291433,
+            "n_val": 123199
+          }
+        ]
+      },
+      "excluded_fueltypes": [],
+      "source": "app/volume/params/98"
+    },
+    "null_v3_median": {
+      "mae": 246.39772362331723,
+      "mae_clipped": 246.39772362331723,
+      "rmse": 4608.505489480477,
+      "r2": 0.9284209184177127,
+      "n": 5983617,
+      "n_negative_preds": 0,
+      "sum_calibration": {
+        "overall_ratio": 0.9944698782462087,
+        "sum_y": 6428336052.9,
+        "sum_yhat": 6392786571.853176,
+        "top5_cells_by_sum_y": [
+          {
+            "cell": "31|1",
+            "sum_y": 2332319921.8,
+            "sum_yhat": 2316085884.2923675,
+            "ratio": 0.993039532288905,
+            "n_val": 123450
+          },
+          {
+            "cell": "21|1",
+            "sum_y": 1564499604.9,
+            "sum_yhat": 1553109831.0264692,
+            "ratio": 0.9927198614573899,
+            "n_val": 61646
+          },
+          {
+            "cell": "62|2",
+            "sum_y": 829310797.3,
+            "sum_yhat": 867738322.2037746,
+            "ratio": 1.0463366991348524,
+            "n_val": 177670
+          },
+          {
+            "cell": "61|2",
+            "sum_y": 445508729.3,
+            "sum_yhat": 460807514.4628635,
+            "ratio": 1.0343400345643092,
+            "n_val": 177985
+          },
+          {
+            "cell": "32|1",
+            "sum_y": 366897562.5,
+            "sum_yhat": 328083853.30988705,
+            "ratio": 0.894211046468555,
+            "n_val": 123199
+          }
+        ]
+      },
+      "reproduces_analysis": true
+    }
+  },
+  "variants": {
+    "RA-tweedie": {
+      "run_id": "2026-07-17-RA-tweedie-full-98",
+      "variant": "RA-tweedie",
+      "desc": "Part A tweedie(vp=1.1) on rate; Part B tweedie(vp=1.1) on y.",
+      "metrics": {
+        "mae": 43.68488289713952,
+        "mae_clipped": 43.68488289713952,
+        "rmse": 1079.9725842087948,
+        "r2": 0.99606910570874,
+        "n": 5983617,
+        "n_negative_preds": 0
+      },
+      "sum_calibration": {
+        "overall_ratio": 1.0095556790338007,
+        "sum_y": 6428336052.9,
+        "sum_yhat": 6489763168.942922,
+        "top5_cells_by_sum_y": [
+          {
+            "cell": "31|1",
+            "sum_y": 2332319921.8,
+            "sum_yhat": 2340560808.4480257,
+            "ratio": 1.0035333431623161,
+            "n_val": 123450
+          },
+          {
+            "cell": "21|1",
+            "sum_y": 1564499604.9,
+            "sum_yhat": 1605556907.1518795,
+            "ratio": 1.0262430889233134,
+            "n_val": 61646
+          },
+          {
+            "cell": "62|2",
+            "sum_y": 829310797.3,
+            "sum_yhat": 831267430.2748911,
+            "ratio": 1.0023593482458704,
+            "n_val": 177670
+          },
+          {
+            "cell": "61|2",
+            "sum_y": 445508729.3,
+            "sum_yhat": 449951394.07581884,
+            "ratio": 1.0099721161082507,
+            "n_val": 177985
+          },
+          {
+            "cell": "32|1",
+            "sum_y": 366897562.5,
+            "sum_yhat": 366001460.62539047,
+            "ratio": 0.9975576237996688,
+            "n_val": 123199
+          }
+        ]
+      },
+      "best_iterations": {
+        "partA": 500,
+        "partB": 500
+      },
+      "deltas_pct": {
+        "vs_champ_raw": -88.793,
+        "vs_champ_clipped": -88.702,
+        "vs_null_v3_median": -82.271
+      },
+      "b2": {
+        "sweep_class": "monotonic",
+        "violating_cells": 0,
+        "n_nonelectric_expected": 36,
+        "universe_complete": true
+      },
+      "b3": {
+        "train_s": 1243.53,
+        "pred_rows_s": 34196.3,
+        "model_mb": 107.1699
+      },
+      "verdict": "promising"
+    },
+    "RA-quantile": {
+      "run_id": "2026-07-17-RA-quantile-full-98",
+      "variant": "RA-quantile",
+      "desc": "Part A quantile(0.5) on rate; Part B quantile(0.5) on y (median regression, directly optimizes MAE). Part B monotone constraint dropped (LightGBM L1-objective limitation; B2-safe via Part A).",
+      "metrics": {
+        "mae": 54.34542286733386,
+        "mae_clipped": 54.34542286733386,
+        "rmse": 2234.7849486499676,
+        "r2": 0.9831679358024884,
+        "n": 5983617,
+        "n_negative_preds": 0
+      },
+      "sum_calibration": {
+        "overall_ratio": 0.9645028551664971,
+        "sum_y": 6428336052.9,
+        "sum_yhat": 6200148476.99178,
+        "top5_cells_by_sum_y": [
+          {
+            "cell": "31|1",
+            "sum_y": 2332319921.8,
+            "sum_yhat": 2245435231.8601365,
+            "ratio": 0.9627475248452154,
+            "n_val": 123450
+          },
+          {
+            "cell": "21|1",
+            "sum_y": 1564499604.9,
+            "sum_yhat": 1475006655.2234683,
+            "ratio": 0.9427977166652899,
+            "n_val": 61646
+          },
+          {
+            "cell": "62|2",
+            "sum_y": 829310797.3,
+            "sum_yhat": 817650934.2587855,
+            "ratio": 0.985940297558918,
+            "n_val": 177670
+          },
+          {
+            "cell": "61|2",
+            "sum_y": 445508729.3,
+            "sum_yhat": 433697898.239015,
+            "ratio": 0.9734891141649623,
+            "n_val": 177985
+          },
+          {
+            "cell": "32|1",
+            "sum_y": 366897562.5,
+            "sum_yhat": 354577790.21958035,
+            "ratio": 0.9664217658016748,
+            "n_val": 123199
+          }
+        ]
+      },
+      "best_iterations": {
+        "partA": 500,
+        "partB": 500
+      },
+      "deltas_pct": {
+        "vs_champ_raw": -86.059,
+        "vs_champ_clipped": -85.945,
+        "vs_null_v3_median": -77.944
+      },
+      "b2": {
+        "sweep_class": "monotonic",
+        "violating_cells": 0,
+        "n_nonelectric_expected": 36,
+        "universe_complete": true
+      },
+      "b3": {
+        "train_s": 683.43,
+        "pred_rows_s": 92872.8,
+        "model_mb": 62.1337
+      },
+      "verdict": "promising"
+    }
+  },
+  "runs_lines": [
+    {
+      "run_id": "2026-07-17-RA-tweedie-full-98",
+      "date": "2026-07-17",
+      "night": "2026-07-16",
+      "agent": "model-lab-manual",
+      "pollutant": "98",
+      "toggle": "RATE",
+      "family": "rate-structured-two-part",
+      "scale": "full",
+      "toggles": {
+        "partA_objective": "tweedie",
+        "partA_extra": {
+          "tweedie_variance_power": 1.1
+        },
+        "partB_objective": "tweedie",
+        "partB_extra": {
+          "tweedie_variance_power": 1.1
+        },
+        "partB_monotone_constraints": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "n_estimators": "500 (screen)",
+        "train_rows": "23934464->23934464 (FULL corpus)"
+      },
+      "sample_rows": 23934464,
+      "n_val": 5983617,
+      "split_fingerprint": "0b570c8c5e33eec1",
+      "b1": {
+        "mae": 43.68488289713952,
+        "mae_clipped": 43.68488289713952,
+        "rmse": 1079.9725842087948,
+        "r2": 0.99606910570874
+      },
+      "sum_calibration": {
+        "overall_ratio": 1.0095556790338007,
+        "champion_ratio": 1.1033286155788256,
+        "null_v3_median_ratio": 0.9944698782462087
+      },
+      "vs_champion": {
+        "champion_source": "app/volume/params/98",
+        "champion_mae_raw": 389.816233789718,
+        "champion_mae_clipped": 386.664,
+        "champion_rmse": 10644.539344776753,
+        "mae_delta_pct_raw": -88.793,
+        "mae_delta_pct_clipped": -88.702
+      },
+      "vs_null_v3_median": {
+        "null_mae": 246.39772362331723,
+        "mae_delta_pct": -82.271
+      },
+      "b2": {
+        "sweep_class": "monotonic",
+        "violating_cells": 0,
+        "n_nonelectric_expected": 36,
+        "universe_complete": true,
+        "champion_sweep_class": "broken",
+        "champion_violating_cells": 16
+      },
+      "b3": {
+        "train_s": 1243.53,
+        "pred_rows_s": 34196.3,
+        "model_mb": 107.1699
+      },
+      "gates": {
+        "A": "pass (MAE -88.79% vs champ raw, +5% FIRM)",
+        "B": "pass (0/36, monotonic)",
+        "C": "not_evaluated"
+      },
+      "beats_null_v3_median": true,
+      "n_negative_preds": {
+        "champion": 159923,
+        "candidate": 0
+      },
+      "verdict": "promising",
+      "promotion_recommended": false,
+      "run_dir": "lightGBM_demo/candidates/2026-07-17-RA-tweedie-full-98",
+      "verify": {
+        "gate_exit": null,
+        "isolated": true,
+        "numbers_check_out": true,
+        "note": "manual rate-family round-1 driver; artifacts computed in one run, writes confined to candidates/ + experiments/. gate_training.sh not run (manual round)."
+      }
+    },
+    {
+      "run_id": "2026-07-17-RA-quantile-full-98",
+      "date": "2026-07-17",
+      "night": "2026-07-16",
+      "agent": "model-lab-manual",
+      "pollutant": "98",
+      "toggle": "RATE",
+      "family": "rate-structured-two-part",
+      "scale": "full",
+      "toggles": {
+        "partA_objective": "quantile",
+        "partA_extra": {
+          "alpha": 0.5
+        },
+        "partB_objective": "quantile",
+        "partB_extra": {
+          "alpha": 0.5
+        },
+        "partB_monotone_constraints": null,
+        "n_estimators": "500 (screen)",
+        "train_rows": "23934464->23934464 (FULL corpus)"
+      },
+      "sample_rows": 23934464,
+      "n_val": 5983617,
+      "split_fingerprint": "0b570c8c5e33eec1",
+      "b1": {
+        "mae": 54.34542286733386,
+        "mae_clipped": 54.34542286733386,
+        "rmse": 2234.7849486499676,
+        "r2": 0.9831679358024884
+      },
+      "sum_calibration": {
+        "overall_ratio": 0.9645028551664971,
+        "champion_ratio": 1.1033286155788256,
+        "null_v3_median_ratio": 0.9944698782462087
+      },
+      "vs_champion": {
+        "champion_source": "app/volume/params/98",
+        "champion_mae_raw": 389.816233789718,
+        "champion_mae_clipped": 386.664,
+        "champion_rmse": 10644.539344776753,
+        "mae_delta_pct_raw": -86.059,
+        "mae_delta_pct_clipped": -85.945
+      },
+      "vs_null_v3_median": {
+        "null_mae": 246.39772362331723,
+        "mae_delta_pct": -77.944
+      },
+      "b2": {
+        "sweep_class": "monotonic",
+        "violating_cells": 0,
+        "n_nonelectric_expected": 36,
+        "universe_complete": true,
+        "champion_sweep_class": "broken",
+        "champion_violating_cells": 16
+      },
+      "b3": {
+        "train_s": 683.43,
+        "pred_rows_s": 92872.8,
+        "model_mb": 62.1337
+      },
+      "gates": {
+        "A": "pass (MAE -86.06% vs champ raw, +5% FIRM)",
+        "B": "pass (0/36, monotonic)",
+        "C": "not_evaluated"
+      },
+      "beats_null_v3_median": true,
+      "n_negative_preds": {
+        "champion": 159923,
+        "candidate": 0
+      },
+      "verdict": "promising",
+      "promotion_recommended": false,
+      "run_dir": "lightGBM_demo/candidates/2026-07-17-RA-quantile-full-98",
+      "verify": {
+        "gate_exit": null,
+        "isolated": true,
+        "numbers_check_out": true,
+        "note": "manual rate-family round-1 driver; artifacts computed in one run, writes confined to candidates/ + experiments/. gate_training.sh not run (manual round)."
+      }
+    }
+  ]
+}

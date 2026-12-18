@@ -1,0 +1,11 @@
+# S1gmT (speed levers L4 + L1): miles in one step -- S1 fit 2's band model with the county's NEI miles rate per person (source type x fuel) as an input, no second model; at most 100 trees, learning rate 0.3
+label: Miles in one step on density-band rows (geometric), NEI rate as input, at most 100 trees, learning rate 0.3 (S1 speed L4 + L1)
+hypothesis: "One band model with the NEI rate as an input replaces the miles stage 1 and the NEI correction, so a county request needs one pass over about 2 rows per county row instead of two passes; it keeps county accuracy per vehicle type (as P7 does for vehicles). Risk: P7's one-step miles flattened tract rates within a county."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.3
+  max_trees: 100

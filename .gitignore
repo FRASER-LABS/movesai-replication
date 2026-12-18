@@ -1,0 +1,19 @@
+# local scratch and secrets
+.env
+.env.*
+secret/
+*.log
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.venv/
+.DS_Store
+Thumbs.db
+# large data lives on Zenodo, fetched into data/raw/ by data/fetch_data.py
+data/raw/
+out/
+# recorded run logs are shipped
+!01_emissions/production_run/**/*.log
+!03_paper/run_2026-12-15/**

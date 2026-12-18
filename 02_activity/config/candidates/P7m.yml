@@ -1,0 +1,10 @@
+# P7m: P7 with the rate never rising with density (monotone constraint), for tract sums
+label: P7, rate non-increasing in density
+hypothesis: "A rate that can only fall as density rises (monotone constraint on log_density) gives a smoother density curve, so tracts spread around their county's density sum closer to the county, at little cost in county accuracy."
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15
+  monotone:
+    log_density: -1

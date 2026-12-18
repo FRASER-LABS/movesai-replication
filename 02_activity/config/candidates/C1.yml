@@ -1,0 +1,3 @@
+# C1: rate model, population-weighted density only
+label: Rate, pop-weighted density
+hypothesis: "A rate model on population-weighted density and place features alone, with no NEI input, is the reference design."

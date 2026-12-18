@@ -1,0 +1,11 @@
+# S1gvT (speed lever L1): S1gv (S1 fit 2 vehicles) with at most 75 trees, learning rate 0.3
+label: S1gv at most 75 trees, learning rate 0.3 (S1 speed L1, vehicles)
+hypothesis: "A 75-tree limit set during fitting (learning rate 0.3, early stopping capped at the limit) keeps S1 fit 2's vehicles accuracy per vehicle type, which cutting its 273 trees to 75 after fitting lost (RMSE 3,633 against 2,488)."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.3
+  max_trees: 75

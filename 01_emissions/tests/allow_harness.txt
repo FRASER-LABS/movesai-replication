@@ -1,0 +1,2 @@
+- _LGBM_DEMO = Path(__file__).resolve().parents[2]
++ _LGBM_DEMO = Path(__file__).resolve().parent

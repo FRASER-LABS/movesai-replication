@@ -1,0 +1,10 @@
+# P6n: one model -- per-person rate with the NEI rate (source type x fuel, no road) as a feature, class grain, fast
+# RULED OUT by Tim (2026-12-13): miles without road type rows "violates the goal of the system". Kept only to reproduce the recorded selection-sample runs.
+label: Rate + NEI rate (no road) feature, class grain, fast
+hypothesis: "One per-person model at class grain with the county's NEI rate matched by source type x fuel as a feature does the work of P4's two models in one."
+road_split: default
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15

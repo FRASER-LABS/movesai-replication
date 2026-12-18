@@ -1,0 +1,285 @@
+<!doctype html>
+<!--
+  Figure 1. What MOVESAI does (visual abstract; replaces the TikZ needs/goals/functions chart).
+  Plan: PLAN_PAPER_WRITING_PASS_2026-10-01.md section 5; contract card 2026-10-01-130, W1.1.
+  Impeccable pass 2, 2026-10-01 (Tim: "the 80/20 stuff ... isn't useful"; the log-axis race left
+  "a ton of white space"; panel g read as "a whole bunch of vocab words"). Rebuilt from the
+  clearer original top row: five cards a-e (question -> today's MOVES -> MOVESAI -> answer ->
+  uses), the speed contrast kept inside cards b and d, the 80/20 split dropped, and panel g
+  drawn as four connected threads (need -> aim -> built from) instead of chip lists.
+
+  EDIT MODE. Open this file in a browser with ?edit=1 appended to the URL
+  (for example fig_overview.html?edit=1). Every element marked data-edit becomes
+  contenteditable and shows a dashed outline, so wording can be tried in place.
+  Edits are not saved: copy the wording you like back into this file.
+  Render mode (no query string, as figures/render.mjs loads it) shows no outlines
+  and nothing is editable.
+
+  NUMBERS. Every number printed is read from FIGDATA.stats (paper_stats.json) via
+  S()/MACRO(); no numeral is typed. Elements with data-macro="Key" are filled with
+  S(Key). Derived values are computed in the script below and noted there.
+  -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What MOVESAI does</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* 1680 px authored width: type ladder scaled by 1680/940; floor 34 px. */
+  :root {
+    --f-floor: 34px;
+    --f-body:  36px;
+    --f-head:  42px;
+    --f-big:   64px;
+    --f-hero:  100px;   /* the one focal number: MOVESAI's county-year answer time */
+    --f-stat:  64px;
+    --gap: 40px;
+  }
+  #fig { width: 1680px; padding: 6px 4px 4px; background: var(--paper); }
+  .panel-letter { font-size: var(--f-floor); width: 1.45em; height: 1.45em; margin: 0 12px 0 0; flex: none; }
+  .muted { color: var(--ink-muted); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* ---- row 1: five cards joined by arrows ---- */
+  .flow { display: grid; align-items: stretch;
+          grid-template-columns: 0.92fr var(--gap) 1fr var(--gap) 1.08fr var(--gap) 1fr var(--gap) 1.1fr; }
+  .card { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 16px; }
+  .card .top { display: flex; align-items: center; }
+  .card .name { font-size: var(--f-floor); font-weight: 700; color: var(--ink-muted); white-space: nowrap; }
+  .head { font-size: var(--f-head); font-weight: 700; line-height: 1.12; letter-spacing: -0.012em; }
+  .quiet { background: var(--bg-elev-2); }
+  .heroc { background: var(--tint-yellow); }
+  .arrow { display: flex; align-items: center; justify-content: center; }
+  .icon { display: block; flex: none; }
+  .push { margin-top: auto; }
+
+  .mark { align-self: flex-start; background: var(--cat-yellow); border: var(--card-border) solid var(--line-ink);
+          border-radius: 12px; padding: 6px 16px 4px; font-size: var(--f-head); font-weight: 800; letter-spacing: 0.01em; }
+  .big { font-size: var(--f-big); font-weight: 800; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+  .big small { font-size: var(--f-head); font-weight: 700; margin-left: 6px; letter-spacing: 0; }
+  .big.hero { font-size: var(--f-hero); letter-spacing: -0.03em; }
+  .big.sub { font-size: 54px; }
+  .lab { font-size: var(--f-body); line-height: 1.15; margin-top: 6px; }
+  .lab.one { white-space: nowrap; font-size: var(--f-floor); }
+  .rule { border-top: 1px solid var(--line); padding-top: 14px; }
+
+  .uses { display: flex; flex-direction: column; gap: 18px; flex: 1; justify-content: space-around; }
+  .use { display: flex; align-items: center; gap: 16px; font-size: var(--f-body); font-weight: 600; line-height: 1.1; }
+  .use svg { flex: none; }
+
+  /* ---- row 2: coverage band ---- */
+  .band { margin-top: 22px; display: grid; grid-template-columns: auto 1fr 1.3fr 1fr; align-items: center;
+          border: var(--card-border) solid var(--line-ink); border-radius: var(--card-radius); }
+  .band .lead { padding: 0 0 0 22px; }
+  .stat { padding: 14px 28px 14px; display: flex; align-items: baseline; justify-content: center; gap: 16px; }
+  .stat + .stat { border-left: 1px solid var(--line); }
+  .stat .n { font-size: var(--f-stat); font-weight: 800; line-height: 1; letter-spacing: -0.025em; white-space: nowrap; }
+  .stat .l { font-size: var(--f-body); color: var(--ink-muted); line-height: 1.15; }
+
+  /* ---- row 3: four threads, need -> aim -> built from ---- */
+  .ngf { margin-top: 24px; display: grid; align-items: center; row-gap: 12px;
+         grid-template-columns: 62px 300px 64px 1fr 64px 1fr; }
+  .ngf h4 { font-size: var(--f-body); font-weight: 800; margin: 0 0 2px; line-height: 1.1; }
+  .node { font-size: var(--f-floor); font-weight: 600; line-height: 1.15; border-radius: 12px;
+          padding: 8px 18px 9px; white-space: nowrap; }
+  .need { background: var(--tint-orange); color: var(--pill-orange); }
+  .goal { background: var(--tint-purple); color: var(--pill-purple); }
+  .func { background: var(--tint-blue);   color: var(--pill-blue); justify-self: start; }
+  .h-need { color: var(--pill-orange); } .h-goal { color: var(--pill-purple); } .h-func { color: var(--pill-blue); }
+  .link { display: block; width: 64px; height: 20px; }
+
+  /* ---- edit mode (?edit=1 only) ---- */
+  body.editing [data-edit] { outline: 2px dashed var(--ink-muted); outline-offset: 3px; cursor: text; }
+  body.editing [data-edit]:focus { outline-color: var(--cat-orange); }
+</style>
+</head>
+<body>
+<div id="fig">
+
+  <div class="flow">
+    <!-- (a) the planner's question -->
+    <div class="card">
+      <div class="top"><span class="panel-letter">a</span><span class="name" data-edit>Question</span></div>
+      <svg class="icon" width="74" height="64" viewBox="0 0 88 76" aria-hidden="true">
+        <path d="M8 6 H80 a6 6 0 0 1 6 6 V48 a6 6 0 0 1 -6 6 H34 L18 70 V54 H8 a6 6 0 0 1 -6 -6 V12 a6 6 0 0 1 6 -6 Z"
+              fill="var(--paper)" stroke="var(--line-ink)" stroke-width="3" stroke-linejoin="round"/>
+        <text x="44" y="43" text-anchor="middle" font-size="40" font-weight="800" fill="var(--ink)">?</text>
+      </svg>
+      <div class="head" data-edit>My county&rsquo;s emissions?</div>
+      <div class="lab muted push" data-edit>And if we act?</div>
+    </div>
+    <div class="arrow"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M4 20 H32 M22 9 L33 20 L22 31" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+    <!-- (b) today's route: MOVES on a desktop, and how long it takes -->
+    <div class="card quiet">
+      <div class="top"><span class="panel-letter">b</span><span class="name" data-edit>Problem</span></div>
+      <svg class="icon" width="84" height="64" viewBox="0 0 112 84" aria-hidden="true">
+        <rect x="3" y="3" width="106" height="62" rx="7" fill="var(--paper)" stroke="var(--line-ink)" stroke-width="3"/>
+        <rect x="16" y="40" width="80" height="12" rx="6" fill="var(--paper)" stroke="var(--ink-muted)" stroke-width="2.5"/>
+        <rect x="16" y="40" width="22" height="12" rx="6" fill="var(--ink-muted)"/>
+        <circle cx="30" cy="22" r="9" fill="none" stroke="var(--ink-muted)" stroke-width="2.5"/>
+        <path d="M30 16 V22 L34 25" fill="none" stroke="var(--ink-muted)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M48 18 H94 M48 27 H80" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/>
+        <path d="M44 66 L40 80 H72 L68 66" fill="none" stroke="var(--line-ink)" stroke-width="3" stroke-linejoin="round"/>
+      </svg>
+      <div class="head" data-edit>MOVES on a desktop</div>
+      <div class="push">
+        <div class="big num"><span data-macro="StatMovesCountyMinLow">--</span>&ndash;<span data-macro="StatMovesCountyMinHigh">--</span><small>min</small></div>
+        <div class="lab one muted" data-edit>per county-year</div>
+      </div>
+    </div>
+    <div class="arrow"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M4 20 H32 M22 9 L33 20 L22 31" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+    <!-- (c) MOVESAI, and the MOVES results it learned from -->
+    <div class="card heroc">
+      <div class="top"><span class="panel-letter">c</span><span class="name" data-edit>Training</span></div>
+      <div class="mark" data-edit>MOVESAI</div>
+      <div class="lab" data-edit>learned from</div>
+      <div class="push">
+        <div class="big sub num"><span id="nRowsM">--</span><small data-edit>million</small></div>
+        <div class="lab" data-edit>MOVES results</div>
+      </div>
+    </div>
+    <div class="arrow"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M4 20 H32 M22 9 L33 20 L22 31" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+    <!-- (d) answer times: the figure's focal number -->
+    <div class="card">
+      <div class="top"><span class="panel-letter">d</span><span class="name" data-edit>Speed</span></div>
+      <div>
+        <div class="big hero num"><span data-macro="StatBenchCountyMs">--</span><small>ms</small></div>
+        <div class="lab one muted" data-edit>per county-year</div>
+      </div>
+      <div class="rule push">
+        <div class="big sub num"><span data-macro="StatBenchStateMs">--</span><small>ms</small></div>
+        <div class="lab one muted" data-edit>per state-year</div>
+      </div>
+    </div>
+    <div class="arrow"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M4 20 H32 M22 9 L33 20 L22 31" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+    <!-- (e) what you can do with it -->
+    <div class="card">
+      <div class="top"><span class="panel-letter">e</span><span class="name" data-edit>Planning uses</span></div>
+      <div class="uses">
+        <div class="use">
+          <svg width="72" height="72" viewBox="0 0 76 76" aria-hidden="true">
+            <rect x="2" y="2" width="72" height="72" rx="12" fill="var(--paper)" stroke="var(--line-ink)" stroke-width="2.5"/>
+            <rect x="16" y="44" width="12" height="20" fill="var(--cat-blue)"/>
+            <rect x="32" y="30" width="12" height="34" fill="var(--cat-blue)"/>
+            <rect x="48" y="16" width="12" height="48" fill="var(--cat-blue)"/>
+            <path d="M12 64 H64" stroke="var(--ink)" stroke-width="2.5"/>
+          </svg>
+          <span data-edit>Inventory</span>
+        </div>
+        <div class="use">
+          <svg width="72" height="72" viewBox="0 0 76 76" aria-hidden="true">
+            <rect x="2" y="2" width="72" height="72" rx="12" fill="var(--paper)" stroke="var(--line-ink)" stroke-width="2.5"/>
+            <path d="M12 26 C28 26 38 34 64 36" fill="none" stroke="var(--cat-blue)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M12 26 C28 30 40 46 64 54" fill="none" stroke="var(--cat-orange)" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+          </svg>
+          <span data-edit>Scenarios</span>
+        </div>
+        <div class="use">
+          <svg width="72" height="72" viewBox="0 0 76 76" aria-hidden="true">
+            <rect x="2" y="2" width="72" height="72" rx="12" fill="var(--paper)" stroke="var(--line-ink)" stroke-width="2.5"/>
+            <g stroke="var(--paper)" stroke-width="2">
+              <rect x="12" y="14" width="17" height="16" fill="var(--choro-3)"/>
+              <rect x="29" y="14" width="17" height="16" fill="var(--choro-4)"/>
+              <rect x="46" y="14" width="18" height="16" fill="var(--choro-6)"/>
+              <rect x="12" y="30" width="17" height="16" fill="var(--choro-2)"/>
+              <rect x="29" y="30" width="17" height="16" fill="var(--choro-6)"/>
+              <rect x="46" y="30" width="18" height="16" fill="var(--choro-7)"/>
+              <rect x="12" y="46" width="17" height="16" fill="var(--choro-4)"/>
+              <rect x="29" y="46" width="17" height="16" fill="var(--choro-7)"/>
+              <rect x="46" y="46" width="18" height="16" fill="var(--choro-8)"/>
+            </g>
+          </svg>
+          <span data-edit>County maps</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- (f) coverage band -->
+  <div class="band">
+    <div class="lead"><span class="panel-letter">f</span></div>
+    <div class="stat"><div class="n num" data-macro="StatNCounties">--</div><div class="l" data-edit>counties</div></div>
+    <div class="stat"><div class="n num" data-macro="StatNYears">--</div><div class="l"><span data-edit>years</span>&ensp;<span data-macro="StatYearMin">--</span>&ndash;<span data-macro="StatYearMax">--</span></div></div>
+    <div class="stat"><div class="n num" data-macro="StatNPollutants">--</div><div class="l" data-edit>pollutants</div></div>
+  </div>
+
+  <!-- (g) four threads: a planner's need -> what MOVESAI aims for -> what it is built from -->
+  <div class="ngf" id="ngf">
+    <span class="panel-letter">g</span>
+    <h4 class="h-need" data-edit>A planner needs</h4><span></span>
+    <h4 class="h-goal" data-edit>So MOVESAI aims for</h4><span></span>
+    <h4 class="h-func" data-edit>Built from</h4>
+  </div>
+
+</div>
+<script>
+(function () {
+  /* Fill every data-macro element from paper_stats.json. */
+  document.querySelectorAll('[data-macro]').forEach(function (e) {
+    e.textContent = S(e.getAttribute('data-macro'));
+  });
+  function num(key) {
+    var m = MACRO(key);
+    return m ? Number(String(m.formatted).replace(/[^0-9.]/g, '')) : NaN;
+  }
+
+  /* Derived: total MOVES results = held-out rows / held-out share.
+     StatValN (held-out rows) and MvsValHoldoutPct come from paper_stats.json. */
+  var total = num('StatValN') / (num('MvsValHoldoutPct') / 100);
+  document.getElementById('nRowsM').textContent =
+    isFinite(total) ? (total / 1e6).toFixed(1) : '--';
+
+  /* Needs -> aims -> built from: the former TikZ chart (N1-N4, G1-G5, F1-F5), drawn as one
+     thread per need so each row reads as one claim. Pairings follow the TikZ arrows:
+       N1 -> G1+G2 (any county, close to MOVES) <- F1 (model behind a web service)
+       N2 -> G3 (what-ifs keep the right sign)  <- F5 (saved county results, fast repeats)
+       N3 -> G4 (public tool, living paper)     <- F4 (one number in paper and app)
+       N4 -> G5 (under the monthly target)      <- F1 (a model, not live MOVES runs)
+     Dropped as repeats of panel e or detail for the main text: F2 (Calculator, Timeseries,
+     Map) and F3 (guest or signed-in use). TikZ F6 (nightly retraining) stays dropped: serving
+     models are not retrained in place (mvk docs/HANDOFF_NIGHTSHIFT.md). The $ figure is an
+     author-set target (StatBenchPriceTarget), read from FIGDATA. */
+  var THREADS = [
+    ['No install',      'Any county, close to MOVES',       'Model behind a web app'],
+    ['Fast what-ifs',   'What-ifs keep the right sign',     'Saved county results'],
+    ['Citable numbers', 'Public tool, living paper', '95% interval on every number'],
+    ['Cheap to run',    'Under $' + S('StatBenchPriceTarget') + ' a month', 'Model, not MOVES runs']
+  ];
+  var grid = document.getElementById('ngf');
+  function link() {
+    var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('class', 'link'); s.setAttribute('viewBox', '0 0 64 20'); s.setAttribute('aria-hidden', 'true');
+    s.innerHTML = '<path d="M2 10 H56 M48 3 L57 10 L48 17" fill="none" stroke="var(--ink-muted)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>';
+    return s;
+  }
+  function node(cls, text) {
+    var d = document.createElement('div');
+    d.className = 'node ' + cls; d.textContent = text; d.setAttribute('data-edit', '');
+    return d;
+  }
+  THREADS.forEach(function (t) {
+    grid.appendChild(document.createElement('span'));
+    grid.appendChild(node('need', t[0])); grid.appendChild(link());
+    grid.appendChild(node('goal', t[1])); grid.appendChild(link());
+    grid.appendChild(node('func', t[2]));
+  });
+
+  /* Edit mode: only with ?edit=1. Render mode leaves the page untouched. */
+  if (/[?&]edit=1(&|$)/.test(location.search)) {
+    document.body.classList.add('editing');
+    document.querySelectorAll('[data-edit]').forEach(function (e) {
+      e.setAttribute('contenteditable', 'true'); e.setAttribute('spellcheck', 'false');
+    });
+  }
+
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "pollutant": "110",
+  "served_trees": 50,
+  "strategy": "RT-W",
+  "variant": "RT-W-110-50t",
+  "source_file": "lightGBM_demo/experiments/runs/confirm-110-vmtweight-2026-09-03/benchmark.json",
+  "source_trail": "arms/ARM-U/detail/recommended",
+  "fingerprint_partA_sha256": "28d2967bb52886c8e2cedfdf4ad149d493056885a004f272dfff94b431db69af",
+  "split_fingerprint": "0b570c8c5e33eec1",
+  "n": 5983617,
+  "rmse": 0.05999581919008204,
+  "mae": 0.0065594182001229295,
+  "r2": 0.9964977038239835,
+  "rmse_rate": null,
+  "mae_pct_of_mean": 10.30672678037997,
+  "sum_calibration_ratio": 0.9943160806911834,
+  "overall_rmse_matched_manifest": true,
+  "manifest_rmse": 0.05999581919008204,
+  "three_way_exists": false,
+  "p34_note": "Extracted from lab benchmark.json that matches the served rate_v1/manifest.json metrics_full_split.rmse. Not yet published via /snapshots or a fresh /model/summary performance table."
+}

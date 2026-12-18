@@ -1,0 +1,20 @@
+pollutant,year,emissions,source
+98,2000,1958067971.646222,GET /snapshots -> object national.emissions
+98,2005,2014186825.396648,GET /snapshots -> object national.emissions
+98,2010,1951649896.775764,GET /snapshots -> object national.emissions
+98,2015,1877321427.942301,GET /snapshots -> object national.emissions
+98,2020,1731870230.592997,GET /snapshots -> object national.emissions
+98,2022,1796478637.796987,GET /snapshots -> object national.emissions
+98,2023,1805176139.492595,GET /snapshots -> object national.emissions
+98,2025,1722642379.470746,GET /snapshots -> object national.emissions
+98,2026,1700367116.179457,GET /snapshots -> object national.emissions
+98,2027,1653050896.643541,GET /snapshots -> object national.emissions
+98,2028,1628071489.622546,GET /snapshots -> object national.emissions
+98,2029,1525460208.85019,GET /snapshots -> object national.emissions
+98,2030,1495212604.469362,GET /snapshots -> object national.emissions
+98,2035,1216105124.576059,GET /snapshots -> object national.emissions
+98,2040,1025123298.505902,GET /snapshots -> object national.emissions
+98,2045,897969019.19643,GET /snapshots -> object national.emissions
+98,2050,861350941.921412,GET /snapshots -> object national.emissions
+98,2055,867816249.326563,GET /snapshots -> object national.emissions
+98,2060,891108476.458026,GET /snapshots -> object national.emissions

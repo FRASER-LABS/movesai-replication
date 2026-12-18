@@ -1,0 +1,7 @@
+# P2: predict the ratio of the activity to the NEI figure, scaled by population
+label: Ratio to NEI
+hypothesis: "Predicting each cell as the NEI rate times a learned ratio, with the P1 model scoring cells that have no NEI figure, keeps the county's own NEI record as the anchor."
+target_kind: ratio_to_nei
+fallback_candidate: P1
+weight:
+  kind: exposure

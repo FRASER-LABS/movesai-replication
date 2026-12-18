@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>National on-road CO2e trajectory</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  #fig { width: 940px; }
+  .head { margin-bottom: 8px; display: flex; align-items: center; }
+  .eyebrow sub { font-size: 0.7em; }
+  .eyebrow .lc { text-transform: none; }
+  svg text { font-size: 21px; }
+  svg text.tick { fill: var(--ink-muted); }
+  svg text.lab-v { font-weight: 700; }
+  svg text.lab-i { fill: var(--ink-muted); }
+  svg text.halo { stroke: var(--paper); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+</style>
+</head>
+<body>
+<div id="fig">
+  <div class="head">
+    <span class="panel-letter">a</span><span class="eyebrow">On-road CO<sub>2</sub><span class="lc">e</span>, sum of county estimates, million US tons</span>
+  </div>
+  <div id="plot"></div>
+</div>
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  var M = 1e6;                                   // tons -> million US tons
+  var pts = FIGDATA.traj.trajectory.map(function (r) { return { year: r.year, v: r.emissions / M }; })
+              .sort(function (a, b) { return a.year - b.year; });
+  // In-between years are shown only from 2026 on. 2022 and 2023 are published for a national
+  // check and are not part of this figure (filtered here, the data file is untouched).
+  pts = pts.filter(function (p) { return p.year % 5 === 0 || p.year >= 2026; });
+  var iv = {};
+  FIGDATA.iv.claims.forEach(function (c) {
+    if (c.kind === 'total' && /^national_co2e_\d{4}$/.test(c.id)) {
+      iv[c.year] = { lo: c.ci_lo_tons / M, hi: c.ci_hi_tons / M };
+    }
+  });
+  pts.forEach(function (p) { if (iv[p.year]) { p.lo = iv[p.year].lo; p.hi = iv[p.year].hi; } });
+  var noInterval = pts.filter(function (p) { return p.lo == null; }).map(function (p) { return p.year; });
+
+  var W = 936, H = 470, L = 80, R = 34, T = 16, B = 52;
+  var y0 = pts[0].year, y1 = pts[pts.length - 1].year;
+  var vmax = Math.max.apply(null, pts.map(function (p) { return p.hi != null ? p.hi : p.v; }));
+  var step = 200, ymax = Math.ceil(vmax / step) * step;   // axis ticks start at zero
+  function X(yr) { return L + (yr - y0) / (y1 - y0) * (W - L - R); }
+  function Y(v)  { return T + (1 - v / ymax) * (H - T - B); }
+
+  var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H }, document.getElementById('plot'));
+
+  // horizontal grid and y ticks
+  for (var t = 0; t <= ymax; t += step) {
+    el('line', { x1: L, x2: W - R, y1: Y(t), y2: Y(t), class: t === 0 ? 'axis-rule' : 'gridline',
+                 'stroke-width': t === 0 ? 1.5 : 1 }, svg);
+    var tx = el('text', { x: L - 10, y: Y(t) + 7, 'text-anchor': 'end', class: 'tick' }, svg);
+    tx.textContent = t.toLocaleString('en-US');
+  }
+  // x ticks: labelled every 10 years, minor mark every 5 (years from the data)
+  pts.forEach(function (p) {
+    if (p.year % 5 === 0) {
+      el('line', { x1: X(p.year), x2: X(p.year), y1: Y(0), y2: Y(0) + (p.year % 10 === 0 ? 8 : 5), stroke: 'var(--ink-muted)', 'stroke-width': 1.5 }, svg);
+    }
+    if (p.year % 10 === 0) {
+      var xt = el('text', { x: X(p.year), y: Y(0) + 34, 'text-anchor': 'middle', class: 'tick' }, svg);
+      xt.textContent = p.year;
+    }
+  });
+
+  // 95% interval band (drawn to scale, even where narrower than the line); only years with an interval
+  var withIv = pts.filter(function (p) { return p.lo != null; });
+  // Drawn one run at a time: a run is consecutive points of the series that all have an interval,
+  // so the band never bridges a stretch of in-between years (that read as a second line).
+  var runs = [], cur = [];
+  pts.forEach(function (p) {
+    if (p.lo != null) cur.push(p); else { if (cur.length) runs.push(cur); cur = []; }
+  });
+  if (cur.length) runs.push(cur);
+  runs.forEach(function (run) {
+    if (run.length < 2) return;
+    var d = run.map(function (p, i) { return (i ? 'L' : 'M') + X(p.year) + ' ' + Y(p.hi); }).join(' ') + ' ' +
+            run.slice().reverse().map(function (p) { return 'L' + X(p.year) + ' ' + Y(p.lo); }).join(' ') + ' Z';
+    el('path', { d: d, fill: 'var(--c-co2e)', stroke: 'none', 'fill-opacity': 1 }, svg);
+  });
+
+  var first = pts[0], last = pts[pts.length - 1];
+  var share = last.v / first.v;                   // share of the first-year level left in the last year
+
+  // reference: the first-year level carried across, and a bracket at the last year down to its value
+  el('line', { x1: X(y0), x2: X(y1), y1: Y(first.v), y2: Y(first.v), stroke: 'var(--ink-muted)',
+               'stroke-width': 1.5, 'stroke-dasharray': '2 6', 'stroke-linecap': 'round' }, svg);
+  var bx = X(y1) + 14;
+  el('path', { d: 'M' + (bx - 6) + ' ' + Y(first.v) + ' H' + bx + ' V' + Y(last.v) + ' H' + (bx - 6),
+               fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 }, svg);
+  var ym = (Y(first.v) + Y(last.v)) / 2;
+  var sh = el('text', { x: bx - 14, y: ym - 16, 'text-anchor': 'end', class: 'lab-v halo' }, svg);
+  sh.textContent = Math.round(share * 100) + '% of the ' + y0 + ' level';
+  var sh2 = el('text', { x: bx - 14, y: ym + 11, 'text-anchor': 'end', class: 'lab-i halo' }, svg);
+  sh2.textContent = 'left in ' + y1;
+
+  // line and points; years without a 95% interval (the annual years between 5-year points) are hollow
+  el('polyline', { points: pts.map(function (p) { return X(p.year) + ',' + Y(p.v); }).join(' '),
+                   fill: 'none', stroke: 'var(--c-co2e)', class: 'mark-line' }, svg);
+  // 95% interval whiskers with caps, drawn to scale at every point that has one (here thinner
+  // than the dot, so only the caps show either side of it; the inset below shows one zoomed in)
+  function whisker(x, yLo, yHi, cap) {
+    el('line', { x1: x, x2: x, y1: yLo, y2: yHi, stroke: 'var(--ink)', 'stroke-width': 1.5 }, svg);
+    [yLo, yHi].forEach(function (yy) {
+      el('line', { x1: x - cap, x2: x + cap, y1: yy, y2: yy, stroke: 'var(--ink)', 'stroke-width': 1.5 }, svg);
+    });
+  }
+  withIv.forEach(function (p) { whisker(X(p.year), Y(p.lo), Y(p.hi), 9); });
+  pts.forEach(function (p) {
+    if (p.lo != null) el('circle', { cx: X(p.year), cy: Y(p.v), r: 5.5, fill: 'var(--c-co2e)', class: 'mark-ring' }, svg);
+    else el('circle', { cx: X(p.year), cy: Y(p.v), r: 4, fill: 'var(--paper)', stroke: 'var(--c-co2e)', 'stroke-width': 2 }, svg);
+  });
+
+  // middle label: the last 5-year point before the run of annual years (read from the data, not typed)
+  var midYear = null;
+  for (var i = 0; i + 1 < pts.length; i++) { if (pts[i + 1].year - pts[i].year === 1) { midYear = pts[i].year; break; } }
+
+  // compact direct labels "estimate ± half-width" (computed from the 95% interval) on every
+  // decade point; the 5-year point before the annual run gets the zoomed inset instead.
+  function f1(v) { return v.toFixed(1); }
+  function pm(p) {
+    var up = f1(p.hi - p.v), dn = f1(p.v - p.lo);
+    return f1(p.v) + (up === dn ? ' ± ' + up : ' +' + up + '/−' + dn);
+  }
+  var labels = [];
+  // Label placement follows the data: try candidate positions around each point and take the first
+  // whose box clears the line, every point, the dashed reference line, the bracket text and earlier labels.
+  var lineXY = [];
+  for (var si = 0; si + 1 < pts.length; si++) {
+    var ax = X(pts[si].year), ay = Y(pts[si].v), bx2 = X(pts[si + 1].year), by2 = Y(pts[si + 1].v);
+    for (var tt = 0; tt <= 1; tt += 0.01) lineXY.push([ax + (bx2 - ax) * tt, ay + (by2 - ay) * tt]);
+  }
+  var placed = [];
+  function bb(node) { var b = node.getBBox(); return { x0: b.x - 4, x1: b.x + b.width + 4, y0: b.y - 2, y1: b.y + b.height + 2 }; }
+  placed.push(bb(sh), bb(sh2));
+  var refY = Y(first.v);
+  function rectDist(b, px, py) {
+    var dx = Math.max(b.x0 - px, 0, px - b.x1), dy = Math.max(b.y0 - py, 0, py - b.y1);
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+  // a label must be nearer to its own point than to any other plotted point
+  function ownNearest(b, own) {
+    var dOwn = rectDist(b, X(own.year), Y(own.v));
+    return pts.every(function (q) { return q === own || rectDist(b, X(q.year), Y(q.v)) > dOwn; });
+  }
+  // directly under the point and starting at it (the label's start corner is the nearest thing to it)
+  function ownNearestAnchor(b, own) {
+    var ax = b.x0 + 4, ay = b.y0 + 2, d = function (q) { return Math.hypot(ax - X(q.year), ay - Y(q.v)); };
+    return pts.every(function (q) { return q === own || d(q) > d(own) * 1.5; });
+  }
+  function clear(b, own, anchorRule) {
+    if (!(anchorRule ? ownNearestAnchor(b, own) : ownNearest(b, own))) return false;
+    if (b.x0 < L - 6 || b.x1 > W) return false;
+    if (b.y0 < refY + 5 && b.y1 > refY - 5) return false;                       // dashed reference line
+    var ox = X(own.year), oy = Y(own.v);
+    for (var q = 0; q < lineXY.length; q++) {
+      if (Math.abs(lineXY[q][0] - ox) < 9 && Math.abs(lineXY[q][1] - oy) < 9) continue;   // the label's own point
+      if (lineXY[q][0] > b.x0 - 6 && lineXY[q][0] < b.x1 + 6 && lineXY[q][1] > b.y0 - 6 && lineXY[q][1] < b.y1 + 6) return false;
+    }
+    for (var r = 0; r < placed.length; r++) {
+      var o = placed[r];
+      if (b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0) return false;
+    }
+    return true;
+  }
+  pts.forEach(function (p) {
+    if (p.lo == null || p.year % 10 !== 0) return;
+    var x = X(p.year), y = Y(p.v), isLast = p.year === y1;
+    var cands = [[8, -14, 'start'], [8, -26, 'start'], [8, 28, 'start'], [-8, 28, 'end'], [8, 34, 'start'], [2, 36, 'start', true], [-8, 34, 'end'], [-8, -14, 'end'],
+                 [8, -40, 'start'], [-8, 50, 'end'], [8, 50, 'start']];
+    if (isLast) cands = [[0, 36, 'end'], [0, -22, 'end']].concat(cands);
+    var t = el('text', { x: x, y: y, 'text-anchor': 'start', class: 'lab-v halo' }, svg);
+    t.textContent = pm(p);
+    var chosen = cands[0];
+    for (var ci = 0; ci < cands.length; ci++) {
+      t.setAttribute('x', x + cands[ci][0]); t.setAttribute('y', y + cands[ci][1]);
+      t.setAttribute('text-anchor', cands[ci][2]);
+      if (clear(bb(t), p, cands[ci][3])) { chosen = cands[ci]; break; }
+    }
+    t.setAttribute('x', x + chosen[0]); t.setAttribute('y', y + chosen[1]); t.setAttribute('text-anchor', chosen[2]);
+    placed.push(bb(t));
+    labels.push({ year: p.year, text: pm(p), v: f1(p.v), lo: f1(p.lo), hi: f1(p.hi) });
+  });
+
+  // magnifier: the 2025-type point (last 5-year point before the annual run) at a scale where its
+  // interval is visible, on its own axis, joined to the main point by a thin leader
+  var zp = pts.filter(function (q) { return q.year === midYear && q.lo != null; })[0];
+  if (zp) {
+    var zx = X(zp.year), zy = Y(zp.v);
+    var ix = zx - 180, iw = 220, ih = 132, iy = Y(0) - 40 - 16 - 12 - ih;   // sits just above the key, in the empty lower plot
+    el('line', { x1: zx, x2: zx, y1: zy + 9, y2: iy, stroke: 'var(--ink-muted)', 'stroke-width': 1.5 }, svg);
+    el('rect', { x: ix, y: iy, width: iw, height: ih, fill: 'var(--paper)', stroke: 'var(--ink-muted)', 'stroke-width': 1.5 }, svg);
+    var span = zp.hi - zp.lo, zlo = zp.lo - span * 0.3, zhi = zp.hi + span * 0.3;
+    var pT = iy + 46, pB = iy + ih - 14, pL = ix + 76, pR = ix + iw - 12;
+    function ZY(v) { return pB - (v - zlo) / (zhi - zlo) * (pB - pT); }
+    var hd = el('text', { x: ix + 12, y: iy + 28, class: 'lab-v' }, svg);
+    hd.textContent = zp.year + ': ' + pm(zp);
+    el('rect', { x: pL, y: ZY(zp.hi), width: pR - pL, height: ZY(zp.lo) - ZY(zp.hi), fill: 'var(--tint-blue)' }, svg);
+    [zp.lo, zp.hi].forEach(function (v) {
+      var tk = el('text', { x: pL - 8, y: ZY(v) + 6, 'text-anchor': 'end', class: 'tick', 'font-size': 19 }, svg);
+      tk.textContent = f1(v);
+    });
+    var cx = (pL + pR) / 2;
+    whisker(cx, ZY(zp.lo), ZY(zp.hi), 10);
+    el('circle', { cx: cx, cy: ZY(zp.v), r: 5.5, fill: 'var(--c-co2e)', class: 'mark-ring' }, svg);
+    labels.push({ year: zp.year, text: pm(zp), inset: [f1(zlo), f1(zhi)] });
+  }
+
+  // key, in the white space just above the zero line. In-between years are separate model
+  // runs with other settings, so steps around them can be uneven; the key names that, no smoothing.
+  var k1 = Y(0) - 40, k2 = Y(0) - 12;   // pixels above the zero line, independent of the axis scale
+  el('line', { x1: L + 22, x2: L + 22, y1: k1 - 16, y2: k1 + 2, stroke: 'var(--ink)', 'stroke-width': 1.5 }, svg);
+  [k1 - 16, k1 + 2].forEach(function (yy) {
+    el('line', { x1: L + 15, x2: L + 29, y1: yy, y2: yy, stroke: 'var(--ink)', 'stroke-width': 1.5 }, svg);
+  });
+  el('text', { x: L + 40, y: k1, class: 'lab-i' }, svg).textContent = 'Bars and ±: 95% interval';
+  if (noInterval.length) {
+    el('circle', { cx: L + 22, cy: k2 - 7, r: 4, fill: 'var(--paper)', stroke: 'var(--c-co2e)', 'stroke-width': 2 }, svg);
+    el('text', { x: L + 40, y: k2, class: 'lab-i' }, svg).textContent = 'In-between years: no interval reported';
+  }
+
+  window.FIGOUT = { plotted: pts, labels: labels, noInterval: noInterval, shareLeft: share, midYear: midYear };
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+file,bytes,sha256,rows,columns,where
+data1_v3.parquet,2393436040,31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844,29918081,24,zenodo
+activity_corpus.parquet,115213943,d920c7836444160cb0f744e22dc1ee478b516fb16d7fe0e366ffbb96791630dc,29918106,8,zenodo
+split_v3_seed42.parquet,pending,pending,29918081,3,zenodo
+corpus_v3_sample.parquet,pending,pending,,24,zenodo
+gate_s.json,pending,pending,,,zenodo
+emissions_partB_full.zip,pending,pending,,,zenodo
+activity_splits.zip,pending,pending,,,zenodo

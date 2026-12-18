@@ -1,0 +1,14 @@
+{
+  "name": "movesai-paper-figures",
+  "private": true,
+  "type": "module",
+  "description": "HTML paper figures rendered to PNG at 3x (Playwright).",
+  "scripts": {
+    "render": "node render.mjs",
+    "smoke": "node render.mjs smoke",
+    "palette": "node tools/validate_palette.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  }
+}

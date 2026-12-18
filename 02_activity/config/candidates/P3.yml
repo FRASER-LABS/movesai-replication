@@ -1,0 +1,13 @@
+# P3: C1's within-county shape times a county-constant NEI correction
+label: C1 shape x NEI correction
+hypothesis: "A small second model that corrects C1 by how far the county's NEI figure sits from C1's own total keeps C1's spread inside the county and pulls its level toward the NEI."
+target_kind: nei_correction
+stage1_candidate: C1
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500

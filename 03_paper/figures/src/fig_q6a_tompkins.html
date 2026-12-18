@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Figure 6a Tompkins County inventory</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* Figure 6 house style: identical block in fig_q6a, fig_q6b, fig_q6c */
+  #fig { width: 940px; }
+  .head { display: flex; align-items: center; height: 34px; margin-bottom: 10px; }
+  .head .eyebrow sub { font-size: 1em; vertical-align: -0.22em; line-height: 0; }
+  .head .eyebrow .lc { text-transform: none; }
+  .note { font-size: var(--fs-note); color: var(--ink-muted); line-height: 1.4; margin-top: 6px; }
+  /* the total sits over a gridline: a paper halo keeps it clean */
+  svg text.halo { paint-order: stroke; stroke: var(--paper); stroke-width: 6px; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<div id="fig">
+  <div class="head">
+    <span class="panel-letter">a</span>
+    <span class="eyebrow" id="eyebrow">&nbsp;</span>
+  </div>
+  <div id="chart"></div>
+</div>
+<script>
+(function () {
+  /* Display names and HPMS colour classes for MOVES source types. These are
+     labels, not data; every number comes from FIGDATA.iv (paper_intervals.json). */
+  var TYPES = {
+    '11': { name: 'Motorcycle',                   cls: 'motorcycle' },
+    '21': { name: 'Passenger Car',                cls: 'car' },
+    '31': { name: 'Passenger Truck',              cls: 'lighttruck' },
+    '32': { name: 'Light Commercial Truck',       cls: 'lighttruck' },
+    '41': { name: 'Intercity Bus',                cls: 'bus' },
+    '42': { name: 'Transit Bus',                  cls: 'bus' },
+    '43': { name: 'School Bus',                   cls: 'bus' },
+    '51': { name: 'Refuse Truck',                 cls: 'heavy' },
+    '52': { name: 'Single Unit Short-haul Truck', cls: 'heavy' },
+    '53': { name: 'Single Unit Long-haul Truck',  cls: 'heavy' },
+    '54': { name: 'Motor Home',                   cls: 'heavy' },
+    '61': { name: 'Combination Short-haul Truck', cls: 'heavy' },
+    '62': { name: 'Combination Long-haul Truck',  cls: 'heavy' }
+  };
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, parent, text) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  /* every mass in this panel is printed in thousand US tons to 1 decimal,
+     matching the axis (and Figure 6c's CO2e rule) */
+  var DIV = 1000, DP = 1;
+  function fmt(v) { return (v / DIV).toLocaleString('en-US', { minimumFractionDigits: DP, maximumFractionDigits: DP }); }
+  function fmtTick(v) { return (v / DIV).toLocaleString('en-US', { maximumFractionDigits: 0 }); }
+  function sub(parent, base, s, x, y, attrs) { /* text with a real subscript */
+    var t = el('text', Object.assign({ x: x, y: y }, attrs || {}), parent);
+    t.appendChild(document.createTextNode(base));
+    var ts = el('tspan', { 'font-size': 19, dy: 5 }, t, s);
+    var te = el('tspan', { dy: -5 }, t, 'e');
+    return t;
+  }
+
+  var claims = (window.FIGDATA.iv && window.FIGDATA.iv.claims) || [];
+  var rows = claims.filter(function (c) { return /^tompkins_src_98_/.test(c.id); })
+    .map(function (c) {
+      var t = TYPES[c.sourcetype] || { name: 'Type ' + c.sourcetype, cls: 'heavy' };
+      return { code: c.sourcetype, name: t.name, cls: t.cls, v: c.estimate_tons, lo: c.ci_lo_tons, hi: c.ci_hi_tons };
+    })
+    .sort(function (a, b) { return b.v - a.v; });
+  var tot = claims.filter(function (c) { return c.id === 'tompkins_total_98'; })[0];
+  var year = tot ? tot.year : '';
+
+  /* shares: denominator is the sum of the vehicle-type estimates */
+  var sum = rows.reduce(function (s, r) { return s + r.v; }, 0);
+  rows.forEach(function (r) { r.share = 100 * r.v / sum; });
+  var shareSum = rows.reduce(function (s, r) { return s + r.share; }, 0);
+  var check = 'SHARECHECK n=' + rows.length + ' sum_of_shares=' + shareSum.toFixed(6) +
+    ' sum_of_types=' + sum.toFixed(4) + ' total_claim=' + (tot ? tot.estimate_tons.toFixed(4) : 'NA') +
+    ' shares=' + rows.map(function (r) { return r.code + ':' + r.share.toFixed(2); }).join(',');
+  console.log(check);
+  window.SHARECHECK = check;
+  if (Math.abs(shareSum - 100) > 1e-6) throw new Error('shares do not sum to 100: ' + shareSum);
+  document.getElementById('fig').setAttribute('data-sharecheck', check);
+
+  document.getElementById('eyebrow').innerHTML = 'Tompkins County, NY · ' + year +
+    ' · CO<sub>2</sub><span class="lc">e</span> by vehicle type';
+
+  /* geometry */
+  var W = 940, ROW = 36, TOP = 4, X0 = 290, LBL = 20, PAD = 12, RIGHT = 16;
+  var H = TOP + rows.length * ROW + 64;
+  var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H });
+  document.getElementById('chart').appendChild(svg); /* attached early so getBBox measures */
+  var maxV = Math.max.apply(null, rows.map(function (r) { return r.hi; }));
+  /* nice tick step */
+  var rough = maxV / 4, pow = Math.pow(10, Math.floor(Math.log10(rough)));
+  var step = [1, 2, 2.5, 5, 10].map(function (m) { return m * pow; }).filter(function (s) { return s >= rough; })[0];
+  /* x domain ends at the top interval, not the next round tick, and the plot
+     width is solved so the longest bar's label ends at the right margin */
+  var axMax = maxV;
+  var top = rows[0];
+  var probe = el('text', { x: 0, y: -100, 'font-size': LBL }, svg);
+  el('tspan', {}, probe, fmt(top.v));
+  el('tspan', { 'font-weight': 700, dx: 12 }, probe, top.share.toFixed(1) + '% of total');
+  var topLblW = probe.getBBox().width; svg.removeChild(probe);
+  var PLOT = Math.floor((W - RIGHT - PAD - topLblW - X0) * axMax / top.hi);
+  var x = function (v) { return X0 + (v / axMax) * PLOT; };
+  var yB = TOP + rows.length * ROW;
+
+  for (var t = 0; t <= axMax + 1e-9; t += step) {
+    el('line', { x1: x(t), x2: x(t), y1: TOP, y2: yB, class: 'gridline' }, svg);
+    el('text', { x: x(t), y: yB + 26, 'text-anchor': 'middle', 'font-size': 19, fill: 'var(--ink-muted)' }, svg, fmtTick(t));
+  }
+  el('text', { x: X0 + PLOT / 2, y: yB + 54, 'text-anchor': 'middle', 'font-size': 20, fill: 'var(--ink)' }, svg, 'thousand US tons CO');
+  /* fix axis title subscript: rebuild last text with tspans */
+  var axT = svg.lastChild; axT.textContent = 'thousand US tons CO';
+  el('tspan', { 'font-size': 19, dy: 5 }, axT, '2');
+  el('tspan', { dy: -5 }, axT, 'e');
+  /* zero line: 1px ink */
+  el('line', { x1: X0, x2: X0, y1: TOP, y2: yB, stroke: 'var(--ink)', 'stroke-width': 1 }, svg);
+
+  rows.forEach(function (r, i) {
+    var yc = TOP + i * ROW + ROW / 2, bh = 24;
+    el('text', { x: X0 - 12, y: yc + 7, 'text-anchor': 'end', 'font-size': LBL }, svg, r.name);
+    var bar = el('rect', { x: X0, y: yc - bh / 2, width: Math.max(x(r.v) - X0, 1.5), height: bh, fill: 'var(--v-' + r.cls + ')' }, svg);
+    if (r.cls === 'lighttruck') { bar.setAttribute('stroke', 'var(--line-ink)'); bar.setAttribute('stroke-width', 1.5); }
+    /* 95% interval whisker, drawn even when narrower than the mark */
+    var lw = { stroke: 'var(--ink)', 'stroke-width': 2 };
+    el('line', Object.assign({ x1: x(r.lo), x2: x(r.hi), y1: yc, y2: yc }, lw), svg);
+    el('line', Object.assign({ x1: x(r.lo), x2: x(r.lo), y1: yc - 8, y2: yc + 8 }, lw), svg);
+    el('line', Object.assign({ x1: x(r.hi), x2: x(r.hi), y1: yc - 8, y2: yc + 8 }, lw), svg);
+    var tx = x(r.hi) + PAD;
+    var lab = el('text', { x: tx, y: yc + 7, 'font-size': LBL }, svg);
+    el('tspan', {}, lab, fmt(r.v));
+    if (i < 3) {
+      el('tspan', { 'font-weight': 700, dx: 12 }, lab, r.share.toFixed(1) + (i === 0 ? '% of total' : '%'));
+    }
+  });
+  /* county total and its interval, in the open area right of the short bars
+     (left edge at the plot's midpoint, rows 5-6), same number style as the bars */
+  if (tot) {
+    var tx0 = X0 + PLOT * 0.5, ty0 = TOP + 5 * ROW + ROW / 2 + 7;
+    var t1 = el('text', { x: tx0, y: ty0, 'font-size': LBL, class: 'halo' }, svg);
+    t1.appendChild(document.createTextNode('County total '));
+    el('tspan', { 'font-weight': 700 }, t1, fmt(tot.estimate_tons));
+    el('text', { x: tx0, y: ty0 + 28, 'font-size': LBL, fill: 'var(--ink-muted)', class: 'num halo' }, svg,
+      '[' + fmt(tot.ci_lo_tons) + ', ' + fmt(tot.ci_hi_tons) + ']');
+  }
+  console.log('FIGOUT ' + JSON.stringify({ plot: PLOT, axMax: axMax,
+    rows: rows.map(function (r) { return [r.name, r.v, fmt(r.v)]; }),
+    total: tot ? [tot.estimate_tons, tot.ci_lo_tons, tot.ci_hi_tons, fmt(tot.estimate_tons), fmt(tot.ci_lo_tons), fmt(tot.ci_hi_tons)] : null }));
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>

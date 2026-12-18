@@ -1,0 +1,8 @@
+# S1gaT (speed lever L1): S1ga (stage 1 of S1 fit 2) with the tree limit set during fitting -- at most 100 trees, learning rate 0.3
+label: S1ga at most 100 trees, learning rate 0.3 (S1 speed L1, miles stage 1)
+hypothesis: "Prediction time is rows x trees and the band rows cannot shrink without moving tract sums, so a tree limit set during fitting (100, with twice the learning rate and early stopping capped at the limit) keeps S1 fit 2's county accuracy per vehicle type at about two thirds of its stage-1 trees; cutting trees after fitting did not."
+target_kind: aggregate_bands
+band_density: geometric
+model:
+  learning_rate: 0.3
+  max_trees: 100

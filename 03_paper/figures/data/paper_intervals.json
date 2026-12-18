@@ -1,0 +1,3441 @@
+{
+  "generated": "2026-12-15T21:20:05Z",
+  "unit_policy": "US tons per year, as the API serves them. Prose and tables: CO2e thousand US tons 1 dp (national million US tons 1 dp), NOx US tons 0 dp, PM2.5 US tons 1 dp, percent 1 dp; decimals rise only when rounding would make an interval that excludes zero touch it. 1 US ton = 0.90718474 metric tons.",
+  "source": "ML API image unknown -- POST /predict/batch se=true (h95_sum) and POST /predict/delta (h95_delta_sum, h95_pct)",
+  "method": {
+    "band_method": "split_conformal_abs_q95",
+    "rule": "Every interval is estimate +/- a served half-width; the paper does no interval arithmetic. Totals: served h95_sum. Changes and percent changes: served /predict/delta totals. National series: one /predict/batch call per chunk of rows over every county; chunk h95_sum values pool by root sum of squares, which is the served formula over all rows. A response with any other band_method stops the run.",
+    "decline_2000_2060": "point estimate only (no served interval for a ratio of two years)"
+  },
+  "claims": [
+    {
+      "id": "tompkins_total_98",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "year": 2026,
+      "estimate_tons": 411235.8158,
+      "h95_tons": 7346.21204010106,
+      "ci_lo_tons": 403889.603759899,
+      "ci_hi_tons": 418582.027840101,
+      "served": {
+        "label": "Tompkins 36109 98 total",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 559,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 7346.21204010106,
+        "h95_sum": 7346.21204010106,
+        "pred_sum": 411235.814,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 10,
+          "fueltype_x_sourcetype_x_roadtype": 539,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 123,
+          "rate_band": 436
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "411.2~thousand~US~tons",
+      "display_ci": "[403.9, 418.6]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_total_3",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "year": 2026,
+      "estimate_tons": 351.6893,
+      "h95_tons": 58.8020732498471,
+      "ci_lo_tons": 292.887226750153,
+      "ci_hi_tons": 410.491373249847,
+      "served": {
+        "label": "Tompkins 36109 3 total",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 559,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 58.8020732498471,
+        "h95_sum": 58.8020732498471,
+        "pred_sum": 351.6893,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 10,
+          "fueltype_x_sourcetype_x_roadtype": 539,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 123,
+          "rate_band": 436
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "352~US~tons",
+      "display_ci": "[293, 410]~US~tons"
+    },
+    {
+      "id": "tompkins_total_110",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "year": 2026,
+      "estimate_tons": 9.5983007321,
+      "h95_tons": 2.68513018882058,
+      "ci_lo_tons": 6.91317054327942,
+      "ci_hi_tons": 12.2834309209206,
+      "served": {
+        "label": "Tompkins 36109 110 total",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 559,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 2.68513018882058,
+        "h95_sum": 2.68513018882058,
+        "pred_sum": 9.5983007373,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 10,
+          "fueltype_x_sourcetype_x_roadtype": 539,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 123,
+          "rate_band": 436
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "9.6~US~tons",
+      "display_ci": "[6.9, 12.3]~US~tons"
+    },
+    {
+      "id": "texas_pc_5_98",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.05,
+      "estimate_tons": -757063.527800001,
+      "h95_tons": 6683.86913931444,
+      "ci_lo_tons": -763747.396939316,
+      "ci_hi_tons": -750379.658660687,
+      "pct_estimate": -0.01261001252,
+      "h95_pct": 0.000111329723910151,
+      "pct_ci_lo": -0.0127213422439102,
+      "pct_ci_hi": -0.0124986827960898,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 5% 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 60036699.1362401,
+        "scen_total": 59279635.6087443,
+        "delta_total": -757063.527495816,
+        "h95_delta_sum": 6683.86913931444,
+        "pct_change": -0.0126100125154754,
+        "h95_pct": 0.000111329723910151,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -757063.527800001,
+        "served_vs_printed_rel": 4.01796140094776e-10,
+        "served_vs_printed_abs": 0.000304185203276575
+      },
+      "display": "$-$757.1~thousand~US~tons",
+      "display_ci": "[$-$763.7, $-$750.4]~thousand~US~tons",
+      "display_pct_ci": "[$-$1.3, $-$1.2]"
+    },
+    {
+      "id": "texas_pc_10_98",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.1,
+      "estimate_tons": -1514127.0549,
+      "h95_tons": 13367.7382786289,
+      "ci_lo_tons": -1527494.79317863,
+      "ci_hi_tons": -1500759.31662137,
+      "pct_estimate": -0.025220025029,
+      "h95_pct": 0.000222659447820303,
+      "pct_ci_lo": -0.0254426844768203,
+      "pct_ci_hi": -0.0249973655811797,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 10% 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 60036699.1362401,
+        "scen_total": 58522572.0812484,
+        "delta_total": -1514127.05499163,
+        "h95_delta_sum": 13367.7382786289,
+        "pct_change": -0.0252200250309507,
+        "h95_pct": 0.000222659447820303,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -1514127.0549,
+        "served_vs_printed_rel": 6.05179707325778e-11,
+        "served_vs_printed_abs": 9.16318967938423e-05
+      },
+      "display": "$-$1,514.1~thousand~US~tons",
+      "display_ci": "[$-$1,527.5, $-$1,500.8]~thousand~US~tons",
+      "display_pct_ci": "[$-$2.54, $-$2.50]"
+    },
+    {
+      "id": "texas_pc_5_3",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.05,
+      "estimate_tons": -260.2839,
+      "h95_tons": 22.6172427434048,
+      "ci_lo_tons": -282.901142743405,
+      "ci_hi_tons": -237.666657256595,
+      "pct_estimate": -0.0054831820174,
+      "h95_pct": 0.000476458446808124,
+      "pct_ci_lo": -0.00595964046420812,
+      "pct_ci_hi": -0.00500672357059188,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 5% 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 47469.4968573263,
+        "scen_total": 47209.2125622574,
+        "delta_total": -260.28429506893,
+        "h95_delta_sum": 22.6172427434048,
+        "pct_change": -0.00548319051813919,
+        "h95_pct": 0.000476458446808124,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -260.2839,
+        "served_vs_printed_rel": 1.51783852172214e-06,
+        "served_vs_printed_abs": 0.000395068930004072
+      },
+      "display": "$-$260~US~tons",
+      "display_ci": "[$-$283, $-$238]~US~tons",
+      "display_pct_ci": "[$-$0.6, $-$0.5]"
+    },
+    {
+      "id": "texas_pc_10_3",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.1,
+      "estimate_tons": -520.5682,
+      "h95_tons": 45.2344854868099,
+      "ci_lo_tons": -565.80268548681,
+      "ci_hi_tons": -475.33371451319,
+      "pct_estimate": -0.010966372461,
+      "h95_pct": 0.000952916893616252,
+      "pct_ci_lo": -0.0119192893546163,
+      "pct_ci_hi": -0.0100134555673837,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 10% 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 47469.4968573263,
+        "scen_total": 46948.9282671885,
+        "delta_total": -520.56859013786,
+        "h95_delta_sum": 45.2344854868099,
+        "pct_change": -0.0109663810362784,
+        "h95_pct": 0.000952916893616252,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -520.5682,
+        "served_vs_printed_rel": 7.49446201275579e-07,
+        "served_vs_printed_abs": 0.000390137859994866
+      },
+      "display": "$-$521~US~tons",
+      "display_ci": "[$-$566, $-$475]~US~tons",
+      "display_pct_ci": "[$-$1.2, $-$1.0]"
+    },
+    {
+      "id": "texas_pc_5_110",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.05,
+      "estimate_tons": -8.6829,
+      "h95_tons": 1.2301514763635,
+      "ci_lo_tons": -9.9130514763635,
+      "ci_hi_tons": -7.4527485236365,
+      "pct_estimate": -0.0077028895577,
+      "h95_pct": 0.00109131030332524,
+      "pct_ci_lo": -0.00879419986102524,
+      "pct_ci_hi": -0.00661157925437476,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 5% 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 1127.22428498586,
+        "scen_total": 1118.5414672173,
+        "delta_total": -8.68281776856907,
+        "h95_delta_sum": 1.2301514763635,
+        "pct_change": -0.00770283064712179,
+        "h95_pct": 0.00109131030332524,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -8.6829,
+        "served_vs_printed_rel": 9.47050304971094e-06,
+        "served_vs_printed_abs": 8.22314309303351e-05
+      },
+      "display": "$-$8.7~US~tons",
+      "display_ci": "[$-$9.9, $-$7.5]~US~tons",
+      "display_pct_ci": "[$-$0.9, $-$0.7]"
+    },
+    {
+      "id": "texas_pc_10_110",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.1,
+      "estimate_tons": -17.3661,
+      "h95_tons": 2.460302952727,
+      "ci_lo_tons": -19.826402952727,
+      "ci_hi_tons": -14.905797047273,
+      "pct_estimate": -0.015406045255,
+      "h95_pct": 0.00218262060665048,
+      "pct_ci_lo": -0.0175886658616505,
+      "pct_ci_hi": -0.0132234246483495,
+      "served": {
+        "label": "Texas top-5 passenger-car cut 10% 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 2795,
+        "n_rows_scenario": 2795,
+        "base_total": 1127.22428498586,
+        "scen_total": 1109.85864944873,
+        "delta_total": -17.3656355371384,
+        "h95_delta_sum": 2.460302952727,
+        "pct_change": -0.0154056612942438,
+        "h95_pct": 0.00218262060665048,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 20,
+          "rate_x_dvmt": 80,
+          "unchanged": 2695
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -17.3661,
+        "served_vs_printed_rel": 2.67453752771562e-05,
+        "served_vs_printed_abs": 0.000464462861600623
+      },
+      "display": "$-$17.4~US~tons",
+      "display_ci": "[$-$19.8, $-$14.9]~US~tons",
+      "display_pct_ci": "[$-$1.8, $-$1.3]"
+    },
+    {
+      "id": "tompkins_src_98_31",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "31",
+      "estimate_tons": 180264.7728,
+      "h95_tons": 6499.04822566906,
+      "ci_lo_tons": 173765.724574331,
+      "ci_hi_tons": 186763.821025669,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 31",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 6499.04822566906,
+        "h95_sum": 6499.04822566906,
+        "pred_sum": 180264.7728,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "180.3~thousand~US~tons",
+      "display_ci": "[173.8, 186.8]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_21",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "21",
+      "estimate_tons": 102033.8679,
+      "h95_tons": 2013.69853345018,
+      "ci_lo_tons": 100020.16936655,
+      "ci_hi_tons": 104047.56643345,
+      "n": 20,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 21",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 20,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 2013.69853345018,
+        "h95_sum": 2013.69853345018,
+        "pred_sum": 102033.8679,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 20
+        },
+        "h95_method": {
+          "pop_band": 4,
+          "rate_band": 16
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "102.0~thousand~US~tons",
+      "display_ci": "[100.0, 104.0]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_52",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "52",
+      "estimate_tons": 51379.6117,
+      "h95_tons": 1888.5021615517,
+      "ci_lo_tons": 49491.1095384483,
+      "ci_hi_tons": 53268.1138615517,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 52",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1888.5021615517,
+        "h95_sum": 1888.5021615517,
+        "pred_sum": 51379.6116,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "51.4~thousand~US~tons",
+      "display_ci": "[49.5, 53.3]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_62",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "62",
+      "estimate_tons": 26960.112,
+      "h95_tons": 837.321612251477,
+      "ci_lo_tons": 26122.7903877485,
+      "ci_hi_tons": 27797.4336122515,
+      "n": 30,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 62",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 30,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 837.321612251477,
+        "h95_sum": 837.321612251477,
+        "pred_sum": 26960.1107,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 6,
+          "fueltype_x_sourcetype_x_roadtype": 24
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 20
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "27.0~thousand~US~tons",
+      "display_ci": "[26.1, 27.8]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_32",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "32",
+      "estimate_tons": 15184.1767,
+      "h95_tons": 668.486256201815,
+      "ci_lo_tons": 14515.6904437982,
+      "ci_hi_tons": 15852.6629562018,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 32",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 668.486256201815,
+        "h95_sum": 668.486256201815,
+        "pred_sum": 15184.1766,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "15.2~thousand~US~tons",
+      "display_ci": "[14.5, 15.9]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_61",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "61",
+      "estimate_tons": 11290.6574,
+      "h95_tons": 1099.3135726016,
+      "ci_lo_tons": 10191.3438273984,
+      "ci_hi_tons": 12389.9709726016,
+      "n": 40,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 61",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 40,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1099.3135726016,
+        "h95_sum": 1099.3135726016,
+        "pred_sum": 11290.6577,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 40
+        },
+        "h95_method": {
+          "pop_band": 8,
+          "rate_band": 32
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "11.3~thousand~US~tons",
+      "display_ci": "[10.2, 12.4]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_43",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "43",
+      "estimate_tons": 5983.4696,
+      "h95_tons": 426.338595468042,
+      "ci_lo_tons": 5557.13100453196,
+      "ci_hi_tons": 6409.80819546804,
+      "n": 60,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 43",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 60,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 426.338595468042,
+        "h95_sum": 426.338595468042,
+        "pred_sum": 5983.4695,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 60
+        },
+        "h95_method": {
+          "pop_band": 12,
+          "rate_band": 48
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "6.0~thousand~US~tons",
+      "display_ci": "[5.6, 6.4]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_41",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "41",
+      "estimate_tons": 5097.867,
+      "h95_tons": 1179.06848625971,
+      "ci_lo_tons": 3918.79851374029,
+      "ci_hi_tons": 6276.93548625971,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 41",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1179.06848625971,
+        "h95_sum": 1179.06848625971,
+        "pred_sum": 5097.8671,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "5.1~thousand~US~tons",
+      "display_ci": "[3.9, 6.3]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_11",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "11",
+      "estimate_tons": 3552.555,
+      "h95_tons": 104.346157625964,
+      "ci_lo_tons": 3448.20884237404,
+      "ci_hi_tons": 3656.90115762596,
+      "n": 5,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 11",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 5,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 104.346157625964,
+        "h95_sum": 104.346157625964,
+        "pred_sum": 3552.555,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 5
+        },
+        "h95_method": {
+          "pop_band": 1,
+          "rate_band": 4
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "3.6~thousand~US~tons",
+      "display_ci": "[3.4, 3.7]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_51",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "51",
+      "estimate_tons": 2665.2956,
+      "h95_tons": 280.047014998651,
+      "ci_lo_tons": 2385.24858500135,
+      "ci_hi_tons": 2945.34261499865,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 51",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 280.047014998651,
+        "h95_sum": 280.047014998651,
+        "pred_sum": 2665.2947,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "2.7~thousand~US~tons",
+      "display_ci": "[2.4, 2.9]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_54",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "54",
+      "estimate_tons": 2531.2019,
+      "h95_tons": 212.070719158607,
+      "ci_lo_tons": 2319.13118084139,
+      "ci_hi_tons": 2743.27261915861,
+      "n": 54,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 54",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 54,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 212.070719158607,
+        "h95_sum": 212.070719158607,
+        "pred_sum": 2531.2019,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 4,
+          "fueltype_x_sourcetype_x_roadtype": 40,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 18,
+          "rate_band": 36
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "2.5~thousand~US~tons",
+      "display_ci": "[2.3, 2.7]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_53",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "53",
+      "estimate_tons": 2353.2416,
+      "h95_tons": 169.64287366941,
+      "ci_lo_tons": 2183.59872633059,
+      "ci_hi_tons": 2522.88447366941,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 53",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 169.64287366941,
+        "h95_sum": 169.64287366941,
+        "pred_sum": 2353.242,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "2.4~thousand~US~tons",
+      "display_ci": "[2.2, 2.5]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_98_42",
+      "kind": "total",
+      "pollutant": "98",
+      "geoid": "36109",
+      "sourcetype": "42",
+      "estimate_tons": 1938.9866,
+      "h95_tons": 127.574973093784,
+      "ci_lo_tons": 1811.41162690622,
+      "ci_hi_tons": 2066.56157309378,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 98 sourcetype 42",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 127.574973093784,
+        "h95_sum": 127.574973093784,
+        "pred_sum": 1938.9865,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1.9~thousand~US~tons",
+      "display_ci": "[1.8, 2.1]~thousand~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_31",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "31",
+      "estimate_tons": 106.0548,
+      "h95_tons": 41.6182098899694,
+      "ci_lo_tons": 64.4365901100306,
+      "ci_hi_tons": 147.673009889969,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 31",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 41.6182098899694,
+        "h95_sum": 41.6182098899694,
+        "pred_sum": 106.0548,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "106~US~tons",
+      "display_ci": "[64, 148]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_62",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "62",
+      "estimate_tons": 61.8049,
+      "h95_tons": 26.415277564412,
+      "ci_lo_tons": 35.389622435588,
+      "ci_hi_tons": 88.220177564412,
+      "n": 30,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 62",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 30,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 26.415277564412,
+        "h95_sum": 26.415277564412,
+        "pred_sum": 61.8049,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 6,
+          "fueltype_x_sourcetype_x_roadtype": 24
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 20
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "62~US~tons",
+      "display_ci": "[35, 88]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_52",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "52",
+      "estimate_tons": 57.4771,
+      "h95_tons": 17.3602525425587,
+      "ci_lo_tons": 40.1168474574413,
+      "ci_hi_tons": 74.8373525425587,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 52",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 17.3602525425587,
+        "h95_sum": 17.3602525425587,
+        "pred_sum": 57.4771,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "57~US~tons",
+      "display_ci": "[40, 75]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_21",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "21",
+      "estimate_tons": 39.5786,
+      "h95_tons": 6.34492850440393,
+      "ci_lo_tons": 33.2336714955961,
+      "ci_hi_tons": 45.9235285044039,
+      "n": 20,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 21",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 20,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 6.34492850440393,
+        "h95_sum": 6.34492850440393,
+        "pred_sum": 39.5786,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 20
+        },
+        "h95_method": {
+          "pop_band": 4,
+          "rate_band": 16
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "40~US~tons",
+      "display_ci": "[33, 46]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_61",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "61",
+      "estimate_tons": 23.7938,
+      "h95_tons": 14.8707619351927,
+      "ci_lo_tons": 8.9230380648073,
+      "ci_hi_tons": 38.6645619351927,
+      "n": 40,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 61",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 40,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 14.8707619351927,
+        "h95_sum": 14.8707619351927,
+        "pred_sum": 23.7938,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 40
+        },
+        "h95_method": {
+          "pop_band": 8,
+          "rate_band": 32
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "24~US~tons",
+      "display_ci": "[9, 39]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_41",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "41",
+      "estimate_tons": 19.0791,
+      "h95_tons": 10.0124357788963,
+      "ci_lo_tons": 9.0666642211037,
+      "ci_hi_tons": 29.0915357788963,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 41",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 10.0124357788963,
+        "h95_sum": 10.0124357788963,
+        "pred_sum": 19.0791,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "19~US~tons",
+      "display_ci": "[9, 29]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_43",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "43",
+      "estimate_tons": 11.2789,
+      "h95_tons": 17.2595392860657,
+      "ci_lo_tons": -5.9806392860657,
+      "ci_hi_tons": 28.5384392860657,
+      "n": 60,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 43",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 60,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 17.2595392860657,
+        "h95_sum": 17.2595392860657,
+        "pred_sum": 11.2789,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 60
+        },
+        "h95_method": {
+          "pop_band": 12,
+          "rate_band": 48
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "11~US~tons",
+      "display_ci": "[$-$6, 29]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_32",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "32",
+      "estimate_tons": 8.6872,
+      "h95_tons": 2.06040298582921,
+      "ci_lo_tons": 6.62679701417079,
+      "ci_hi_tons": 10.7476029858292,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 32",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 2.06040298582921,
+        "h95_sum": 2.06040298582921,
+        "pred_sum": 8.6872,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "9~US~tons",
+      "display_ci": "[7, 11]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_11",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "11",
+      "estimate_tons": 7.0179,
+      "h95_tons": 0.567645963402997,
+      "ci_lo_tons": 6.450254036597,
+      "ci_hi_tons": 7.585545963403,
+      "n": 5,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 11",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 5,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.567645963402997,
+        "h95_sum": 0.567645963402997,
+        "pred_sum": 7.0179,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 5
+        },
+        "h95_method": {
+          "pop_band": 1,
+          "rate_band": 4
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "7~US~tons",
+      "display_ci": "[6, 8]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_51",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "51",
+      "estimate_tons": 6.6159,
+      "h95_tons": 7.02366640463735,
+      "ci_lo_tons": -0.40776640463735,
+      "ci_hi_tons": 13.6395664046373,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 51",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 7.02366640463735,
+        "h95_sum": 7.02366640463735,
+        "pred_sum": 6.6159,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "7~US~tons",
+      "display_ci": "[0, 14]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_54",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "54",
+      "estimate_tons": 5.0081,
+      "h95_tons": 3.29137881010447,
+      "ci_lo_tons": 1.71672118989553,
+      "ci_hi_tons": 8.29947881010447,
+      "n": 54,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 54",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 54,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 3.29137881010447,
+        "h95_sum": 3.29137881010447,
+        "pred_sum": 5.0081,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 4,
+          "fueltype_x_sourcetype_x_roadtype": 40,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 18,
+          "rate_band": 36
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "5~US~tons",
+      "display_ci": "[2, 8]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_42",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "42",
+      "estimate_tons": 2.8037,
+      "h95_tons": 0.790389673033757,
+      "ci_lo_tons": 2.01331032696624,
+      "ci_hi_tons": 3.59408967303376,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 42",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.790389673033757,
+        "h95_sum": 0.790389673033757,
+        "pred_sum": 2.8037,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "3~US~tons",
+      "display_ci": "[2, 4]~US~tons"
+    },
+    {
+      "id": "tompkins_src_3_53",
+      "kind": "total",
+      "pollutant": "3",
+      "geoid": "36109",
+      "sourcetype": "53",
+      "estimate_tons": 2.4893,
+      "h95_tons": 1.25206212357896,
+      "ci_lo_tons": 1.23723787642104,
+      "ci_hi_tons": 3.74136212357896,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 3 sourcetype 53",
+        "pollutant": "3",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1.25206212357896,
+        "h95_sum": 1.25206212357896,
+        "pred_sum": 2.4893,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "2~US~tons",
+      "display_ci": "[1, 4]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_31",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "31",
+      "estimate_tons": 3.5935,
+      "h95_tons": 1.24866947497561,
+      "ci_lo_tons": 2.34483052502439,
+      "ci_hi_tons": 4.84216947497561,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 31",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1.24866947497561,
+        "h95_sum": 1.24866947497561,
+        "pred_sum": 3.5935,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "3.6~US~tons",
+      "display_ci": "[2.3, 4.8]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_21",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "21",
+      "estimate_tons": 1.5016,
+      "h95_tons": 0.373625207489639,
+      "ci_lo_tons": 1.12797479251036,
+      "ci_hi_tons": 1.87522520748964,
+      "n": 20,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 21",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 20,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.373625207489639,
+        "h95_sum": 0.373625207489639,
+        "pred_sum": 1.5016,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 20
+        },
+        "h95_method": {
+          "pop_band": 4,
+          "rate_band": 16
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1.5~US~tons",
+      "display_ci": "[1.1, 1.9]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_52",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "52",
+      "estimate_tons": 1.3454,
+      "h95_tons": 0.735948518928877,
+      "ci_lo_tons": 0.609451481071123,
+      "ci_hi_tons": 2.08134851892888,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 52",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.735948518928877,
+        "h95_sum": 0.735948518928877,
+        "pred_sum": 1.3454,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1.3~US~tons",
+      "display_ci": "[0.6, 2.1]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_62",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "62",
+      "estimate_tons": 1.1106,
+      "h95_tons": 1.18499937144662,
+      "ci_lo_tons": -0.07439937144662,
+      "ci_hi_tons": 2.29559937144662,
+      "n": 30,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 62",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 30,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1.18499937144662,
+        "h95_sum": 1.18499937144662,
+        "pred_sum": 1.1106,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 6,
+          "fueltype_x_sourcetype_x_roadtype": 24
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 20
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1.1~US~tons",
+      "display_ci": "[$-$0.1, 2.3]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_41",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "41",
+      "estimate_tons": 0.5263041593,
+      "h95_tons": 0.8401247208547,
+      "ci_lo_tons": -0.3138205615547,
+      "ci_hi_tons": 1.3664288801547,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 41",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.8401247208547,
+        "h95_sum": 0.8401247208547,
+        "pred_sum": 0.5263041577,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.5~US~tons",
+      "display_ci": "[$-$0.3, 1.4]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_43",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "43",
+      "estimate_tons": 0.334117664,
+      "h95_tons": 1.32577912704913,
+      "ci_lo_tons": -0.99166146304913,
+      "ci_hi_tons": 1.65989679104913,
+      "n": 60,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 43",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 60,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 1.32577912704913,
+        "h95_sum": 1.32577912704913,
+        "pred_sum": 0.334117664,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 60
+        },
+        "h95_method": {
+          "pop_band": 12,
+          "rate_band": 48
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.3~US~tons",
+      "display_ci": "[$-$1.0, 1.7]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_61",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "61",
+      "estimate_tons": 0.324809887,
+      "h95_tons": 0.724282019971246,
+      "ci_lo_tons": -0.399472132971246,
+      "ci_hi_tons": 1.04909190697125,
+      "n": 40,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 61",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 40,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.724282019971246,
+        "h95_sum": 0.724282019971246,
+        "pred_sum": 0.3248098875,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 40
+        },
+        "h95_method": {
+          "pop_band": 8,
+          "rate_band": 32
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.3~US~tons",
+      "display_ci": "[$-$0.4, 1.0]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_32",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "32",
+      "estimate_tons": 0.3162,
+      "h95_tons": 0.077752905574647,
+      "ci_lo_tons": 0.238447094425353,
+      "ci_hi_tons": 0.393952905574647,
+      "n": 35,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 32",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 35,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.077752905574647,
+        "h95_sum": 0.077752905574647,
+        "pred_sum": 0.3162,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 35
+        },
+        "h95_method": {
+          "pop_band": 7,
+          "rate_band": 28
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.3~US~tons",
+      "display_ci": "[0.2, 0.4]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_11",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "11",
+      "estimate_tons": 0.1861,
+      "h95_tons": 0.0129774507105662,
+      "ci_lo_tons": 0.173122549289434,
+      "ci_hi_tons": 0.199077450710566,
+      "n": 5,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 11",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 5,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.0129774507105662,
+        "h95_sum": 0.0129774507105662,
+        "pred_sum": 0.1861,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 5
+        },
+        "h95_method": {
+          "pop_band": 1,
+          "rate_band": 4
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.19~US~tons",
+      "display_ci": "[0.17, 0.20]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_54",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "54",
+      "estimate_tons": 0.1662031166,
+      "h95_tons": 0.0861917497905051,
+      "ci_lo_tons": 0.0800113668094949,
+      "ci_hi_tons": 0.252394866390505,
+      "n": 54,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 54",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 54,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.0861917497905051,
+        "h95_sum": 0.0861917497905051,
+        "pred_sum": 0.1662031161,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 4,
+          "fueltype_x_sourcetype_x_roadtype": 40,
+          "sourcetype": 10
+        },
+        "h95_method": {
+          "pop_band": 18,
+          "rate_band": 36
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.2~US~tons",
+      "display_ci": "[0.1, 0.3]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_51",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "51",
+      "estimate_tons": 0.09612434716,
+      "h95_tons": 0.742494081838873,
+      "ci_lo_tons": -0.646369734678873,
+      "ci_hi_tons": 0.838618428998873,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 51",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.742494081838873,
+        "h95_sum": 0.742494081838873,
+        "pred_sum": 0.09612434864,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.1~US~tons",
+      "display_ci": "[$-$0.6, 0.8]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_53",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "53",
+      "estimate_tons": 0.0777176537,
+      "h95_tons": 0.104375765250845,
+      "ci_lo_tons": -0.026658111550845,
+      "ci_hi_tons": 0.182093418950845,
+      "n": 65,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 53",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 65,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.104375765250845,
+        "h95_sum": 0.104375765250845,
+        "pred_sum": 0.0777176558,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 65
+        },
+        "h95_method": {
+          "pop_band": 13,
+          "rate_band": 52
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.1~US~tons",
+      "display_ci": "[0.0, 0.2]~US~tons"
+    },
+    {
+      "id": "tompkins_src_110_42",
+      "kind": "total",
+      "pollutant": "110",
+      "geoid": "36109",
+      "sourcetype": "42",
+      "estimate_tons": 0.01962390439,
+      "h95_tons": 0.0372847378960912,
+      "ci_lo_tons": -0.0176608335060912,
+      "ci_hi_tons": 0.0569086422860912,
+      "n": 50,
+      "served": {
+        "label": "Tompkins 36109 110 sourcetype 42",
+        "pollutant": "110",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 50,
+        "n_chunks": 1,
+        "chunk_size": 50000,
+        "chunk_h95_sum": 0.0372847378960912,
+        "h95_sum": 0.0372847378960912,
+        "pred_sum": 0.01962390756,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype_x_roadtype": 50
+        },
+        "h95_method": {
+          "pop_band": 10,
+          "rate_band": 40
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "0.0~US~tons",
+      "display_ci": "[0.0, 0.1]~US~tons"
+    },
+    {
+      "id": "national_co2e_2000",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2000,
+      "estimate_tons": 1958067971.64622,
+      "h95_tons": 1176832.27986612,
+      "ci_lo_tons": 1956891139.36636,
+      "ci_hi_tons": 1959244803.92609,
+      "served": {
+        "label": "national CO2e 2000",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [121480.227246203, 318076.429680159, 624254.580677432, 212860.740532698, 235575.370111361, 107320.56917487, 485417.664794775, 167366.88729875, 115577.724623208, 44780.89804767, 57139.8762386815, 70108.3540652201, 86567.9197241405, 179980.438045608, 187011.221623478, 114563.551810598, 59842.4912376941, 162140.713967952, 45870.038403075, 149805.835736322, 172678.386529319, 149508.069978996, 80313.6133168136, 203794.487479752, 117262.615649742, 154082.098247187, 79990.5036903924, 106694.935449426, 235249.953958978, 254324.301346255, 141386.855205766, 100195.78003405, 52236.4118316513, 145838.040979919, 83731.2815709097, 30196.069672067],
+        "h95_sum": 1176832.27986612,
+        "pred_sum": 1958067971.6391,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 389619,
+          "fueltype_x_sourcetype_x_roadtype": 1323324,
+          "sourcetype": 43994
+        },
+        "h95_method": {
+          "pop_band": 776188,
+          "rate_band": 980749
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,958.1~million~US~tons",
+      "display_ci": "[1,956.9, 1,959.2]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2005",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2005,
+      "estimate_tons": 2014186825.39665,
+      "h95_tons": 1229020.59977524,
+      "ci_lo_tons": 2012957804.79687,
+      "ci_hi_tons": 2015415845.99642,
+      "served": {
+        "label": "national CO2e 2005",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [128423.323982398, 304277.007322604, 672452.681695354, 227049.334652992, 247474.609633035, 112153.217405276, 476114.268952943, 179695.23490935, 122763.422591285, 49265.9957791929, 63892.0661267048, 75521.0355222277, 88479.6715812958, 188190.561765074, 195704.779813723, 123966.758124479, 63332.3819860392, 158113.631743652, 49907.6871323628, 171595.120163801, 182569.091562664, 161871.788150871, 90818.9005944288, 209983.231964875, 129864.572320744, 163599.373083303, 84711.5764621111, 115403.64864912, 242866.372290606, 270734.29488602, 152328.253290759, 108499.086224538, 56530.2056005988, 155155.8130798, 90266.8834271123, 32526.1275153746],
+        "h95_sum": 1229020.59977524,
+        "pred_sum": 2014186825.3887,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 351915,
+          "fueltype_x_sourcetype_x_roadtype": 1361028,
+          "sourcetype": 43994
+        },
+        "h95_method": {
+          "pop_band": 738484,
+          "rate_band": 1018453
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "2,014.2~million~US~tons",
+      "display_ci": "[2,013.0, 2,015.4]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2010",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2010,
+      "estimate_tons": 1951649896.77576,
+      "h95_tons": 1213090.67513759,
+      "ci_lo_tons": 1950436806.10063,
+      "ci_hi_tons": 1952862987.4509,
+      "served": {
+        "label": "national CO2e 2010",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [122466.857330479, 281119.823010765, 677353.711070706, 222270.274751712, 242537.168904871, 110241.209687932, 471734.693813148, 189052.337637269, 117570.784481586, 48673.5939454424, 63316.28548253, 73853.0275100793, 83027.4290027879, 184819.771042612, 186371.429067743, 119022.147652166, 59509.8948846556, 139421.92145597, 48113.6673204571, 172571.482273089, 178190.538598425, 161363.173230571, 91209.2075073793, 197591.032142505, 125682.37264978, 159641.090195763, 81641.9015229377, 112102.580134873, 238453.700665505, 274455.040252602, 155546.916141048, 109255.469456513, 56934.8119077571, 152333.574440581, 89021.007071023, 32572.0883582166],
+        "h95_sum": 1213090.67513759,
+        "pred_sum": 1951649896.74331,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 251440,
+          "fueltype_x_sourcetype_x_roadtype": 1461495,
+          "sourcetype": 44002
+        },
+        "h95_method": {
+          "pop_band": 638029,
+          "rate_band": 1118908
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,951.6~million~US~tons",
+      "display_ci": "[1,950.4, 1,952.9]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2015",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2015,
+      "estimate_tons": 1877321427.9423,
+      "h95_tons": 1259536.36292328,
+      "ci_lo_tons": 1876061891.57938,
+      "ci_hi_tons": 1878580964.30522,
+      "served": {
+        "label": "national CO2e 2015",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [139596.73106103, 289926.682323019, 751092.635796809, 273999.896675693, 316832.30959731, 109645.238618179, 280876.834825348, 114931.443675635, 143012.449459474, 57418.0172177153, 78559.3051684822, 84035.7411247538, 103672.239058826, 200669.0697894, 201386.48997172, 105486.522310895, 67997.3192074639, 165232.211424786, 51854.2025067417, 183459.286360122, 182511.145367854, 164530.436850062, 93978.3770790669, 172253.710880357, 156809.558611516, 165683.31974958, 86597.0960400425, 114755.332445404, 258535.424238459, 318594.166754041, 171019.813491503, 145157.654319372, 65801.3707021755, 164904.889497643, 91178.5902050476, 33475.5926620789],
+        "h95_sum": 1259536.36292328,
+        "pred_sum": 1877321427.95781,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 220010,
+          "fueltype_x_sourcetype_x_roadtype": 1492925,
+          "sourcetype": 44002
+        },
+        "h95_method": {
+          "pop_band": 600313,
+          "rate_band": 1156624
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,877.3~million~US~tons",
+      "display_ci": "[1,876.1, 1,878.6]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2020",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2020,
+      "estimate_tons": 1731870230.593,
+      "h95_tons": 1386307.23040883,
+      "ci_lo_tons": 1730483923.36259,
+      "ci_hi_tons": 1733256537.82341,
+      "served": {
+        "label": "national CO2e 2020",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [133621.379469339, 318171.940979948, 734571.408364791, 259376.133530549, 325254.228816986, 111855.04371077, 281277.443492694, 149334.421429344, 427729.506393272, 68326.8867559162, 78246.5457704232, 86257.5759686882, 93166.3587433575, 212832.525740633, 217521.630502835, 111581.89269202, 67605.7255762901, 168330.835110379, 65759.456220589, 202488.646115292, 191764.854384611, 178974.343548192, 106667.328487567, 184135.822525992, 170314.959016156, 242322.07850478, 95365.7245705918, 133142.507854477, 302932.94675019, 382383.694134418, 205765.336921444, 142775.960686103, 80848.6676208922, 189571.37113609, 100691.802200151, 32379.8511050816],
+        "h95_sum": 1386307.23040883,
+        "pred_sum": 1731870230.59371,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 119434,
+          "fueltype_x_sourcetype_x_roadtype": 1593501,
+          "sourcetype": 44002
+        },
+        "h95_method": {
+          "pop_band": 499737,
+          "rate_band": 1257200
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,731.9~million~US~tons",
+      "display_ci": "[1,730.5, 1,733.3]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2025",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2025,
+      "estimate_tons": 1722642379.47075,
+      "h95_tons": 1567719.92486609,
+      "ci_lo_tons": 1721074659.54588,
+      "ci_hi_tons": 1724210099.39561,
+      "served": {
+        "label": "national CO2e 2025",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [142130.743964654, 371834.749702617, 812827.801505021, 281875.034658456, 369193.743020237, 130510.727907648, 302701.52933605, 170695.630365145, 513064.378134275, 76162.0606652479, 84347.3493710215, 94788.269452172, 102828.759750039, 229047.211288079, 230097.484671565, 124993.354964776, 72871.7150416631, 180253.449454371, 74278.6020158831, 222620.516947563, 205501.146247079, 206381.307924962, 131419.424777255, 203250.151244496, 187335.614575185, 291470.220107974, 110600.227993765, 153376.02880508, 346705.834603806, 453445.137743053, 239469.647758321, 157243.844397008, 88150.5882374708, 214584.322351838, 114228.186909577, 38140.6256768864],
+        "h95_sum": 1567719.92486609,
+        "pred_sum": 1722642379.43191,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 31430,
+          "fueltype_x_sourcetype_x_roadtype": 1694077,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 386589,
+          "rate_band": 1370348
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,722.6~million~US~tons",
+      "display_ci": "[1,721.1, 1,724.2]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2030",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2030,
+      "estimate_tons": 1495212604.46936,
+      "h95_tons": 1526520.14786152,
+      "ci_lo_tons": 1493686084.3215,
+      "ci_hi_tons": 1496739124.61722,
+      "served": {
+        "label": "national CO2e 2030",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [137483.96088695, 380628.799353969, 773188.854556263, 277136.352672068, 345267.202701077, 134378.806122449, 286424.647060846, 171129.870203159, 508453.931083366, 78498.4852488357, 80463.6911171995, 92210.4340149913, 100943.923396789, 225192.649735216, 221660.874335088, 126419.659105758, 71489.2093051028, 178778.686156601, 74359.4246608728, 222732.93044784, 204390.711228944, 199067.597191657, 132124.219353601, 202752.311970095, 191109.384687643, 290626.340526697, 111072.965210955, 159762.562446145, 335698.232293017, 426547.364519279, 241394.469984065, 161056.029755384, 90099.6160241261, 214132.12443443, 110724.993324718, 38468.7066325251],
+        "h95_sum": 1526520.14786152,
+        "pred_sum": 1495212604.4598,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 18858,
+          "fueltype_x_sourcetype_x_roadtype": 1706649,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 374017,
+          "rate_band": 1382920
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,495.2~million~US~tons",
+      "display_ci": "[1,493.7, 1,496.7]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2035",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2035,
+      "estimate_tons": 1216105124.57606,
+      "h95_tons": 1432882.11216792,
+      "ci_lo_tons": 1214672242.46389,
+      "ci_hi_tons": 1217538006.68823,
+      "served": {
+        "label": "national CO2e 2035",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [127590.202148656, 384156.385368036, 727484.635472524, 260511.164535049, 323278.519250664, 133694.915448702, 272644.195153275, 157166.527153334, 436646.075959371, 73133.8271694319, 73566.4805540073, 84586.5582428838, 94048.9986082931, 210107.05374322, 202511.82001874, 125308.132179619, 65633.2660603098, 154915.583247594, 71080.5046869545, 205136.662700177, 185376.318403314, 184518.471371456, 127641.509093237, 191759.531264482, 175903.494081848, 282041.804370327, 102046.885672449, 146227.965986324, 321351.860960678, 413586.786676131, 240125.803884328, 150016.269421163, 81752.2430548198, 198145.951276116, 107584.419101697, 35920.9294577663],
+        "h95_sum": 1432882.11216792,
+        "pred_sum": 1216105124.5763,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 18858,
+          "fueltype_x_sourcetype_x_roadtype": 1706649,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 374017,
+          "rate_band": 1382920
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,216.1~million~US~tons",
+      "display_ci": "[1,214.7, 1,217.5]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2040",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2040,
+      "estimate_tons": 1025123298.5059,
+      "h95_tons": 1328851.66759125,
+      "ci_lo_tons": 1023794446.83831,
+      "ci_hi_tons": 1026452150.17349,
+      "served": {
+        "label": "national CO2e 2040",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [111558.248728242, 346061.768439835, 665283.444940683, 232575.153670002, 291188.294756293, 127053.643554553, 250635.61029977, 158544.90858691, 450845.455341241, 67484.9569240244, 64387.4963731354, 79713.0113850336, 87234.5146866911, 183429.434144038, 187874.99969518, 117052.10426013, 59892.3850438752, 135780.747670911, 68002.5576762854, 187269.629815689, 177376.278373566, 167049.543195409, 116289.921858236, 175370.460703186, 158304.38848129, 277751.891009579, 95588.5330494038, 132465.967232839, 289315.13391826, 377212.218602294, 217014.364158001, 135964.191127613, 75398.8755424206, 191934.056167607, 100273.034617506, 32933.3985176391],
+        "h95_sum": 1328851.66759125,
+        "pred_sum": 1025123298.4952,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 106862,
+          "fueltype_x_sourcetype_x_roadtype": 1618645,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 462021,
+          "rate_band": 1294916
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "1,025.1~million~US~tons",
+      "display_ci": "[1,023.8, 1,026.5]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2045",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2045,
+      "estimate_tons": 897969019.19643,
+      "h95_tons": 1256456.83374857,
+      "ci_lo_tons": 896712562.362681,
+      "ci_hi_tons": 899225476.030179,
+      "served": {
+        "label": "national CO2e 2045",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [105423.308000847, 343041.390779112, 608863.801255839, 222683.464912348, 271311.149422865, 126762.220973882, 236760.81078203, 154165.682196141, 421071.40439847, 66575.4707204498, 62017.5201893173, 78754.4108129759, 84566.6173649354, 176621.45239477, 178189.351689816, 116471.923629173, 56387.429122472, 123819.24823464, 65835.3658358216, 178251.466715329, 169411.899756205, 161794.565568622, 115407.119529706, 170076.322737928, 154953.336161481, 263941.802952957, 89247.6375077521, 126593.622911956, 277894.206626686, 358135.298011964, 204538.950457306, 127948.234840838, 70314.4637521691, 189092.117173268, 98915.8330260329, 32511.3535589691],
+        "h95_sum": 1256456.83374857,
+        "pred_sum": 897969019.162007,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 106862,
+          "fueltype_x_sourcetype_x_roadtype": 1618645,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 462021,
+          "rate_band": 1294916
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "898.0~million~US~tons",
+      "display_ci": "[896.7, 899.2]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2050",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2050,
+      "estimate_tons": 861350941.921412,
+      "h95_tons": 1225766.06157652,
+      "ci_lo_tons": 860125175.859836,
+      "ci_hi_tons": 862576707.982988,
+      "served": {
+        "label": "national CO2e 2050",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [100879.686625276, 348371.582222872, 597454.407317686, 218480.122359972, 264390.221373766, 124146.702033237, 230640.863082627, 150593.911416381, 400861.107016105, 65690.7012341289, 58004.4061806577, 76765.7618647413, 81026.7093233533, 171914.915389187, 174664.570081983, 113945.538574538, 54230.7006421795, 118769.224126791, 65042.6385965218, 178421.169265763, 166523.785898489, 160522.804118376, 115589.939467412, 164625.804019422, 148622.063721644, 259527.943589612, 88537.9553543508, 122757.856624556, 264269.936556551, 340692.152303788, 194025.999325373, 128956.980777019, 70701.4768852944, 190099.592555917, 97537.0869287293, 30917.0748417722],
+        "h95_sum": 1225766.06157652,
+        "pred_sum": 861350941.9105,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 157150,
+          "fueltype_x_sourcetype_x_roadtype": 1568357,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 512309,
+          "rate_band": 1244628
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "861.4~million~US~tons",
+      "display_ci": "[860.1, 862.6]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2055",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2055,
+      "estimate_tons": 867816249.326563,
+      "h95_tons": 1208076.59712328,
+      "ci_lo_tons": 866608172.72944,
+      "ci_hi_tons": 869024325.923686,
+      "served": {
+        "label": "national CO2e 2055",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [100734.616658682, 349818.66806493, 584627.226745594, 222595.708483788, 262979.132045184, 125319.696002703, 225662.697540864, 144947.469295167, 371313.640600028, 65741.6190006839, 57545.9581896894, 77146.4934379156, 82948.4864053088, 169138.442120416, 172482.201320668, 109504.910973772, 54226.2825810399, 117227.804829263, 64936.9437002712, 176424.110836124, 166604.692268878, 162050.890131273, 116333.672794424, 165565.55859951, 150656.145645619, 255024.109074354, 89677.9539536915, 129483.201754317, 262269.315821964, 337477.39208699, 195516.884371845, 129573.091241972, 69972.2931765469, 192662.676531848, 99161.4616534692, 32163.9804727966],
+        "h95_sum": 1208076.59712328,
+        "pred_sum": 867816249.3484,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 157150,
+          "fueltype_x_sourcetype_x_roadtype": 1568357,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 512309,
+          "rate_band": 1244628
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "867.8~million~US~tons",
+      "display_ci": "[866.6, 869.0]~million~US~tons"
+    },
+    {
+      "id": "national_co2e_2060",
+      "kind": "total",
+      "pollutant": "98",
+      "year": 2060,
+      "estimate_tons": 891108476.458026,
+      "h95_tons": 1205176.19787098,
+      "ci_lo_tons": 889903300.260155,
+      "ci_hi_tons": 892313652.655897,
+      "served": {
+        "label": "national CO2e 2060",
+        "pollutant": "98",
+        "endpoint": "POST /predict/batch (se in body)",
+        "n_rows": 1756937,
+        "n_chunks": 36,
+        "chunk_size": 50000,
+        "chunk_h95_sum": [97543.0302270173, 368539.039426929, 580723.637340162, 230588.040486874, 271723.05185688, 130092.776020027, 228634.823968716, 140128.78064342, 346774.976214115, 66617.8857330844, 56254.9931181768, 78833.911415782, 83918.3404288459, 173613.752255438, 176050.682472416, 112537.289874737, 54084.7763815225, 116653.886714911, 64847.9903747935, 179842.070216579, 175610.510715903, 172199.823199687, 120808.931051604, 164623.287568799, 151002.204055301, 247786.304186263, 91218.1793423842, 129857.568817064, 241514.667190962, 329222.65775306, 174916.187665321, 128620.369068284, 69852.3269833491, 209369.345266155, 104162.151664589, 32402.6828287131],
+        "h95_sum": 1205176.19787098,
+        "pred_sum": 891108476.4028,
+        "band_method": "split_conformal_abs_q95",
+        "h95_grain": {
+          "fueltype_x_sourcetype": 245154,
+          "fueltype_x_sourcetype_x_roadtype": 1480353,
+          "sourcetype": 31430
+        },
+        "h95_method": {
+          "pop_band": 600313,
+          "rate_band": 1156624
+        },
+        "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+      },
+      "display": "891.1~million~US~tons",
+      "display_ci": "[889.9, 892.3]~million~US~tons"
+    },
+    {
+      "id": "ladder_98_1",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.01,
+      "estimate_tons": -27660.6392999887,
+      "h95_tons": 1165.6011680302,
+      "ci_lo_tons": -28826.2404680189,
+      "ci_hi_tons": -26495.0381319585,
+      "pct_estimate": -6.6245649296e-05,
+      "h95_pct": 2.79154814026874e-06,
+      "pct_ci_lo": -6.90371974362687e-05,
+      "pct_ci_hi": -6.34541011557313e-05,
+      "served": {
+        "label": "bus ladder 1% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 417518843.8325,
+        "delta_total": -27660.6379489303,
+        "h95_delta_sum": 1165.6011680302,
+        "pct_change": -6.62456460604567e-05,
+        "h95_pct": 2.79154814026874e-06,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -27660.6392999887,
+        "served_vs_printed_rel": 4.88440771305969e-08,
+        "served_vs_printed_abs": 0.00135105839945027
+      },
+      "display": "$-$27.7~thousand~US~tons",
+      "display_ci": "[$-$28.8, $-$26.5]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.007, $-$0.006]"
+    },
+    {
+      "id": "ladder_3_1",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.01,
+      "estimate_tons": -81.2085,
+      "h95_tons": 10.3694344087348,
+      "ci_lo_tons": -91.5779344087348,
+      "ci_hi_tons": -70.8390655912652,
+      "pct_estimate": -0.00023398578298,
+      "h95_pct": 2.98774168996275e-05,
+      "pct_ci_lo": -0.000263863199879628,
+      "pct_ci_hi": -0.000204108366080373,
+      "served": {
+        "label": "bus ladder 1% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 346984.753411651,
+        "delta_total": -81.2075973183964,
+        "h95_delta_sum": 10.3694344087348,
+        "pct_change": -0.000233983180264393,
+        "h95_pct": 2.98774168996275e-05,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -81.2085,
+        "served_vs_printed_rel": 1.11156049379747e-05,
+        "served_vs_printed_abs": 0.000902681603605515
+      },
+      "display": "$-$81~US~tons",
+      "display_ci": "[$-$92, $-$71]~US~tons",
+      "display_pct_ci": "[$-$0.03, $-$0.02]"
+    },
+    {
+      "id": "ladder_110_1",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.01,
+      "estimate_tons": -2.046,
+      "h95_tons": 0.889509486185688,
+      "ci_lo_tons": -2.93550948618569,
+      "ci_hi_tons": -1.15649051381431,
+      "pct_estimate": -0.00025347667881,
+      "h95_pct": 0.000110200398079151,
+      "pct_ci_lo": -0.000363677076889151,
+      "pct_ci_hi": -0.000143276280730849,
+      "served": {
+        "label": "bus ladder 1% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 8069.70030749487,
+        "delta_total": -2.04445650134767,
+        "h95_delta_sum": 0.889509486185688,
+        "pct_change": -0.000253285573457043,
+        "h95_pct": 0.000110200398079151,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -2.046,
+        "served_vs_printed_rel": 0.000754398168294205,
+        "served_vs_printed_abs": 0.00154349865232994
+      },
+      "display": "$-$2.0~US~tons",
+      "display_ci": "[$-$2.9, $-$1.2]~US~tons",
+      "display_pct_ci": "[$-$0.04, $-$0.01]"
+    },
+    {
+      "id": "ladder_98_5",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.05,
+      "estimate_tons": -138303.190200031,
+      "h95_tons": 5828.00584014929,
+      "ci_lo_tons": -144131.19604018,
+      "ci_hi_tons": -132475.184359882,
+      "pct_estimate": -0.00033122823139,
+      "h95_pct": 1.39577407013397e-05,
+      "pct_ci_lo": -0.00034518597209134,
+      "pct_ci_hi": -0.00031727049068866,
+      "served": {
+        "label": "bus ladder 5% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 417408201.280704,
+        "delta_total": -138303.189744651,
+        "h95_delta_sum": 5828.00584014929,
+        "pct_change": -0.000331228230302284,
+        "h95_pct": 1.39577407013397e-05,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -138303.190200031,
+        "served_vs_printed_rel": 3.29261968265153e-09,
+        "served_vs_printed_abs": 0.000455379806226119
+      },
+      "display": "$-$138.3~thousand~US~tons",
+      "display_ci": "[$-$144.1, $-$132.5]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.035, $-$0.032]"
+    },
+    {
+      "id": "ladder_3_5",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.05,
+      "estimate_tons": -406.0392,
+      "h95_tons": 51.8471720436589,
+      "ci_lo_tons": -457.886372043659,
+      "ci_hi_tons": -354.192027956341,
+      "pct_estimate": -0.0011699194066,
+      "h95_pct": 0.000149387084498093,
+      "pct_ci_lo": -0.00131930649109809,
+      "pct_ci_hi": -0.00102053232210191,
+      "served": {
+        "label": "bus ladder 5% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 346659.923022377,
+        "delta_total": -406.037986591982,
+        "h95_delta_sum": 51.8471720436589,
+        "pct_change": -0.00116991590132197,
+        "h95_pct": 0.000149387084498093,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -406.0392,
+        "served_vs_printed_rel": 2.98840116416068e-06,
+        "served_vs_printed_abs": 0.00121340801797487
+      },
+      "display": "$-$406~US~tons",
+      "display_ci": "[$-$458, $-$354]~US~tons",
+      "display_pct_ci": "[$-$0.13, $-$0.10]"
+    },
+    {
+      "id": "ladder_110_5",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.05,
+      "estimate_tons": -10.2248,
+      "h95_tons": 4.4475474309271,
+      "ci_lo_tons": -14.6723474309271,
+      "ci_hi_tons": -5.7772525690729,
+      "pct_estimate": -0.0012667391718,
+      "h95_pct": 0.00055100199039559,
+      "pct_ci_lo": -0.00181774116219559,
+      "pct_ci_hi": -0.00071573718140441,
+      "served": {
+        "label": "bus ladder 5% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 8061.52248148948,
+        "delta_total": -10.2222825067356,
+        "h95_delta_sum": 4.4475474309271,
+        "pct_change": -0.00126642786728488,
+        "h95_pct": 0.00055100199039559,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -10.2248,
+        "served_vs_printed_rel": 0.000246214426140461,
+        "served_vs_printed_abs": 0.00251749326440098
+      },
+      "display": "$-$10.2~US~tons",
+      "display_ci": "[$-$14.7, $-$5.8]~US~tons",
+      "display_pct_ci": "[$-$0.2, $-$0.1]"
+    },
+    {
+      "id": "ladder_98_10",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.1,
+      "estimate_tons": -276606.375800013,
+      "h95_tons": 11656.011680298,
+      "ci_lo_tons": -288262.387480312,
+      "ci_hi_tons": -264950.364119715,
+      "pct_estimate": -0.00066245645177,
+      "h95_pct": 2.7915481402678e-05,
+      "pct_ci_lo": -0.000690371933172678,
+      "pct_ci_hi": -0.000634540970367322,
+      "served": {
+        "label": "bus ladder 10% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 417269898.090959,
+        "delta_total": -276606.379489303,
+        "h95_delta_sum": 11656.011680298,
+        "pct_change": -0.000662456460604567,
+        "h95_pct": 2.7915481402678e-05,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -276606.375800013,
+        "served_vs_printed_rel": 1.33376878598726e-08,
+        "served_vs_printed_abs": 0.0036892895004712
+      },
+      "display": "$-$276.6~thousand~US~tons",
+      "display_ci": "[$-$288.3, $-$265.0]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.07, $-$0.06]"
+    },
+    {
+      "id": "ladder_3_10",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.1,
+      "estimate_tons": -812.077,
+      "h95_tons": 103.694344087313,
+      "ci_lo_tons": -915.771344087313,
+      "ci_hi_tons": -708.382655912687,
+      "pct_estimate": -0.0023398347795,
+      "h95_pct": 0.000298774168996173,
+      "pct_ci_lo": -0.00263860894849617,
+      "pct_ci_hi": -0.00204106061050383,
+      "served": {
+        "label": "bus ladder 10% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 346253.885035785,
+        "delta_total": -812.075973183964,
+        "h95_delta_sum": 103.694344087313,
+        "pct_change": -0.00233983180264393,
+        "h95_pct": 0.000298774168996173,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -812.077,
+        "served_vs_printed_rel": 1.26443186540206e-06,
+        "served_vs_printed_abs": 0.00102681603596011
+      },
+      "display": "$-$812~US~tons",
+      "display_ci": "[$-$916, $-$708]~US~tons",
+      "display_pct_ci": "[$-$0.3, $-$0.2]"
+    },
+    {
+      "id": "ladder_110_10",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.1,
+      "estimate_tons": -20.4477,
+      "h95_tons": 8.89509486185377,
+      "ci_lo_tons": -29.3427948618538,
+      "ci_hi_tons": -11.5526051381462,
+      "pct_estimate": -0.0025332429547,
+      "h95_pct": 0.00110200398079113,
+      "pct_ci_lo": -0.00363524693549113,
+      "pct_ci_hi": -0.00143123897390887,
+      "served": {
+        "label": "bus ladder 10% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 8051.30019898275,
+        "delta_total": -20.4445650134703,
+        "h95_delta_sum": 8.89509486185377,
+        "pct_change": -0.00253285573456964,
+        "h95_pct": 0.00110200398079113,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -20.4477,
+        "served_vs_printed_rel": 0.000153317318314611,
+        "served_vs_printed_abs": 0.00313498652970168
+      },
+      "display": "$-$20.4~US~tons",
+      "display_ci": "[$-$29.3, $-$11.6]~US~tons",
+      "display_pct_ci": "[$-$0.4, $-$0.1]"
+    },
+    {
+      "id": "ladder_98_25",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.25,
+      "estimate_tons": -691515.949200034,
+      "h95_tons": 29140.0292007449,
+      "ci_lo_tons": -720655.978400779,
+      "ci_hi_tons": -662375.919999289,
+      "pct_estimate": -0.0016561411526,
+      "h95_pct": 6.97887035066946e-05,
+      "pct_ci_lo": -0.00172592985610669,
+      "pct_ci_hi": -0.00158635244909331,
+      "served": {
+        "label": "bus ladder 25% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 416854988.521725,
+        "delta_total": -691515.948723316,
+        "h95_delta_sum": 29140.0292007449,
+        "pct_change": -0.00165614115151156,
+        "h95_pct": 6.97887035066946e-05,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -691515.949200034,
+        "served_vs_printed_rel": 6.89381325616133e-10,
+        "served_vs_printed_abs": 0.000476718181744218
+      },
+      "display": "$-$691.5~thousand~US~tons",
+      "display_ci": "[$-$720.7, $-$662.4]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.17, $-$0.16]"
+    },
+    {
+      "id": "ladder_3_25",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.25,
+      "estimate_tons": -2030.1888,
+      "h95_tons": 259.23586021828,
+      "ci_lo_tons": -2289.42466021828,
+      "ci_hi_tons": -1770.95293978172,
+      "pct_estimate": -0.0058495762879,
+      "h95_pct": 0.000746935422490426,
+      "pct_ci_lo": -0.00659651171039043,
+      "pct_ci_hi": -0.00510264086540957,
+      "served": {
+        "label": "bus ladder 25% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 345035.771076009,
+        "delta_total": -2030.18993295997,
+        "h95_delta_sum": 259.23586021828,
+        "pct_change": -0.00584957950661,
+        "h95_pct": 0.000746935422490426,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -2030.1888,
+        "served_vs_printed_rel": 5.58056457687058e-07,
+        "served_vs_printed_abs": 0.00113295997016394
+      },
+      "display": "$-$2,030~US~tons",
+      "display_ci": "[$-$2,289, $-$1,771]~US~tons",
+      "display_pct_ci": "[$-$0.7, $-$0.5]"
+    },
+    {
+      "id": "ladder_110_25",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.25,
+      "estimate_tons": -51.1122,
+      "h95_tons": 22.2377371546343,
+      "ci_lo_tons": -73.3499371546343,
+      "ci_hi_tons": -28.8744628453657,
+      "pct_estimate": -0.00633223397,
+      "h95_pct": 0.0027550099519778,
+      "pct_ci_lo": -0.0090872439219778,
+      "pct_ci_hi": -0.0035772240180222,
+      "served": {
+        "label": "bus ladder 25% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 8020.63335146254,
+        "delta_total": -51.1114125336744,
+        "h95_delta_sum": 22.2377371546343,
+        "pct_change": -0.00633213933642394,
+        "h95_pct": 0.0027550099519778,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -51.1122,
+        "served_vs_printed_rel": 1.54066216207612e-05,
+        "served_vs_printed_abs": 0.000787466325604669
+      },
+      "display": "$-$51.1~US~tons",
+      "display_ci": "[$-$73.3, $-$28.9]~US~tons",
+      "display_pct_ci": "[$-$0.9, $-$0.4]"
+    },
+    {
+      "id": "ladder_98_50",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 0.5,
+      "estimate_tons": -1383031.8976,
+      "h95_tons": 58280.0584014895,
+      "ci_lo_tons": -1441311.95600148,
+      "ci_hi_tons": -1324751.83919851,
+      "pct_estimate": -0.0033122823034,
+      "h95_pct": 0.000139577407013389,
+      "pct_ci_lo": -0.00345185971041339,
+      "pct_ci_hi": -0.00317270489638661,
+      "served": {
+        "label": "bus ladder 50% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 416163472.573002,
+        "delta_total": -1383031.89744669,
+        "h95_delta_sum": 58280.0584014895,
+        "pct_change": -0.00331228230302327,
+        "h95_pct": 0.000139577407013389,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -1383031.8976,
+        "served_vs_printed_rel": 1.10847220591319e-10,
+        "served_vs_printed_abs": 0.000153305241838098
+      },
+      "display": "$-$1,383.0~thousand~US~tons",
+      "display_ci": "[$-$1,441.3, $-$1,324.8]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.35, $-$0.32]"
+    },
+    {
+      "id": "ladder_3_50",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 0.5,
+      "estimate_tons": -4060.3805,
+      "h95_tons": 518.471720436559,
+      "ci_lo_tons": -4578.85222043656,
+      "ci_hi_tons": -3541.90877956344,
+      "pct_estimate": -0.011699160932,
+      "h95_pct": 0.00149387084498085,
+      "pct_ci_lo": -0.0131930317769809,
+      "pct_ci_hi": -0.0102052900870191,
+      "served": {
+        "label": "bus ladder 50% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 343005.581143049,
+        "delta_total": -4060.37986591988,
+        "h95_delta_sum": 518.471720436559,
+        "pct_change": -0.0116991590132198,
+        "h95_pct": 0.00149387084498085,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -4060.3805,
+        "served_vs_printed_rel": 1.56162734036301e-07,
+        "served_vs_printed_abs": 0.000634080120107683
+      },
+      "display": "$-$4,060~US~tons",
+      "display_ci": "[$-$4,579, $-$3,542]~US~tons",
+      "display_pct_ci": "[$-$1.3, $-$1.0]"
+    },
+    {
+      "id": "ladder_110_50",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 0.5,
+      "estimate_tons": -102.2278,
+      "h95_tons": 44.4754743092684,
+      "ci_lo_tons": -146.703274309268,
+      "ci_hi_tons": -57.7523256907316,
+      "pct_estimate": -0.012664889162,
+      "h95_pct": 0.00551001990395558,
+      "pct_ci_lo": -0.0181749090659556,
+      "pct_ci_hi": -0.00715486925804442,
+      "served": {
+        "label": "bus ladder 50% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 7969.52193892887,
+        "delta_total": -102.222825067349,
+        "h95_delta_sum": 44.4754743092684,
+        "pct_change": -0.0126642786728479,
+        "h95_pct": 0.00551001990395558,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 2400,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -102.2278,
+        "served_vs_printed_rel": 4.86651639866588e-05,
+        "served_vs_printed_abs": 0.00497493265099536
+      },
+      "display": "$-$102.2~US~tons",
+      "display_ci": "[$-$146.7, $-$57.8]~US~tons",
+      "display_pct_ci": "[$-$1.8, $-$0.7]"
+    },
+    {
+      "id": "ladder_98_100",
+      "kind": "delta",
+      "pollutant": "98",
+      "cut": 1,
+      "estimate_tons": -2766063.79449999,
+      "h95_tons": 116560.116802979,
+      "ci_lo_tons": -2882623.91130297,
+      "ci_hi_tons": -2649503.67769701,
+      "pct_estimate": -0.0066245646051,
+      "h95_pct": 0.000279154814026777,
+      "pct_ci_lo": -0.00690371941912678,
+      "pct_ci_hi": -0.00634540979107322,
+      "served": {
+        "label": "bus ladder 100% electric 98",
+        "pollutant": "98",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 417546504.470449,
+        "scen_total": 414780440.675555,
+        "delta_total": -2766063.79489344,
+        "h95_delta_sum": 116560.116802979,
+        "pct_change": -0.00662456460604667,
+        "h95_pct": 0.000279154814026777,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "independent": 1200,
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 1200,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -2766063.79449999,
+        "served_vs_printed_rel": 1.42240585938177e-10,
+        "served_vs_printed_abs": 0.000393446534872055
+      },
+      "display": "$-$2,766.1~thousand~US~tons",
+      "display_ci": "[$-$2,882.6, $-$2,649.5]~thousand~US~tons",
+      "display_pct_ci": "[$-$0.7, $-$0.6]"
+    },
+    {
+      "id": "ladder_3_100",
+      "kind": "delta",
+      "pollutant": "3",
+      "cut": 1,
+      "estimate_tons": -8120.76,
+      "h95_tons": 1036.94344087312,
+      "ci_lo_tons": -9157.70344087312,
+      "ci_hi_tons": -7083.81655912688,
+      "pct_estimate": -0.023398318982,
+      "h95_pct": 0.00298774168996169,
+      "pct_ci_lo": -0.0263860606719617,
+      "pct_ci_hi": -0.0204105772920383,
+      "served": {
+        "label": "bus ladder 100% electric 3",
+        "pollutant": "3",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 347065.961008969,
+        "scen_total": 338945.201277129,
+        "delta_total": -8120.75973183982,
+        "h95_delta_sum": 1036.94344087312,
+        "pct_change": -0.0233983180264398,
+        "h95_pct": 0.00298774168996169,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "independent": 1200,
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 1200,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -8120.76,
+        "served_vs_printed_rel": 3.30215620194401e-08,
+        "served_vs_printed_abs": 0.000268160179984989
+      },
+      "display": "$-$8,121~US~tons",
+      "display_ci": "[$-$9,158, $-$7,084]~US~tons",
+      "display_pct_ci": "[$-$2.6, $-$2.0]"
+    },
+    {
+      "id": "ladder_110_100",
+      "kind": "delta",
+      "pollutant": "110",
+      "cut": 1,
+      "estimate_tons": -204.4483,
+      "h95_tons": 88.9509486185367,
+      "ci_lo_tons": -293.399248618537,
+      "ci_hi_tons": -115.497351381463,
+      "pct_estimate": -0.025328873936,
+      "h95_pct": 0.0110200398079111,
+      "pct_ci_lo": -0.0363489137439111,
+      "pct_ci_hi": -0.0143088341280889,
+      "served": {
+        "label": "bus ladder 100% electric 110",
+        "pollutant": "110",
+        "endpoint": "POST /predict/delta",
+        "n_rows_baseline": 27950,
+        "n_rows_scenario": 27950,
+        "base_total": 8071.74476399622,
+        "scen_total": 7867.29911386152,
+        "delta_total": -204.445650134699,
+        "h95_delta_sum": 88.9509486185367,
+        "pct_change": -0.0253285573456959,
+        "h95_pct": 0.0110200398079111,
+        "band_method": "split_conformal_abs_q95",
+        "rule": {
+          "independent": 1200,
+          "pop_x_dvehicles": 600,
+          "rate_x_dvmt": 1200,
+          "unchanged": 24950
+        },
+        "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+        "printed_estimate": -204.4483,
+        "served_vs_printed_rel": 1.29610532392834e-05,
+        "served_vs_printed_abs": 0.00264986530098099
+      },
+      "display": "$-$204.4~US~tons",
+      "display_ci": "[$-$293.4, $-$115.5]~US~tons",
+      "display_pct_ci": "[$-$3.6, $-$1.4]"
+    }
+  ],
+  "predict_batch_se": {
+    "label": "example rows (GET /predict/example)",
+    "pollutant": "98",
+    "endpoint": "POST /predict/batch (se in body)",
+    "n_rows": 5,
+    "n_chunks": 1,
+    "chunk_size": 50000,
+    "chunk_h95_sum": 1401.72341756871,
+    "h95_sum": 1401.72341756871,
+    "pred_sum": 5798.3332,
+    "band_method": "split_conformal_abs_q95",
+    "h95_grain": {
+      "fueltype_x_sourcetype_x_roadtype": 5
+    },
+    "h95_method": {
+      "rate_band": 5
+    },
+    "interval": "95% prediction interval from split conformal bands: each row's half-width is the 95th percentile of held-out misses for its fuel, vehicle and road group (finest group with at least 10,000 held-out rows), scaled by the row's vehicle-miles where it has travel. Totals pool rows as independent: the half-width is the root of the sum of squared row half-widths."
+  },
+  "image": "unknown",
+  "snapshot_fingerprint": "71f85c39bcde9faa",
+  "split_fingerprint": "0b570c8c5e33eec1",
+  "n_floor": 10000,
+  "n_val_total": 5964816,
+  "live_api_ok": true,
+  "api_base_is_local": false,
+  "band_table_generated_at": "2026-10-05 18:34:59.873416",
+  "served_deltas": {
+    "bus_98_100": {
+      "label": "bus ladder 100% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 414780440.675555,
+      "delta_total": -2766063.79489344,
+      "h95_delta_sum": 116560.116802979,
+      "pct_change": -0.00662456460604667,
+      "h95_pct": 0.000279154814026777,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "independent": 1200,
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 1200,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -2766063.79449999,
+      "served_vs_printed_rel": 1.42240585938177e-10,
+      "served_vs_printed_abs": 0.000393446534872055
+    },
+    "bus_98_1": {
+      "label": "bus ladder 1% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 417518843.8325,
+      "delta_total": -27660.6379489303,
+      "h95_delta_sum": 1165.6011680302,
+      "pct_change": -6.62456460604567e-05,
+      "h95_pct": 2.79154814026874e-06,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -27660.6392999887,
+      "served_vs_printed_rel": 4.88440771305969e-08,
+      "served_vs_printed_abs": 0.00135105839945027
+    },
+    "bus_110_10": {
+      "label": "bus ladder 10% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 8051.30019898275,
+      "delta_total": -20.4445650134703,
+      "h95_delta_sum": 8.89509486185377,
+      "pct_change": -0.00253285573456964,
+      "h95_pct": 0.00110200398079113,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -20.4477,
+      "served_vs_printed_rel": 0.000153317318314611,
+      "served_vs_printed_abs": 0.00313498652970168
+    },
+    "bus_3_50": {
+      "label": "bus ladder 50% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 343005.581143049,
+      "delta_total": -4060.37986591988,
+      "h95_delta_sum": 518.471720436559,
+      "pct_change": -0.0116991590132198,
+      "h95_pct": 0.00149387084498085,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -4060.3805,
+      "served_vs_printed_rel": 1.56162734036301e-07,
+      "served_vs_printed_abs": 0.000634080120107683
+    },
+    "bus_98_5": {
+      "label": "bus ladder 5% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 417408201.280704,
+      "delta_total": -138303.189744651,
+      "h95_delta_sum": 5828.00584014929,
+      "pct_change": -0.000331228230302284,
+      "h95_pct": 1.39577407013397e-05,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -138303.190200031,
+      "served_vs_printed_rel": 3.29261968265153e-09,
+      "served_vs_printed_abs": 0.000455379806226119
+    },
+    "bus_110_100": {
+      "label": "bus ladder 100% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 7867.29911386152,
+      "delta_total": -204.445650134699,
+      "h95_delta_sum": 88.9509486185367,
+      "pct_change": -0.0253285573456959,
+      "h95_pct": 0.0110200398079111,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "independent": 1200,
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 1200,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -204.4483,
+      "served_vs_printed_rel": 1.29610532392834e-05,
+      "served_vs_printed_abs": 0.00264986530098099
+    },
+    "bus_110_1": {
+      "label": "bus ladder 1% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 8069.70030749487,
+      "delta_total": -2.04445650134767,
+      "h95_delta_sum": 0.889509486185688,
+      "pct_change": -0.000253285573457043,
+      "h95_pct": 0.000110200398079151,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -2.046,
+      "served_vs_printed_rel": 0.000754398168294205,
+      "served_vs_printed_abs": 0.00154349865232994
+    },
+    "bus_98_25": {
+      "label": "bus ladder 25% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 416854988.521725,
+      "delta_total": -691515.948723316,
+      "h95_delta_sum": 29140.0292007449,
+      "pct_change": -0.00165614115151156,
+      "h95_pct": 6.97887035066946e-05,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -691515.949200034,
+      "served_vs_printed_rel": 6.89381325616133e-10,
+      "served_vs_printed_abs": 0.000476718181744218
+    },
+    "tx_110_5": {
+      "label": "Texas top-5 passenger-car cut 5% 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 1127.22428498586,
+      "scen_total": 1118.5414672173,
+      "delta_total": -8.68281776856907,
+      "h95_delta_sum": 1.2301514763635,
+      "pct_change": -0.00770283064712179,
+      "h95_pct": 0.00109131030332524,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -8.6829,
+      "served_vs_printed_rel": 9.47050304971094e-06,
+      "served_vs_printed_abs": 8.22314309303351e-05
+    },
+    "bus_98_50": {
+      "label": "bus ladder 50% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 416163472.573002,
+      "delta_total": -1383031.89744669,
+      "h95_delta_sum": 58280.0584014895,
+      "pct_change": -0.00331228230302327,
+      "h95_pct": 0.000139577407013389,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -1383031.8976,
+      "served_vs_printed_rel": 1.10847220591319e-10,
+      "served_vs_printed_abs": 0.000153305241838098
+    },
+    "bus_110_5": {
+      "label": "bus ladder 5% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 8061.52248148948,
+      "delta_total": -10.2222825067356,
+      "h95_delta_sum": 4.4475474309271,
+      "pct_change": -0.00126642786728488,
+      "h95_pct": 0.00055100199039559,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -10.2248,
+      "served_vs_printed_rel": 0.000246214426140461,
+      "served_vs_printed_abs": 0.00251749326440098
+    },
+    "tx_98_10": {
+      "label": "Texas top-5 passenger-car cut 10% 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 60036699.1362401,
+      "scen_total": 58522572.0812484,
+      "delta_total": -1514127.05499163,
+      "h95_delta_sum": 13367.7382786289,
+      "pct_change": -0.0252200250309507,
+      "h95_pct": 0.000222659447820303,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -1514127.0549,
+      "served_vs_printed_rel": 6.05179707325778e-11,
+      "served_vs_printed_abs": 9.16318967938423e-05
+    },
+    "bus_3_25": {
+      "label": "bus ladder 25% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 345035.771076009,
+      "delta_total": -2030.18993295997,
+      "h95_delta_sum": 259.23586021828,
+      "pct_change": -0.00584957950661,
+      "h95_pct": 0.000746935422490426,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -2030.1888,
+      "served_vs_printed_rel": 5.58056457687058e-07,
+      "served_vs_printed_abs": 0.00113295997016394
+    },
+    "bus_110_50": {
+      "label": "bus ladder 50% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 7969.52193892887,
+      "delta_total": -102.222825067349,
+      "h95_delta_sum": 44.4754743092684,
+      "pct_change": -0.0126642786728479,
+      "h95_pct": 0.00551001990395558,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -102.2278,
+      "served_vs_printed_rel": 4.86651639866588e-05,
+      "served_vs_printed_abs": 0.00497493265099536
+    },
+    "bus_3_100": {
+      "label": "bus ladder 100% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 338945.201277129,
+      "delta_total": -8120.75973183982,
+      "h95_delta_sum": 1036.94344087312,
+      "pct_change": -0.0233983180264398,
+      "h95_pct": 0.00298774168996169,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "independent": 1200,
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 1200,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -8120.76,
+      "served_vs_printed_rel": 3.30215620194401e-08,
+      "served_vs_printed_abs": 0.000268160179984989
+    },
+    "bus_98_10": {
+      "label": "bus ladder 10% electric 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 417546504.470449,
+      "scen_total": 417269898.090959,
+      "delta_total": -276606.379489303,
+      "h95_delta_sum": 11656.011680298,
+      "pct_change": -0.000662456460604567,
+      "h95_pct": 2.7915481402678e-05,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -276606.375800013,
+      "served_vs_printed_rel": 1.33376878598726e-08,
+      "served_vs_printed_abs": 0.0036892895004712
+    },
+    "bus_3_1": {
+      "label": "bus ladder 1% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 346984.753411651,
+      "delta_total": -81.2075973183964,
+      "h95_delta_sum": 10.3694344087348,
+      "pct_change": -0.000233983180264393,
+      "h95_pct": 2.98774168996275e-05,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -81.2085,
+      "served_vs_printed_rel": 1.11156049379747e-05,
+      "served_vs_printed_abs": 0.000902681603605515
+    },
+    "tx_110_10": {
+      "label": "Texas top-5 passenger-car cut 10% 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 1127.22428498586,
+      "scen_total": 1109.85864944873,
+      "delta_total": -17.3656355371384,
+      "h95_delta_sum": 2.460302952727,
+      "pct_change": -0.0154056612942438,
+      "h95_pct": 0.00218262060665048,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -17.3661,
+      "served_vs_printed_rel": 2.67453752771562e-05,
+      "served_vs_printed_abs": 0.000464462861600623
+    },
+    "bus_110_25": {
+      "label": "bus ladder 25% electric 110",
+      "pollutant": "110",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 8071.74476399622,
+      "scen_total": 8020.63335146254,
+      "delta_total": -51.1114125336744,
+      "h95_delta_sum": 22.2377371546343,
+      "pct_change": -0.00633213933642394,
+      "h95_pct": 0.0027550099519778,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -51.1122,
+      "served_vs_printed_rel": 1.54066216207612e-05,
+      "served_vs_printed_abs": 0.000787466325604669
+    },
+    "bus_3_10": {
+      "label": "bus ladder 10% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 346253.885035785,
+      "delta_total": -812.075973183964,
+      "h95_delta_sum": 103.694344087313,
+      "pct_change": -0.00233983180264393,
+      "h95_pct": 0.000298774168996173,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -812.077,
+      "served_vs_printed_rel": 1.26443186540206e-06,
+      "served_vs_printed_abs": 0.00102681603596011
+    },
+    "bus_3_5": {
+      "label": "bus ladder 5% electric 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 27950,
+      "n_rows_scenario": 27950,
+      "base_total": 347065.961008969,
+      "scen_total": 346659.923022377,
+      "delta_total": -406.037986591982,
+      "h95_delta_sum": 51.8471720436589,
+      "pct_change": -0.00116991590132197,
+      "h95_pct": 0.000149387084498093,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 600,
+        "rate_x_dvmt": 2400,
+        "unchanged": 24950
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -406.0392,
+      "served_vs_printed_rel": 2.98840116416068e-06,
+      "served_vs_printed_abs": 0.00121340801797487
+    },
+    "tx_3_5": {
+      "label": "Texas top-5 passenger-car cut 5% 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 47469.4968573263,
+      "scen_total": 47209.2125622574,
+      "delta_total": -260.28429506893,
+      "h95_delta_sum": 22.6172427434048,
+      "pct_change": -0.00548319051813919,
+      "h95_pct": 0.000476458446808124,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -260.2839,
+      "served_vs_printed_rel": 1.51783852172214e-06,
+      "served_vs_printed_abs": 0.000395068930004072
+    },
+    "tx_98_5": {
+      "label": "Texas top-5 passenger-car cut 5% 98",
+      "pollutant": "98",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 60036699.1362401,
+      "scen_total": 59279635.6087443,
+      "delta_total": -757063.527495816,
+      "h95_delta_sum": 6683.86913931444,
+      "pct_change": -0.0126100125154754,
+      "h95_pct": 0.000111329723910151,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -757063.527800001,
+      "served_vs_printed_rel": 4.01796140094776e-10,
+      "served_vs_printed_abs": 0.000304185203276575
+    },
+    "tx_3_10": {
+      "label": "Texas top-5 passenger-car cut 10% 3",
+      "pollutant": "3",
+      "endpoint": "POST /predict/delta",
+      "n_rows_baseline": 2795,
+      "n_rows_scenario": 2795,
+      "base_total": 47469.4968573263,
+      "scen_total": 46948.9282671885,
+      "delta_total": -520.56859013786,
+      "h95_delta_sum": 45.2344854868099,
+      "pct_change": -0.0109663810362784,
+      "h95_pct": 0.000952916893616252,
+      "band_method": "split_conformal_abs_q95",
+      "rule": {
+        "pop_x_dvehicles": 20,
+        "rate_x_dvmt": 80,
+        "unchanged": 2695
+      },
+      "interval": "95% interval on the change, row by row on the six keys: unchanged rows contribute zero, rows with travel on both sides contribute the group's rate band times the change in vehicle-miles, rows without travel on both sides contribute the group's per-vehicle band times the change in vehicles, and rows on one side only or crossing zero travel combine both sides' bands as independent; rows pool as the root of the sum of squares, and the percent interval divides by the baseline total.",
+      "printed_estimate": -520.5682,
+      "served_vs_printed_rel": 7.49446201275579e-07,
+      "served_vs_printed_abs": 0.000390137859994866
+    }
+  }
+}

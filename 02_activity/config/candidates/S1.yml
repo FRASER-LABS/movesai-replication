@@ -1,0 +1,15 @@
+# S1 miles: P4f's NEI correction (source type x fuel) on stage 1 S1a; the correction stays county-level and constant across a county's tracts
+label: S1a shape x NEI correction (source type x fuel), fast
+hypothesis: "P4f's two-model form on a stage 1 learned from aggregate outputs (S1a) keeps today's county accuracy, and because the NEI correction is constant within a county cell, tract sums inherit S1a's adding-up."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: S1a
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500
+  learning_rate: 0.15

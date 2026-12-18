@@ -1,0 +1,78 @@
+{
+  "note": "Strategy 1 speed round (docs/PLAN_STRATEGY1_SPEED_AND_FINALS_2026-12-14.md, tasks 4-5): quarter sample (selection), county fold 1. Read by compare_strategies.R, speed_strategies.R (STRATEGIES_JSON=strategies_speed.json OUT_TAG=_speed) and summarize_speed.R. *_cut: tree budget per stage applied after fitting (truncation). band_merge: lever L2 applied at prediction only (no refit): in each county, bands holding less than this share of its people are merged into a neighbouring band.",
+  "baseline": "today_cut",
+  "baseline_uncut": "today",
+  "strategies": {
+    "today": {
+      "vmt": "e47222de2762",
+      "vehicles": "6984ba56b487",
+      "lever": "reference",
+      "what": "today's new model (P4f miles: stage 1 C1f 718ded635e29 + NEI correction; P7 vehicles) refitted on the quarter sample; early-stopped trees, not cut"
+    },
+    "today_cut": {
+      "vmt": "e47222de2762",
+      "vehicles": "6984ba56b487",
+      "vmt_cut": 100,
+      "vehicles_cut": 75,
+      "lever": "baseline",
+      "what": "today's new model as served: the same runs cut to 100 trees per miles stage, 75 vehicles"
+    },
+    "S1g": {
+      "vmt": "e03da0f590ae",
+      "vehicles": "8758a87094eb",
+      "lever": "reference",
+      "what": "Strategy 1 fit 2: band rows at geometric band density, county-total loss (miles stage 1 d3c47448ddbe 155 trees + NEI correction 171; vehicles 273 trees)"
+    },
+    "S1g_m20": {
+      "vmt": "e03da0f590ae",
+      "vehicles": "8758a87094eb",
+      "band_merge": 0.2,
+      "lever": "L2 (no refit)",
+      "what": "Strategy 1 fit 2 predicted with bands under 20% of a county's people merged into a neighbour"
+    },
+    "S1gT": {
+      "vmt": "f657522cbbd3",
+      "vehicles": "c22cb53b5812",
+      "lever": "L1",
+      "what": "Strategy 1 fit 2 refitted with the tree limit set during fitting at learning rate 0.3: miles stage 1 S1gaT 73859c305a93 (at most 100 trees) + NEI correction S1gT (at most 100); vehicles S1gvT (at most 75)"
+    },
+    "S1gmT": {
+      "vmt": "368d24b9d4cd",
+      "vehicles": "c22cb53b5812",
+      "lever": "L1 + L4",
+      "what": "miles in one step: one band model with the county's NEI miles rate per person (source type x fuel) as an input, no NEI correction model, at most 100 trees, learning rate 0.3; vehicles S1gvT"
+    },
+    "S1gmT_m10": {
+      "vmt": "368d24b9d4cd",
+      "vehicles": "c22cb53b5812",
+      "band_merge": 0.1,
+      "lever": "L1 + L4 + L2 10% (no refit)",
+      "what": "S1gmT predicted with bands under 10% of a county's people merged"
+    },
+    "S1gmT_m20": {
+      "vmt": "368d24b9d4cd",
+      "vehicles": "c22cb53b5812",
+      "band_merge": 0.2,
+      "lever": "L1 + L4 + L2 20% (no refit)",
+      "what": "S1gmT predicted with bands under 20% of a county's people merged"
+    },
+    "S1gM": {
+      "vmt": "e080d8e8643f",
+      "vehicles": "73276a356ecf",
+      "lever": "L1 150/100",
+      "what": "Strategy 1 fit 2 refitted with the plan's second tree limit set during fitting at learning rate 0.2: miles stage 1 S1gaM 59c607e3e233 (at most 150 trees) + NEI correction S1gM (at most 150); vehicles S1gvM (at most 100)"
+    },
+    "S1gMs": {
+      "vmt": "e080d8e8643f",
+      "vehicles": "35c91fc35703",
+      "lever": "L1 150/100 + L3 (vehicles)",
+      "what": "miles as S1gM; vehicles S1gvS: smaller trees (15 leaves, at least 100 rows per leaf), at most 100 trees, learning rate 0.2"
+    },
+    "S1g_vM": {
+      "vmt": "e03da0f590ae",
+      "vehicles": "73276a356ecf",
+      "lever": "L1 (vehicles only)",
+      "what": "Strategy 1 fit 2 miles unchanged; vehicles S1gvM (at most 100 trees)"
+    }
+  }
+}

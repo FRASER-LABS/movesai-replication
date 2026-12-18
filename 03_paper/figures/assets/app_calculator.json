@@ -1,0 +1,119 @@
+{
+  "png": "assets/app_calculator.png",
+  "url": "https://movesai.org/#/scenarios?tab=calculator",
+  "base_url": "https://movesai.org/",
+  "http_status": 200,
+  "http_date_utc": "Tue, 15 Dec 2026 22:12:50 GMT",
+  "viewport": {
+    "width": 800,
+    "height": 1400
+  },
+  "css_zoom": 1.15,
+  "layout_width_css": 695.7,
+  "deviceScaleFactor": 3,
+  "layout": "desktop layout (phone layout starts below 768 px); viewport width 800 kept, CSS zoom on html",
+  "selectors_chosen": {
+    "pollutant": "CO₂e · CO₂ Equivalent (98)",
+    "year": "2026",
+    "scope": "STATE\nNY\n▾\nCOUNTY\nTompkins County, NY\n▾\n1 county/ies selected",
+    "dimension_filters": [
+      "SOURCE TYPE: — all —",
+      "FUEL TYPE: — all —",
+      "REG CLASS: — all —",
+      "ROAD TYPE: — all —"
+    ],
+    "display_expr": "CO₂ Equivalent (98) · 2026 · 1 county · NY",
+    "readout": "411.24K",
+    "unit": "411,236 US tons · 266 ms",
+    "cards": [
+      "Query · 1 county · NY1 counties266 ms2026CO₂eby overallPer-county mean ≈ 411,236 US tons",
+      "EMISSIONS · POLLUTANT 98 411.24K 411,236 US tons · CO₂e total",
+      "VEHICLES 84.58K 84,577 registered vehicles in scope",
+      "VEHICLE-MILES TRAVELED 869.65M 869,650,136 miles · avg 10,282 mi/vehicle"
+    ]
+  },
+  "crop_box_css": {
+    "x": 26,
+    "y": 77,
+    "width": 748,
+    "height": 466
+  },
+  "png_expected_px": [
+    2244,
+    1398
+  ],
+  "text_check": {
+    "appliedZoom": 1.15,
+    "smallest": [
+      {
+        "text": "Dimension filters",
+        "cls": "mono-lbl",
+        "px": 12.07
+      },
+      {
+        "text": "Source type",
+        "cls": "SPAN",
+        "px": 12.07
+      },
+      {
+        "text": "Fuel type",
+        "cls": "SPAN",
+        "px": 12.07
+      },
+      {
+        "text": "Reg class",
+        "cls": "SPAN",
+        "px": 12.07
+      },
+      {
+        "text": "Road type",
+        "cls": "SPAN",
+        "px": 12.07
+      }
+    ],
+    "nTextItems": 33,
+    "captured_css_width": 748,
+    "print_width_pt": 468,
+    "smallest_px": 12.07,
+    "smallest_pt": 7.55,
+    "pass_7pt": true
+  },
+  "css_overrides": "chrome hidden; pollutant, year and county selectors hidden (the result card names them); breakdown table hidden; four dimension filters in one row; three result cards (emissions, vehicles, VMT) in one row; query card hidden",
+  "boxes_px": {
+    "county_total_card": {
+      "left": 27.88,
+      "top": 28.61,
+      "right": 720.13,
+      "bottom": 154.05
+    },
+    "vehicle_filters_row": {
+      "left": 27.88,
+      "top": 200.89,
+      "right": 720.13,
+      "bottom": 264.84
+    },
+    "result_cards": [
+      {
+        "eyebrow": "Emissions · pollutant 98",
+        "left": 6.19,
+        "top": 311.81,
+        "right": 245.27,
+        "bottom": 460.11
+      },
+      {
+        "eyebrow": "Vehicles",
+        "left": 254.45,
+        "top": 311.81,
+        "right": 493.53,
+        "bottom": 460.11
+      },
+      {
+        "eyebrow": "Vehicle-miles traveled",
+        "left": 502.72,
+        "top": 311.81,
+        "right": 741.8,
+        "bottom": 460.11
+      }
+    ]
+  }
+}

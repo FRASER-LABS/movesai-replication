@@ -1,0 +1,18 @@
+# P4t: P4n with the correction model's weight flattened across source types (heavy trucks, plan A2 option b)
+# RULED OUT by Tim (2026-12-13): miles without road type rows "violates the goal of the system". Kept only to reproduce the recorded selection-sample runs.
+label: P4n, correction weight per source type
+hypothesis: "Weighting the correction model by exposure x (source type total)^-0.5 stops light vehicles dominating it, so heavy trucks (52, 53, 61, 62) are corrected toward their own NEI figure; the truck diagnostic found NEI and the table split trucks between source types the same way."
+target_kind: nei_correction
+nei_match: no_road
+road_split: default
+stage1_candidate: C1n
+weight:
+  kind: exposure
+  sourcetype_power: 0.5
+features:
+  only: [z, year, sourcetype, fueltype, regclass]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500
+  learning_rate: 0.15

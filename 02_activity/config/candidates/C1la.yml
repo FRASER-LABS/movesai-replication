@@ -1,0 +1,5 @@
+# C1la: C1 with land-area density (R2 comparison)
+label: Rate, land-area density
+hypothesis: "Using land-area density instead of population-weighted density changes the score little or not at all."
+features:
+  density: land_area

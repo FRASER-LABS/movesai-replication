@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Replication package for: Seconds-Scale County Emissions with MOVESAI for Climate and Air Quality Planning"
+type: software
+authors:
+  - given-names: "Timothy"
+    family-names: "Fraser"
+    name-suffix: "PhD"
+  - given-names: "Jonathan"
+    family-names: "Jaramillo"
+    name-suffix: "PhD"
+  - given-names: "Gengkun"
+    family-names: "Shao"
+  - given-names: "Ruiyang"
+    family-names: "Lu"
+  - given-names: "H. Oliver"
+    family-names: "Gao"
+    name-suffix: "PhD"
+repository-code: "https://github.com/FRASER-LABS/movesai-replication"
+license: MIT
+references:
+  - type: unpublished
+    title: "Seconds-Scale County Emissions with MOVESAI for Climate and Air Quality Planning"
+    status: submitted
+    authors:
+      - given-names: "Timothy"
+        family-names: "Fraser"
+        name-suffix: "PhD"
+      - given-names: "Jonathan"
+        family-names: "Jaramillo"
+        name-suffix: "PhD"
+      - given-names: "Gengkun"
+        family-names: "Shao"
+      - given-names: "Ruiyang"
+        family-names: "Lu"
+      - given-names: "H. Oliver"
+        family-names: "Gao"
+        name-suffix: "PhD"
+    year: 2026

@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "service": "movesai-ml-api",
+    "base_url": "https://<movesai-api>",
+    "instance_config_benchmarked": "AWS App Runner, 2 vCPU / 4096 MB, always-on (min instances=1, no scale-to-zero)",
+    "auth_header_used": "Authorization: Bearer <redacted, fetched from Secrets Manager movesai/ml-api-key>",
+    "pollutant": "98 (CO2e) - only pollutant with models loaded by default",
+    "suite": "Suite 3 of 3: APP CALCULATOR PATH",
+    "execution_order": "strictly sequential, ~5s pause between calls, no parallel curls; no 502s occurred (calculator-scope calls are cheap: 1-62 geoids)",
+    "code_read": [
+      "app/web/src/pages/scenarios/Calculator.tsx",
+      "app/web/src/hooks/useBaselineData.ts",
+      "app/web/src/api.ts",
+      "app/web/src/data/snapshots.ts",
+      "app/web/src/pages/scenarios/pickers.tsx"
+    ],
+    "call_shape_finding": {
+      "summary": "The Calculator is a single-shot lookup, NOT a scenario/perturbation tool. There is no /predict call and no 'modified fleet' input on this page - that mechanism (ConditionList, sequential per-year live calls) belongs to Timeseries.tsx, already benchmarked as Suite 2 (area.json). One Calculate click = at most ONE call to POST /emissions/baseline.",
+      "endpoint": "POST /emissions/baseline",
+      "body_shape": "{\"by\": \"overall\"|\"all\", \"data\": [{\"geoid\": <g>, \"year\": <y>, \"pollutant\": \"98\"}, ...]}  -- one row per selected county, all sharing the same year/pollutant",
+      "by_selection_logic": "Calculator.tsx: by = (any of sourcetype/fueltype/regclass/roadtype != 'all') ? 'all' : 'overall'. Default state has all four dimension filters at 'all', so the default/no-filter Calculate call uses by='overall' (NOT 'all', unlike Timeseries.tsx which defaults to 'all'). Applying any single dimension filter upgrades the request to by='all' and the UI filters the full detail response client-side.",
+      "trigger": "useBaselineData with autoLiveFetch:false -- a live call is fired ONLY by an explicit user click on the 'Calculate' button (fetchNow), never automatically on input change. In-grid unfiltered selections never show the button at all (rendered instantly from the client snapshot bundle instead).",
+      "client_snapshot_short_circuit": "CRITICAL: isSnapshotEligible(pollutant, year, by) in data/snapshots.ts returns true whenever by=='overall' AND (pollutant,year) exists in the bundled manifest (public/data/movesai-snapshots/snapshots-manifest.json), REGARDLESS of which/how many counties are selected. For pollutant 98 the manifest covers years [2000,2005,2010,2015,2020,2025,2026,2027,2028,2029,2030,2035,2040,2045,2050,2055,2060]. Calculator.tsx's own literal default state (pollutant=98, year=2025, geoid=36109, by=overall) is snapshot-eligible -- so on page load, and for any of those 17 years with no dimension filter, the app makes ZERO live API calls; it fetches a small static per-year JSON from the app's own asset host and filters it client-side ('Ready * from snapshot', no button shown). The live POST /emissions/baseline this suite benchmarks only fires when the user (a) picks a year NOT in that list, or (b) sets any dimension filter to non-'all' (forcing by=all, which is never snapshot-eligible), and then clicks Calculate."
+    },
+    "geoid_scopes_used": {
+      "default_scope": "36109 (Tompkins County, NY) - Calculator.tsx's own hardcoded initial state",
+      "big_scope": "36 (New York), all 62 counties - same set used by Suite 2's state sweep, selected via StateCountyPicker's state-scoped county multiselect (the largest scope pattern the Calculator UI itself exposes; there is no country-tier / 'all counties' shortcut on this page)"
+    },
+    "methodology_note_cache_contamination": "IMPORTANT: this suite ran after Suite 1 (country-tier, years 2021-2024/2031-2033) and Suite 2 (area sweep, geoid 36109 + all 62 NY counties, years 2016-2024). The on-disk/in-memory DETAIL cache is keyed by (fingerprint, pollutant, geoid, year) -- NOT by 'by' or by the wire-cache's full request shape. So a Calculator call at (geoid=36109, year=2019) after Suite 2 already computed that exact (geoid,year) pair is a DETAIL-CACHE HIT even though it is a fresh HTTP request with a fresh wire-cache key (different 'by' value, never seen bytes). We measured BOTH conditions explicitly: 'warm_detail_cache' (years already touched by Suite 1/2) and 'clean_genuine_compute' (years never touched by any prior probe in this session, confirmed via the stage breakdown -- warm calls skip straight from cache_lookup to aggregate; cold calls show the full activity.build_grid -> county_features -> join_features_and_priors -> predict_vehicles_and_vmt -> emissions.predict -> predict_detail chain)."
+  },
+  "raw_measurements": {
+    "warm_detail_cache_default_scope": [
+      { "label": "default_2017", "http_code": "200", "wall_s": 0.127921, "wire_bytes": 352, "decoded_bytes": 892, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "24", "server_total_ms": 16, "input_rows": 1, "output_rows": 1 },
+      { "label": "default_2019", "http_code": "200", "wall_s": 0.194473, "wire_bytes": 355, "decoded_bytes": 891, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "44", "server_total_ms": 34, "input_rows": 1, "output_rows": 1 },
+      { "label": "default_2023", "http_code": "200", "wall_s": 0.129596, "wire_bytes": 353, "decoded_bytes": 891, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "24", "server_total_ms": 16, "input_rows": 1, "output_rows": 1 },
+      { "label": "default_2023_repeat", "http_code": "200", "wall_s": 0.116913, "wire_bytes": 353, "decoded_bytes": 891, "wire_cache": "hit", "envoy_upstream_ms": "7", "server_total_ms_STALE": 16, "input_rows": 1, "output_rows": 1 }
+    ],
+    "warm_detail_cache_state_scope": [
+      { "label": "state_ny_2018", "http_code": "200", "wall_s": 0.173073, "wire_bytes": 1914, "decoded_bytes": 7882, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "50", "server_total_ms": 40, "input_rows": 62, "output_rows": 62 },
+      { "label": "state_ny_2020", "http_code": "200", "wall_s": 0.156953, "wire_bytes": 1908, "decoded_bytes": 7879, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "50", "server_total_ms": 39, "input_rows": 62, "output_rows": 62 },
+      { "label": "state_ny_2022", "http_code": "200", "wall_s": 0.181212, "wire_bytes": 1910, "decoded_bytes": 7883, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "64", "server_total_ms": 41, "input_rows": 62, "output_rows": 62 }
+    ],
+    "clean_genuine_compute_default_scope": [
+      { "label": "default_2025_snapshot", "http_code": "200", "wall_s": 0.355969, "wire_bytes": 469, "decoded_bytes": 1500, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "221", "server_total_ms": 210, "input_rows": 1, "output_rows": 1, "note": "This is the app's literal default YEAR (2025). Note: in the real running app this exact input never reaches this API - it is snapshot-eligible client-side (see call_shape_finding). Measured anyway to characterize server behavior; the stage breakdown confirms NO server-side country-snapshot shortcut engages for a 1-geoid request (no country_snapshot_load/serve stages present) - it pays full genuine LightGBM compute identically to a non-manifest year." },
+      { "label": "default_2027_snapshot_fresh", "http_code": "200", "wall_s": 0.370698, "wire_bytes": 467, "decoded_bytes": 1500, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "236", "server_total_ms": 225, "input_rows": 1, "output_rows": 1 },
+      { "label": "county_2030_fresh", "http_code": "200", "wall_s": 0.433766, "wire_bytes": 468, "decoded_bytes": 1500, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "217", "server_total_ms": 206, "input_rows": 1, "output_rows": 1 },
+      { "label": "default_2025_snapshot_repeat", "http_code": "200", "wall_s": 0.150191, "wire_bytes": 469, "decoded_bytes": 1500, "wire_cache": "hit", "envoy_upstream_ms": "6", "server_total_ms_STALE": 210, "input_rows": 1, "output_rows": 1 },
+      { "label": "county_2030_fresh_repeat", "http_code": "200", "wall_s": 0.107412, "wire_bytes": 468, "decoded_bytes": 1500, "wire_cache": "hit", "envoy_upstream_ms": "6", "server_total_ms_STALE": 206, "input_rows": 1, "output_rows": 1 }
+    ],
+    "clean_genuine_compute_state_scope": [
+      { "label": "state_2028_fresh", "http_code": "200", "wall_s": 0.768022, "wire_bytes": 2055, "decoded_bytes": 8517, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "615", "server_total_ms": 603, "input_rows": 62, "output_rows": 62 },
+      { "label": "state_2029_fresh", "http_code": "200", "wall_s": 0.722267, "wire_bytes": 2062, "decoded_bytes": 8515, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "615", "server_total_ms": 605, "input_rows": 62, "output_rows": 62 },
+      { "label": "state_2034_fresh", "http_code": "200", "wall_s": 0.732949, "wire_bytes": 2059, "decoded_bytes": 8515, "wire_cache": "miss_or_absent", "envoy_upstream_ms": "617", "server_total_ms": 606, "input_rows": 62, "output_rows": 62 }
+    ],
+    "stage_breakdown_sample_clean_county_call": {
+      "label": "default_2025_snapshot_repeat body (identical shape to default_2025_snapshot, stages shown are from the underlying compute captured pre-repeat)",
+      "stages": [
+        {"name":"parse_body","ms":1},
+        {"name":"normalize_input","ms":0},
+        {"name":"wire_cache_lookup","ms":0},
+        {"name":"dedupe_input","ms":2},
+        {"name":"agg_cache_lookup","ms":0},
+        {"name":"cache_lookup","ms":0},
+        {"name":"activity.runtime_load","ms":0},
+        {"name":"activity.build_grid","ms":7,"n_out":446},
+        {"name":"activity.county_features","ms":142,"n_out":348984},
+        {"name":"activity.join_features_and_priors","ms":23,"n_in":446,"n_out":446},
+        {"name":"activity.predict_vehicles_and_vmt","ms":12,"n_in":446,"n_out":446},
+        {"name":"emissions.to_factors","ms":0,"n_in":446,"n_out":446},
+        {"name":"emissions.predict","ms":7,"n_in":446},
+        {"name":"cache_store","ms":1,"n_in":446},
+        {"name":"predict_detail","ms":198,"n_in":1,"n_out":446},
+        {"name":"aggregate","ms":5,"n_in":446,"n_out":1},
+        {"name":"agg_cache_store","ms":0,"n_in":1},
+        {"name":"predict_default_emissions","ms":209,"n_in":1,"n_out":1}
+      ],
+      "note": "No country_snapshot_load/serve stage appears for a 1-geoid request even at a manifest/RDS-snapshot year -- confirms the server-side country-snapshot fast path (found in Suite 1) only engages for full country-tier (~3228 geoid) requests, not small-scope Calculator queries. activity.county_features (142-155ms) dominates: it appears to build features across the full national reference table (n_out=348984) regardless of how few geoids were requested, before joining down to the 446 detail rows for the 1 selected county."
+    }
+  },
+  "summary": {
+    "app_query_shape": {
+      "endpoint": "POST /emissions/baseline",
+      "calls_per_interaction": "Exactly 1 (or 0 if the selection is snapshot-eligible client-side) -- no separate baseline+scenario/perturbed pair; the Calculator has no fleet-modification input.",
+      "body_shape_default": "{\"by\":\"overall\",\"data\":[{\"geoid\":\"36109\",\"year\":<y>,\"pollutant\":\"98\"}]}",
+      "body_shape_state_scope": "{\"by\":\"overall\",\"data\":[{\"geoid\":<g>,\"year\":<y>,\"pollutant\":\"98\"}, ... x62]}"
+    },
+    "default_scope_1_county": {
+      "warm_detail_cache": {
+        "description": "Realistic when the same (geoid,year) was recently computed by any tab/user (Timeseries, Map, or an earlier Calculator query) sharing this backend process.",
+        "n_interactions": 3,
+        "years": [2017, 2019, 2023],
+        "server_total_ms": { "values": [16, 34, 16], "median": 16, "mean": 22.0, "stdev": 8.49 },
+        "total_interaction_wall_s": { "values": [0.127921, 0.194473, 0.129596], "median": 0.129596, "mean": 0.15, "stdev": 0.03 },
+        "envoy_upstream_ms": { "values": [24, 44, 24], "median": 24, "mean": 30.67, "stdev": 9.43 }
+      },
+      "clean_genuine_compute": {
+        "description": "First-ever query for that (pollutant, geoid, year) tuple on this process -- the true worst-case single-county Calculate click.",
+        "n_interactions": 3,
+        "years": [2025, 2027, 2030],
+        "server_total_ms": { "values": [210, 225, 206], "median": 210, "mean": 213.67, "stdev": 8.18 },
+        "total_interaction_wall_s": { "values": [0.355969, 0.370698, 0.433766], "median": 0.370698, "mean": 0.39, "stdev": 0.03 },
+        "envoy_upstream_ms": { "values": [221, 236, 217], "median": 221, "mean": 224.67, "stdev": 8.06 }
+      }
+    },
+    "big_scope_state_62_counties": {
+      "warm_detail_cache": {
+        "n_interactions": 3,
+        "years": [2018, 2020, 2022],
+        "server_total_ms": { "values": [40, 39, 41], "median": 40, "mean": 40.0, "stdev": 0.82 },
+        "total_interaction_wall_s": { "values": [0.173073, 0.156953, 0.181212], "median": 0.173073, "mean": 0.17, "stdev": 0.01 },
+        "envoy_upstream_ms": { "values": [50, 50, 64], "median": 50, "mean": 54.67, "stdev": 6.60 }
+      },
+      "clean_genuine_compute": {
+        "n_interactions": 3,
+        "years": [2028, 2029, 2034],
+        "server_total_ms": { "values": [603, 605, 606], "median": 605, "mean": 604.67, "stdev": 1.25 },
+        "total_interaction_wall_s": { "values": [0.768022, 0.722267, 0.732949], "median": 0.732949, "mean": 0.74, "stdev": 0.02 },
+        "envoy_upstream_ms": { "values": [615, 615, 617], "median": 615, "mean": 615.67, "stdev": 0.94 }
+      }
+    },
+    "cache_hit_repeats": {
+      "on_top_of_warm_detail_cache_call": {
+        "first_occurrence": { "label": "default_2023", "wall_s": 0.129596, "server_total_ms": 16 },
+        "repeat": { "label": "default_2023_repeat", "wall_s": 0.116913, "wire_cache_header": "hit", "envoy_upstream_service_time_ms": "7", "embedded_timing_total_ms_STALE": 16 }
+      },
+      "on_top_of_clean_genuine_compute_call": {
+        "first_occurrence": { "label": "county_2030_fresh", "wall_s": 0.433766, "server_total_ms": 206 },
+        "repeat": { "label": "county_2030_fresh_repeat", "wall_s": 0.107412, "wire_cache_header": "hit", "envoy_upstream_service_time_ms": "6", "embedded_timing_total_ms_STALE": 206 },
+        "note": "Cleanest wire-cache-hit demonstration in this suite: a genuine 434ms-wall/206ms-server call collapses to a 107ms-wall/6ms-envoy repeat -- honest handling time is the x-envoy-upstream-service-time header, not the stale embedded _timing.total_ms."
+      }
+    }
+  },
+  "anomalies": [
+    {
+      "type": "Calculator's default page-load interaction issues ZERO live API calls",
+      "detail": "Calculator.tsx's hardcoded initial state (pollutant=98, year=2025, geoid=36109, by=overall since no dimension filter is set) is snapshot-eligible per data/snapshots.ts: isSnapshotEligible() only checks by=='overall' and (pollutant,year) membership in the bundled manifest, independent of which geoids are selected. Pollutant 98's manifest covers 17 years including 2025. So on page load -- and for any of those 17 years with no filter -- useBaselineData renders instantly from a small static per-year JSON asset with source:'ready', no Calculate button shown, and no network request to this ML API at all. The live POST /emissions/baseline this suite benchmarks is only reachable via an off-grid year or a non-'all' dimension filter, followed by an explicit Calculate click (autoLiveFetch is false on this page).",
+      "recommendation": "None needed -- this is a real and effective cost-avoidance mechanism already built into the app. Worth knowing when reasoning about Calculator-tab load on this API: most casual default-year usage costs nothing server-side."
+    },
+    {
+      "type": "10-15x gap between 'warm detail cache' and 'clean genuine compute' for the SAME small-scope shape",
+      "detail": "Single-county calls: 16ms median (years already computed by Suite 1/2's earlier probes of the same geoid) vs 210ms median (years never touched by any prior probe). 62-county state calls: 40ms median (warm) vs 605ms median (clean). This is NOT the wire-byte cache (all of these were wire_cache:miss_or_absent / fresh request shapes) -- it is the deeper on-disk/in-memory DETAIL cache, keyed by (fingerprint, pollutant, geoid, year) independent of 'by' or aggregation shape (per CLAUDE.md's cache architecture table). A Timeseries or Map-tab query for a given (geoid,year) silently pre-warms every later Calculator query for that same (geoid,year), and vice versa, across ALL scopes and 'by' values sharing that geoid+year.",
+      "recommendation": "Informational -- this cross-endpoint cache sharing is a genuine capacity asset (repeat traffic across different UI tabs for the same year is cheap) but also means single-suite 'genuine compute' numbers are easy to accidentally contaminate with cache warmth from earlier probes in the same session; this suite deliberately isolated both conditions using years verified untouched by Suite 1/Suite 2/this suite's own earlier calls."
+    },
+    {
+      "type": "Server-side country-snapshot fast path does NOT engage for small-scope requests",
+      "detail": "Suite 1 found a 12.6x country-tier speedup at manifest/RDS-snapshot years (country_snapshot_load + country_snapshot_serve stages, bypassing LightGBM entirely). At Calculator scale (1 or 62 geoids) the stage breakdown for year=2025 and year=2027 (both RDS-snapshot years) shows NO country_snapshot_load/serve stage at all -- the full activity.build_grid -> ... -> predict_detail chain runs every time, at the same cost as non-snapshot years. The county_features stage (142-155ms) is a fixed cost that appears to scan/build features over the full national reference table (n_out~348,984) regardless of the 1-62 geoid request size.",
+      "recommendation": "None needed for Calculator sizing -- genuine-compute cost here is dominated by a fixed ~150-220ms floor (activity.county_features + predict_detail) that does not shrink further below single-county scope and does not benefit from the snapshot years the way country-tier requests do."
+    },
+    {
+      "type": "No 502s or instability -- Calculator-scope traffic is far below the capacity ceiling found in Suite 1",
+      "detail": "All 15 sequential calls in this suite (1-62 geoids each) returned HTTP 200 with zero retries. Even the largest genuine-compute call in this suite (62-county state, 605ms server) is ~33x cheaper in server time than Suite 1's country-tier cold-first-hit (20284ms) and orders of magnitude below the traffic pattern (6 consecutive full-country calls) that crashed the instance in Suite 1.",
+      "recommendation": "None needed -- reinforces that typical Calculator usage (single county to single state) poses no capacity risk to this instance size; the OOM risk documented in Suite 1 is specific to country-tier (~3200+ geoid) payloads."
+    }
+  ]
+}

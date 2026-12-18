@@ -1,0 +1,118 @@
+{
+  "schema": "movesai-rate-serving/1",
+  "version": "rate_v2.0",
+  "kind": "two-part-rate",
+  "pollutant": "100",
+  "source_run": "/opt/movesai-train/runs/100",
+  "smoke": false,
+  "subset": null,
+  "routing": "vmt>0 -> Part A (rate per mile); vmt==0 -> Part B (rate per vehicle)",
+  "clamp_nonneg": true,
+  "hardcoded_fueltype_output": {
+    "9": 0
+  },
+  "partA": {
+    "role": "rate",
+    "file": "partA.txt",
+    "features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "categorical_features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "link": "identity",
+    "reconstruct": "yhat = vmt * max(0, rate_hat)",
+    "training_weight": "vmt",
+    "cat_smooth": 1.0,
+    "cat_l2": 1.0,
+    "target_scale": 1.0,
+    "year_feature": "categorical",
+    "budgets_scored": [
+      50,
+      100,
+      150,
+      200,
+      300,
+      500
+    ],
+    "recommended_num_iteration": 50,
+    "file_contains_trees": 50
+  },
+  "partB": {
+    "role": "rate_per_vehicle",
+    "constant_zero": false,
+    "file": "partB.txt",
+    "features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "categorical_features": [
+      "geoid",
+      "year",
+      "sourcetype",
+      "fueltype",
+      "regclass",
+      "roadtype"
+    ],
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "link": "identity",
+    "reconstruct": "population_x_rate",
+    "reconstruct_formula": "yhat = vehicles * max(0, rate_hat)",
+    "training_rows": "vmt == 0 and vehicles > 0",
+    "training_weight": "vehicles",
+    "cat_smooth": 1.0,
+    "cat_l2": 1.0,
+    "budgets_scored": [
+      25,
+      50,
+      100,
+      200,
+      300,
+      500
+    ],
+    "recommended_num_iteration": 50,
+    "file_contains_trees": 50,
+    "selection_rule": "largest budget on the prefix curve passing G3 and G5 (B'/A' <= 2.0x); else the cheapest budget passing G3 with G5 FAIL (escalate)",
+    "full_booster_local": "partB_full.txt (all trained trees, local)"
+  },
+  "split": {
+    "seed": 42,
+    "ratio": 0.8,
+    "fingerprint": "0b570c8c5e33eec1",
+    "n_val": 5964816
+  },
+  "corpus": {
+    "path": "/opt/movesai-train/corpus/data1_v3.parquet",
+    "sha256": "31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844"
+  },
+  "sha256": {
+    "partA.txt": "c1eba37c6eb1195a0daa23648d53087ebd94133eeb6ae2098379d8a51e9403d5",
+    "partB.txt": "a6cc49fef40afa99bc52b3b0e2315e873b35cf7e5c735fe5e8e33a72afcdc9dc"
+  },
+  "gates_report": "report.json",
+  "gate_verdicts": {
+    "G1": "PASS",
+    "G2": "REPORTED (no threshold; plan D7)",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS"
+  },
+  "generated_at": "2026-10-05T16:18:03.216826+00:00"
+}

@@ -1,0 +1,5 @@
+# C3: C2 + log_area_land
+label: Rate + log_pop + log_area_land
+hypothesis: "Adding log land area on top of log population separates area from density and may sharpen rural and urban estimates."
+features:
+  extra: [log_pop, log_area_land]

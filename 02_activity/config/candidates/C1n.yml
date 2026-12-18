@@ -1,0 +1,7 @@
+# C1n: C1 at class grain (no road type rows), learning rate 0.15 -- speed (S1, S3); stage 1 for P4n
+# RULED OUT by Tim (2026-12-13): miles without road type rows "violates the goal of the system". Kept only to reproduce the recorded selection-sample runs.
+label: Rate, class grain, fast
+hypothesis: "Predicting miles per source type x fuel x class and splitting them between road types by the MOVES default afterwards (which the table already follows) cuts rows four times; a learning rate of 0.15 cuts trees about three times, at little cost in accuracy."
+road_split: default
+model:
+  learning_rate: 0.15

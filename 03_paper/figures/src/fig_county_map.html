@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>County map</title>
+<link rel="stylesheet" href="../lib/tokens.css">
+<link rel="stylesheet" href="../lib/figure.css">
+<script src="../lib/figure.js"></script>
+<style>
+  /* authored at 1400px: type floor 19px * 1400/940 = 28.3px. All text lives in the SVG,
+     whose 10,700-unit viewBox spans 1360px (7.868 units/px), so 30px = 236 units. */
+  #fig { width: 1400px; padding: 10px 20px 10px; }
+  #map { display: block; width: 1360px; height: auto; overflow: visible; }
+  #map path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+  #map .county path { stroke: var(--ink-muted); stroke-opacity: 0.45; stroke-width: 0.8px; }
+  #map .states path { fill: none; stroke: var(--ink-muted); stroke-width: 1.5px; }
+  #map .nation path { fill: none; stroke: var(--ink); stroke-width: 2px; }
+  #map .hl path.case { fill: none; stroke: var(--paper); stroke-width: 7px; }
+  #map .hl path.line { fill: none; stroke: var(--ink); stroke-width: 3.5px; }
+  .c1 { fill: var(--choro-1); } .c2 { fill: var(--choro-2); } .c3 { fill: var(--choro-3); }
+  .c4 { fill: var(--choro-4); } .c5 { fill: var(--choro-5); } .c6 { fill: var(--choro-6); }
+  .c7 { fill: var(--choro-7); } .c8 { fill: var(--choro-8); }
+  .na { fill: var(--paper); }   /* Puerto Rico: not supported, outlined by the state layer */
+  #map text { font-size: 236px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+  #map text.halo { paint-order: stroke; stroke: var(--paper); stroke-width: 6px; stroke-linejoin: round; }
+  #map text .nm { font-weight: 600; }
+  #map text.muted { fill: var(--ink-muted); }
+  #map line, #map polyline { vector-effect: non-scaling-stroke; }
+  #map .leader-case { stroke: var(--paper); stroke-width: 5px; fill: none; }
+  #map .leader { stroke: var(--ink); stroke-width: 1.5px; fill: none; }
+  #map .bars rect { stroke: var(--ink-muted); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+  #map .strip rect { stroke: var(--ink); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+  #map .axis line { stroke: var(--ink); stroke-width: 1.5px; }
+  #map .mark line { stroke: var(--ink); stroke-width: 1.5px; }
+  #map .mark line.case { stroke: var(--paper); stroke-width: 7px; }
+  #map .mark line.place { stroke-width: 3.5px; }      /* same weight as the map's highlight outlines */
+  #map .mark line.nat { stroke-width: 2px; stroke-dasharray: 7 5; }
+  #map text.nm { font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="fig">
+  <svg id="map" xmlns="http://www.w3.org/2000/svg" role="img"
+       aria-label="Choropleth of 2025 on-road CO2e per vehicle-mile by county, with a histogram of county rates"></svg>
+</div>
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  var M = window.FIGDATA && window.FIGDATA.map;
+  var svg = document.getElementById('map');
+  if (!M) { window.FIG_READY = true; return; }
+  var ST = M.stats, G = ST.g_per_us_ton;
+
+  /* layout constants (viewBox units; 1px = 7.353 units) */
+  var TOP = -120, EAST = 700, BOTTOM = 7560;  // outline headroom; Atlantic room for the NYC label; histogram floor
+  var vb = M.viewBox;
+  svg.setAttribute('viewBox', [vb[0], TOP, vb[2] + EAST, BOTTOM - TOP].join(' '));
+  /* Puerto Rico moves up into the open Atlantic east of Florida, clear of the histogram
+     that now sits in the Gulf (layout offset only; geometry and values unchanged). */
+  var SHIFT = { '72': [300, -1200] };
+
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    (parent || svg).appendChild(e); return e;
+  }
+
+  /* Classification follows the app's per-VMT map (scenarioMath.catDivergingColorScale on
+     emissions / vmt in US tons per mile): log1p, clipped to the 1st and 99th percentile of
+     county values, eight equal classes. At values near 5e-4 tons/mi log1p is the identity to
+     within 0.03%, so the classes are equal-width in grams per mile. */
+  var units = [];        // one entry per snapshot county (the pooled Alaska polygon contributes both parts)
+  M.counties.forEach(function (c) {
+    if (c.not_supported) return;   // Puerto Rico: not supported, no value
+    (c.parts || [c]).forEach(function (p) { units.push(p.emissions / p.vmt); });
+  });
+  var logs = units.map(function (v) { return Math.log1p(v); }).sort(function (a, b) { return a - b; });
+  var q01 = logs[Math.floor(logs.length * 0.01)], q99 = logs[Math.floor(logs.length * 0.99)];
+  var range = Math.max(1e-9, q99 - q01), K = 8;
+  function cls(tpm) {
+    var t = Math.min(1, Math.max(0, (Math.log1p(tpm) - q01) / range));
+    return Math.min(K - 1, Math.floor(t * K)) + 1;
+  }
+  var edgesG = [];       // interior class edges in g/mi
+  for (var j = 1; j < K; j++) edgesG.push(Math.expm1(q01 + (j / K) * range) * G);
+
+  /* ---- map ---- */
+  var gCounty = el('g', { 'class': 'county' }), gStates = el('g', { 'class': 'states' }),
+      gNation = el('g', { 'class': 'nation' }), gHl = el('g', { 'class': 'hl' });
+  function host(parent, region) {     // per-region wrapper carrying any inset offset
+    var s = SHIFT[region];
+    return s ? el('g', { transform: 'translate(' + s[0] + ',' + s[1] + ')' }, parent) : parent;
+  }
+  var hosts = [];
+  host.cache = function (parent, region) {
+    for (var i = 0; i < hosts.length; i++) if (hosts[i][0] === parent && hosts[i][1] === region) return hosts[i][2];
+    var g = host(parent, region); hosts.push([parent, region, g]); return g;
+  };
+  var nPaths = 0;
+  M.counties.forEach(function (c) {
+    var p = el('path', { d: c.d, 'class': c.not_supported ? 'na' : 'c' + cls(c.emissions / c.vmt),
+                         'data-geoid': c.covers ? c.covers.join(' ') : c.geoid },
+               host.cache(gCounty, String(c.geoid).slice(0, 2)));
+    nPaths++;
+  });
+  M.states.forEach(function (o) { el('path', { d: o.d }, host.cache(gStates, o.state)); });
+  M.nation.forEach(function (o) { el('path', { d: o.d }, host.cache(gNation, o.region)); });
+  var HL = {};
+  M.highlights.forEach(function (h) {
+    el('path', { d: h.d, 'class': 'case' }, gHl);
+    HL[h.key] = { h: h, path: el('path', { d: h.d, 'class': 'line' }, gHl) };
+  });
+  window.FIG_COUNT = { paths: nPaths, counties: units.length };
+
+  function gpm(x) { return Math.round(x).toLocaleString('en-US'); }
+  var UNIT = ' g/mi';
+
+  /* nearest point of a path to (x, y) */
+  function nearest(path, x, y) {
+    var L = path.getTotalLength(), best = null, bd = Infinity;
+    for (var s = 0; s <= 400; s++) {
+      var pt = path.getPointAtLength(L * s / 400), d = (pt.x - x) * (pt.x - x) + (pt.y - y) * (pt.y - y);
+      if (d < bd) { bd = d; best = pt; }
+    }
+    return best;
+  }
+  var gAnn = el('g', { 'class': 'ann' });
+  function callout(key, x, y, anchor, from, toMode) {
+    var h = HL[key].h;
+    var to;
+    if (toMode === 'edge') to = nearest(HL[key].path, from[0], from[1]);
+    else { var bb = HL[key].path.getBBox(); to = { x: bb.x + bb.width / 2, y: bb.y + bb.height / 2 }; }
+    var pts = from[0] + ',' + from[1] + ' ' + to.x + ',' + to.y;
+    el('polyline', { points: pts, 'class': 'leader-case' }, gAnn);
+    el('polyline', { points: pts, 'class': 'leader' }, gAnn);
+    var t = el('text', { x: x, y: y, 'text-anchor': anchor, 'class': 'halo' }, gAnn);
+    var a = el('tspan', { x: x, 'class': 'nm' }, t); a.textContent = h.label;
+    var b = el('tspan', { x: x, dy: 280 }, t); b.textContent = gpm(h.rate_g_per_mi) + UNIT;
+    return t;
+  }
+  /* labels sit in open ground (Ontario, the Atlantic) so the leaders stay short */
+  callout('tompkins', 6720, 550, 'start', [7560, 880], 'center');
+  callout('nyc', 9230, 2600, 'start', [9200, 2400], 'center');
+  /* Texas: label west of the state, below New Mexico, so the Gulf stays free for the histogram */
+  callout('texas', 2830, 5020, 'end', [2880, 4950], 'edge');
+
+  /* ---- distribution inset: histogram of county rates over a class-coloured strip ---- */
+  /* The inset sits in the Gulf of Mexico: the peak under Louisiana, the low tail under the
+     Florida Keys, the left tail east of the Texas tip. Its title stacks right-aligned over
+     the flat right tail, in the open Atlantic east of Florida. */
+  var X0 = 5300, X1 = 10300, LO = ST.min, HI = ST.max;
+  function xv(g) { return X0 + (g - LO) / (HI - LO) * (X1 - X0); }
+  var gIn = el('g', { 'class': 'inset' });
+  var BASE = 6600, BH = 820, ROWH = 290;
+
+  /* bins: half a class wide, aligned to the class edges, extended over the tails */
+  var w = (edgesG[K - 2] - edgesG[0]) / (K - 2) / 2, b0 = edgesG[0];
+  var bins = [];
+  for (var k = Math.floor((LO - b0) / w); b0 + k * w < HI; k++) bins.push([b0 + k * w, b0 + (k + 1) * w, 0]);
+  units.forEach(function (v) {
+    var g = v * G;
+    for (var i = 0; i < bins.length; i++) if (g >= bins[i][0] && (g < bins[i][1] || i === bins.length - 1)) { bins[i][2]++; break; }
+  });
+  var maxN = Math.max.apply(null, bins.map(function (b) { return b[2]; }));
+  var title = el('text', { x: X1, y: BASE - 100 - ROWH, 'text-anchor': 'end', 'class': 'halo' }, gIn);
+  title.innerHTML = 'CO<tspan dy="60" font-size="170">2</tspan><tspan dy="-60">e, grams</tspan>' +
+                    '<tspan x="' + X1 + '" dy="' + ROWH + '">per vehicle-mile</tspan>';
+  var gBars = el('g', { 'class': 'bars' }, gIn);
+  bins.forEach(function (b) {
+    if (!b[2]) return;
+    var a = Math.max(LO, b[0]), z = Math.min(HI, b[1]), hgt = b[2] / maxN * BH;
+    el('rect', { x: xv(a), y: BASE - hgt, width: xv(z) - xv(a), height: hgt,
+                 'class': 'c' + cls(((a + z) / 2) / G) }, gBars);
+  });
+  window.FIG_HIST = bins.map(function (b) { return b[2]; });
+  /* class strip = the legend */
+  var gS = el('g', { 'class': 'strip' }, gIn), SY = BASE + 20, SH = 170;
+  var cuts = [LO].concat(edgesG.filter(function (e) { return e > LO && e < HI; })).concat([HI]);
+  for (var c = 0; c < cuts.length - 1; c++)
+    el('rect', { x: xv(cuts[c]), y: SY, width: xv(cuts[c + 1]) - xv(cuts[c]), height: SH,
+                 'class': 'c' + cls(((cuts[c] + cuts[c + 1]) / 2) / G) }, gS);
+  /* axis: lowest county, the middle band, highest county */
+  var gAx = el('g', { 'class': 'axis' }, gIn), TY = SY + SH;
+  [[LO, 'start'], [ST.p05, 'middle'], [ST.p95, 'middle'], [HI, 'end']].forEach(function (t) {
+    el('line', { x1: xv(t[0]), x2: xv(t[0]), y1: TY, y2: TY + 70 }, gAx);
+    var tx = el('text', { x: xv(t[0]), y: TY + 285, 'text-anchor': t[1] }, gAx); tx.textContent = gpm(t[0]);
+  });
+  var BY = TY + 400;
+  el('polyline', { points: [xv(ST.p05), BY - 60, xv(ST.p05), BY, xv(ST.p95), BY, xv(ST.p95), BY - 60].join(' '),
+                   'class': 'leader' }, gAx);
+  var bl = el('text', { x: (xv(ST.p05) + xv(ST.p95)) / 2, y: BY + 250, 'text-anchor': 'middle', 'class': 'muted' }, gAx);
+  bl.textContent = 'middle ' + Math.round((ST.p_hi - ST.p_lo) * 100) + '% of counties';
+
+  /* markers: the three places (drawn like their map outlines) and the nation (dashed).
+     Two rows; each label flanks its own line on the side no other line reaches, so no
+     label is crossed by a line. Row/side are layout keys only; values come from FIGDATA. */
+  /* U.S. and Texas share one row just above the peak, on opposite sides of their lines;
+     Tompkins and NYC sit low over the short left tail, stacked so NYC's line stays under
+     the Tompkins label. lift = baseline height above the histogram floor (layout only). */
+  var PEAKROW = BH + 55;
+  var marks = [
+    { g: HL.tompkins.h.rate_g_per_mi, t: 'Tompkins', lift: 400, side: 'end' },
+    { g: ST.national_rate_g_per_mi, t: 'U.S. ' + gpm(ST.national_rate_g_per_mi), nat: true, lift: PEAKROW, side: 'end' },
+    { g: HL.nyc.h.rate_g_per_mi, t: 'NYC', lift: 400 - ROWH, side: 'end' },
+    { g: HL.texas.h.rate_g_per_mi, t: 'Texas', lift: PEAKROW, side: 'start' }
+  ];
+  var gM = el('g', { 'class': 'mark' }, gIn), gML = el('g', {}, gM);
+  marks.forEach(function (m) {
+    var x = xv(m.g), y = BASE - m.lift, top = y - 175;
+    if (!m.nat) el('line', { x1: x, x2: x, y1: top, y2: BASE, 'class': 'case' }, gM);
+    el('line', { x1: x, x2: x, y1: top, y2: BASE, 'class': m.nat ? 'nat' : 'place' }, gM);
+    var lab = el('text', { x: x + (m.side === 'start' ? 45 : -45), y: y, 'text-anchor': m.side,
+                           'class': 'halo' + (m.nat ? '' : ' nm') }, gML);
+    lab.textContent = m.t;
+  });
+  window.FIG_MARKS = marks;
+  window.FIG_READY = true;
+})();
+</script>
+</body>
+</html>

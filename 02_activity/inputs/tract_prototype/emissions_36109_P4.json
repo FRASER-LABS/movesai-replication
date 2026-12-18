@@ -1,0 +1,3825 @@
+{
+  "activity_variant": "per_person",
+  "interval_fields_used": "h95_sum",
+  "geoid": "36109",
+  "pollutant": "98",
+  "year": 2023,
+  "units_note": "not stated by API response",
+  "county_total": 403121.7327,
+  "county_h95_sum": 5041.96082641995,
+  "county_cars_of_error": {
+    "if_metric_tonnes": 1008.39216528399,
+    "if_us_short_tons": 914.797984281193
+  },
+  "county_by_sourcetype": {
+    "11": {
+      "total": 3331.4027,
+      "interval": 95.2458997994317,
+      "n_rows": 4,
+      "cars_of_error": {
+        "if_metric_tonnes": 19.0491799598863,
+        "if_us_short_tons": 17.2811253691227
+      }
+    },
+    "21": {
+      "total": 101228.1248,
+      "interval": 763.975500954069,
+      "n_rows": 16,
+      "cars_of_error": {
+        "if_metric_tonnes": 152.795100190814,
+        "if_us_short_tons": 138.613383239877
+      }
+    },
+    "31": {
+      "total": 174581.7119,
+      "interval": 4544.00643480742,
+      "n_rows": 28,
+      "cars_of_error": {
+        "if_metric_tonnes": 908.801286961483,
+        "if_us_short_tons": 824.450659223819
+      }
+    },
+    "32": {
+      "total": 14977.6691,
+      "interval": 429.875417714285,
+      "n_rows": 28,
+      "cars_of_error": {
+        "if_metric_tonnes": 85.975083542857,
+        "if_us_short_tons": 77.995283810305
+      }
+    },
+    "41": {
+      "total": 4220.0029,
+      "interval": 314.517060209974,
+      "n_rows": 40,
+      "cars_of_error": {
+        "if_metric_tonnes": 62.9034120419948,
+        "if_us_short_tons": 57.06501549843
+      }
+    },
+    "42": {
+      "total": 1765.3179,
+      "interval": 101.701922660817,
+      "n_rows": 40,
+      "cars_of_error": {
+        "if_metric_tonnes": 20.3403845321634,
+        "if_us_short_tons": 18.4524864533107
+      }
+    },
+    "43": {
+      "total": 5658.181,
+      "interval": 361.412288885293,
+      "n_rows": 44,
+      "cars_of_error": {
+        "if_metric_tonnes": 72.2824577770585,
+        "if_us_short_tons": 65.5735426650418
+      }
+    },
+    "51": {
+      "total": 2746.9582,
+      "interval": 132.053968602736,
+      "n_rows": 36,
+      "cars_of_error": {
+        "if_metric_tonnes": 26.4107937205471,
+        "if_us_short_tons": 23.9594690345682
+      }
+    },
+    "52": {
+      "total": 48768.1602,
+      "interval": 1407.70847355843,
+      "n_rows": 52,
+      "cars_of_error": {
+        "if_metric_tonnes": 281.541694711686,
+        "if_us_short_tons": 255.41032911618
+      }
+    },
+    "53": {
+      "total": 2406.2038,
+      "interval": 50.6606520458402,
+      "n_rows": 52,
+      "cars_of_error": {
+        "if_metric_tonnes": 10.132130409168,
+        "if_us_short_tons": 9.1917140908872
+      }
+    },
+    "54": {
+      "total": 2341.3067,
+      "interval": 185.054658015655,
+      "n_rows": 32,
+      "cars_of_error": {
+        "if_metric_tonnes": 37.0109316031309,
+        "if_us_short_tons": 33.5757523635441
+      }
+    },
+    "61": {
+      "total": 11740.0234,
+      "interval": 1048.22322217264,
+      "n_rows": 32,
+      "cars_of_error": {
+        "if_metric_tonnes": 209.644644434528,
+        "if_us_short_tons": 190.18642225373
+      }
+    },
+    "62": {
+      "total": 29356.6701,
+      "interval": 788.22783493997,
+      "n_rows": 20,
+      "cars_of_error": {
+        "if_metric_tonnes": 157.645566987994,
+        "if_us_short_tons": 143.013652700156
+      }
+    }
+  },
+  "meta": {
+    "tonnes_co2e_per_car_year": 5,
+    "tonnes_co2e_per_car_year_source": "Tim, 2026-12-11",
+    "units_status": "UNCONFIRMED: API response states no units for pollutant 98; project paper plan displays CO2e in US tons; cars_of_error given for both readings",
+    "interval_row_field": "h95 (falls back to 1.96*se)",
+    "sourcetype_interval": "sqrt(sum(row h95^2)) over the sourcetype rows"
+  },
+  "county_se_sum": 3408.0403,
+  "tract_sum": 502647.2634,
+  "ratio": 1.24688703839757,
+  "n_tracts": 26,
+  "tracts": [
+    {
+      "tract_geoid": "36109000100",
+      "pop": 2157.92366982014,
+      "area_km2": 0.510397,
+      "total": 5814.4644,
+      "h95_sum": 73.303735569037,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 14.6607471138074,
+        "if_us_short_tons": 13.3000060586451
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 43.3086,
+          "interval": 1.22751764174391,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.245503528348782,
+            "if_us_short_tons": 0.222717054534173
+          }
+        },
+        "21": {
+          "total": 1603.7642,
+          "interval": 12.1054648403385,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.4210929680677,
+            "if_us_short_tons": 2.19637859475232
+          }
+        },
+        "31": {
+          "total": 2597.0941,
+          "interval": 67.5679229079673,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 13.5135845815935,
+            "if_us_short_tons": 12.2593177151209
+          }
+        },
+        "32": {
+          "total": 250.7748,
+          "interval": 7.57115245520293,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.51423049104059,
+            "if_us_short_tons": 1.37368679431473
+          }
+        },
+        "41": {
+          "total": 61.8354,
+          "interval": 4.55679906475701,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.911359812951402,
+            "if_us_short_tons": 0.826771714958766
+          }
+        },
+        "42": {
+          "total": 29.83,
+          "interval": 1.75640604407772,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.351281208815544,
+            "if_us_short_tons": 0.318676952086215
+          }
+        },
+        "43": {
+          "total": 60.9674,
+          "interval": 3.69595501047646,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.739191002095293,
+            "if_us_short_tons": 0.670582797046158
+          }
+        },
+        "51": {
+          "total": 32.3484,
+          "interval": 1.56384422756267,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.312768845512534,
+            "if_us_short_tons": 0.283739123796388
+          }
+        },
+        "52": {
+          "total": 614.7893,
+          "interval": 18.5234311653917,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.70468623307835,
+            "if_us_short_tons": 3.36083481713676
+          }
+        },
+        "53": {
+          "total": 23.8495,
+          "interval": 0.490050731772304,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.0980101463544608,
+            "if_us_short_tons": 0.0889133091379335
+          }
+        },
+        "54": {
+          "total": 14.8757,
+          "interval": 1.12011713151015,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.224023426302029,
+            "if_us_short_tons": 0.203230633743716
+          }
+        },
+        "61": {
+          "total": 126.7969,
+          "interval": 11.3063741559754,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.26127483119508,
+            "if_us_short_tons": 2.05139401980625
+          }
+        },
+        "62": {
+          "total": 354.2301,
+          "interval": 9.49950163425353,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.89990032685071,
+            "if_us_short_tons": 1.72356058403997
+          }
+        }
+      },
+      "vmt": 12532168.8549337,
+      "secs": 0.385166168212891
+    },
+    {
+      "tract_geoid": "36109000201",
+      "pop": 2600.05060316814,
+      "area_km2": 0.154724,
+      "total": 3965.6152,
+      "h95_sum": 47.7874723881898,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 9.55749447763796,
+        "if_us_short_tons": 8.67041314274743
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 41.3464,
+          "interval": 1.1658055365178,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.23316110730356,
+            "if_us_short_tons": 0.211520198507292
+          }
+        },
+        "21": {
+          "total": 979.1532,
+          "interval": 8.21250172665372,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.64250034533074,
+            "if_us_short_tons": 1.49005124872878
+          }
+        },
+        "31": {
+          "total": 1599.2877,
+          "interval": 41.8298280974874,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 8.36596561949747,
+            "if_us_short_tons": 7.58947634537275
+          }
+        },
+        "32": {
+          "total": 223.2292,
+          "interval": 6.64565236307446,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.32913047261489,
+            "if_us_short_tons": 1.20576688222522
+          }
+        },
+        "41": {
+          "total": 87.3079,
+          "interval": 6.5702618133981,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.31405236267962,
+            "if_us_short_tons": 1.1920882509839
+          }
+        },
+        "42": {
+          "total": 33.7575,
+          "interval": 2.00339790611358,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.400679581222716,
+            "if_us_short_tons": 0.363490401714838
+          }
+        },
+        "43": {
+          "total": 69.0563,
+          "interval": 4.19950120526154,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.839900241052307,
+            "if_us_short_tons": 0.761944681804975
+          }
+        },
+        "51": {
+          "total": 34.6394,
+          "interval": 1.65755865709354,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.331511731418708,
+            "if_us_short_tons": 0.30074238387403
+          }
+        },
+        "52": {
+          "total": 580.9883,
+          "interval": 16.0758322467675,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.21516644935349,
+            "if_us_short_tons": 2.91674993941347
+          }
+        },
+        "53": {
+          "total": 17.4141,
+          "interval": 0.357102819071206,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.0714205638142412,
+            "if_us_short_tons": 0.0647916456144758
+          }
+        },
+        "54": {
+          "total": 15.0267,
+          "interval": 1.13804501908147,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.227609003816294,
+            "if_us_short_tons": 0.206483414948744
+          }
+        },
+        "61": {
+          "total": 101.1086,
+          "interval": 8.45022115051705,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.69004423010341,
+            "if_us_short_tons": 1.53318233547486
+          }
+        },
+        "62": {
+          "total": 183.2999,
+          "interval": 4.70239011007651,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.940478022015302,
+            "if_us_short_tons": 0.853187309877666
+          }
+        }
+      },
+      "vmt": 8171368.75120935,
+      "secs": 0.449712038040161
+    },
+    {
+      "tract_geoid": "36109000202",
+      "pop": 1780.34081433317,
+      "area_km2": 0.284518,
+      "total": 2715.3892,
+      "h95_sum": 32.7216660332868,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 6.54433320665736,
+        "if_us_short_tons": 5.93691921855482
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 28.3113,
+          "interval": 0.798265685948268,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.159653137189654,
+            "if_us_short_tons": 0.14483488975158
+          }
+        },
+        "21": {
+          "total": 670.4587,
+          "interval": 5.62337209665368,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.12467441933074,
+            "if_us_short_tons": 1.0202874706852
+          }
+        },
+        "31": {
+          "total": 1095.0854,
+          "interval": 28.6422695495828,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.72845390991656,
+            "if_us_short_tons": 5.19676597086964
+          }
+        },
+        "32": {
+          "total": 152.8523,
+          "interval": 4.55049841162109,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.910099682324219,
+            "if_us_short_tons": 0.825628543683379
+          }
+        },
+        "41": {
+          "total": 59.7826,
+          "interval": 4.49887600379557,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.899775200759114,
+            "if_us_short_tons": 0.816262331559104
+          }
+        },
+        "42": {
+          "total": 23.1149,
+          "interval": 1.37179293943648,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.274358587887297,
+            "if_us_short_tons": 0.248893924219304
+          }
+        },
+        "43": {
+          "total": 47.2854,
+          "interval": 2.87553764778975,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.575107529557951,
+            "if_us_short_tons": 0.521728774674072
+          }
+        },
+        "51": {
+          "total": 23.7192,
+          "interval": 1.13498534443103,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.226997068886206,
+            "if_us_short_tons": 0.205928276918295
+          }
+        },
+        "52": {
+          "total": 397.8218,
+          "interval": 11.007655096566,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.20153101931321,
+            "if_us_short_tons": 1.99719534535759
+          }
+        },
+        "53": {
+          "total": 11.9238,
+          "interval": 0.244520134697081,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.0489040269394163,
+            "if_us_short_tons": 0.0443649869639874
+          }
+        },
+        "54": {
+          "total": 10.2896,
+          "interval": 0.779257139668942,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.155851427933788,
+            "if_us_short_tons": 0.141386037128743
+          }
+        },
+        "61": {
+          "total": 69.2326,
+          "interval": 5.78614646425556,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.15722929285111,
+            "if_us_short_tons": 1.04982075515552
+          }
+        },
+        "62": {
+          "total": 125.5116,
+          "interval": 3.21988234678386,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.643976469356772,
+            "if_us_short_tons": 0.584205625919541
+          }
+        }
+      },
+      "vmt": 5595206.98520955,
+      "secs": 0.385288953781128
+    },
+    {
+      "tract_geoid": "36109000300",
+      "pop": 3182.02303854835,
+      "area_km2": 3.888052,
+      "total": 11874.5747,
+      "h95_sum": 148.503232567117,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 29.7006465134234,
+        "if_us_short_tons": 26.9439732851119
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 108.0871,
+          "interval": 3.07447692683721,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.614895385367443,
+            "if_us_short_tons": 0.557823710301763
+          }
+        },
+        "21": {
+          "total": 2676.5203,
+          "interval": 20.3561814647196,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.07123629294391,
+            "if_us_short_tons": 3.69336343789289
+          }
+        },
+        "31": {
+          "total": 5098.2958,
+          "interval": 131.077361723625,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 26.215472344725,
+            "if_us_short_tons": 23.7822764630266
+          }
+        },
+        "32": {
+          "total": 436.068,
+          "interval": 12.5027384969817,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.50054769939634,
+            "if_us_short_tons": 2.26845871453446
+          }
+        },
+        "41": {
+          "total": 117.9808,
+          "interval": 8.79025756273602,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.7580515125472,
+            "if_us_short_tons": 1.59487750431674
+          }
+        },
+        "42": {
+          "total": 48.4542,
+          "interval": 2.77878109540314,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.555756219080627,
+            "if_us_short_tons": 0.504173561110042
+          }
+        },
+        "43": {
+          "total": 163.9413,
+          "interval": 10.5299061700514,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.10598123401029,
+            "if_us_short_tons": 1.9105140382205
+          }
+        },
+        "51": {
+          "total": 78.4177,
+          "interval": 3.72078030053897,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.744156060107795,
+            "if_us_short_tons": 0.675087021908314
+          }
+        },
+        "52": {
+          "total": 1567.7276,
+          "interval": 46.4307719237214,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 9.28615438474429,
+            "if_us_short_tons": 8.42425755112411
+          }
+        },
+        "53": {
+          "total": 67.5641,
+          "interval": 1.45360724378663,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.290721448757326,
+            "if_us_short_tons": 0.263738061903338
+          }
+        },
+        "54": {
+          "total": 67.2993,
+          "interval": 5.38739761471583,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.07747952294317,
+            "if_us_short_tons": 0.97747298087652
+          }
+        },
+        "61": {
+          "total": 378.1143,
+          "interval": 33.0235688243587,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.60471376487173,
+            "if_us_short_tons": 5.99169553955958
+          }
+        },
+        "62": {
+          "total": 1066.1042,
+          "interval": 28.3648944213874,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.67297888427747,
+            "if_us_short_tons": 5.14643987415875
+          }
+        }
+      },
+      "vmt": 23738237.4777502,
+      "secs": 0.407196044921875
+    },
+    {
+      "tract_geoid": "36109000400",
+      "pop": 5224.84310284967,
+      "area_km2": 4.007703,
+      "total": 18057.191,
+      "h95_sum": 233.298746476502,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 46.6597492953004,
+        "if_us_short_tons": 42.3290125329223
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 133.709,
+          "interval": 3.80915042340811,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.761830084681621,
+            "if_us_short_tons": 0.691120627296074
+          }
+        },
+        "21": {
+          "total": 4924.0418,
+          "interval": 37.1944193317745,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.4388838663549,
+            "if_us_short_tons": 6.74844192618937
+          }
+        },
+        "31": {
+          "total": 8291.0838,
+          "interval": 217.182633029221,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 43.4365266058442,
+            "if_us_short_tons": 39.4049540954259
+          }
+        },
+        "32": {
+          "total": 701.8352,
+          "interval": 20.4613115961718,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.09226231923437,
+            "if_us_short_tons": 3.71243792808643
+          }
+        },
+        "41": {
+          "total": 179.9386,
+          "interval": 13.3205465265007,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.66410930530014,
+            "if_us_short_tons": 2.41683930746029
+          }
+        },
+        "42": {
+          "total": 78.4828,
+          "interval": 4.53135559785318,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.906271119570637,
+            "if_us_short_tons": 0.822155329977197
+          }
+        },
+        "43": {
+          "total": 252.2251,
+          "interval": 16.3419407189093,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.26838814378186,
+            "if_us_short_tons": 2.96503184843583
+          }
+        },
+        "51": {
+          "total": 101.7226,
+          "interval": 4.82916049344627,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.965832098689254,
+            "if_us_short_tons": 0.876188141333065
+          }
+        },
+        "52": {
+          "total": 2089.8598,
+          "interval": 60.5013190033861,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.1002638006772,
+            "if_us_short_tons": 10.9771746699488
+          }
+        },
+        "53": {
+          "total": 95.0115,
+          "interval": 1.9005458127747,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.38010916255494,
+            "if_us_short_tons": 0.344829231804021
+          }
+        },
+        "54": {
+          "total": 64.639,
+          "interval": 4.85966184435457,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.971932368870913,
+            "if_us_short_tons": 0.881722213351744
+          }
+        },
+        "61": {
+          "total": 323.9005,
+          "interval": 28.1156390224143,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.62312780448287,
+            "if_us_short_tons": 5.10121573529656
+          }
+        },
+        "62": {
+          "total": 820.7413,
+          "interval": 21.8387770290249,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.36775540580499,
+            "if_us_short_tons": 3.96236105219879
+          }
+        }
+      },
+      "vmt": 39091265.1934469,
+      "secs": 0.430699110031128
+    },
+    {
+      "tract_geoid": "36109000500",
+      "pop": 4689.12725660319,
+      "area_km2": 5.276941,
+      "total": 16865.9165,
+      "h95_sum": 211.893585976488,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 42.3787171952976,
+        "if_us_short_tons": 38.4453255403496
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 137.947,
+          "interval": 3.94040427772323,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.788080855544646,
+            "if_us_short_tons": 0.714934926036247
+          }
+        },
+        "21": {
+          "total": 3949.5927,
+          "interval": 30.0043200858969,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.00086401717938,
+            "if_us_short_tons": 5.44389226320023
+          }
+        },
+        "31": {
+          "total": 7396.6045,
+          "interval": 190.349571702203,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 38.0699143404406,
+            "if_us_short_tons": 34.5364453427549
+          }
+        },
+        "32": {
+          "total": 605.1618,
+          "interval": 17.63824093914,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.52764818782801,
+            "if_us_short_tons": 3.20022860408622
+          }
+        },
+        "41": {
+          "total": 172.3623,
+          "interval": 12.8349578069266,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.56699156138532,
+            "if_us_short_tons": 2.32873557219754
+          }
+        },
+        "42": {
+          "total": 71.3076,
+          "interval": 4.09346474413526,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.818692948827052,
+            "if_us_short_tons": 0.742705749921502
+          }
+        },
+        "43": {
+          "total": 236.5281,
+          "interval": 15.1371324610614,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.02742649221228,
+            "if_us_short_tons": 2.74643511520671
+          }
+        },
+        "51": {
+          "total": 112.9768,
+          "interval": 5.34085224254489,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.06817044850898,
+            "if_us_short_tons": 0.969027930606301
+          }
+        },
+        "52": {
+          "total": 2066.7917,
+          "interval": 60.9012591998147,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.1802518399629,
+            "if_us_short_tons": 11.0497385985713
+          }
+        },
+        "53": {
+          "total": 98.8213,
+          "interval": 2.09099004101569,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.418198008203138,
+            "if_us_short_tons": 0.379382851340282
+          }
+        },
+        "54": {
+          "total": 97.1,
+          "interval": 7.70456757991402,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.5409135159828,
+            "if_us_short_tons": 1.39789322735935
+          }
+        },
+        "61": {
+          "total": 465.4007,
+          "interval": 41.5572554573947,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 8.31145109147893,
+            "if_us_short_tons": 7.54002159744603
+          }
+        },
+        "62": {
+          "total": 1455.322,
+          "interval": 38.7322507232754,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.74645014465509,
+            "if_us_short_tons": 7.02746136040189
+          }
+        }
+      },
+      "vmt": 34295864.3718908,
+      "secs": 0.382184982299805
+    },
+    {
+      "tract_geoid": "36109000600",
+      "pop": 4935.47048710609,
+      "area_km2": 9.325616,
+      "total": 20750.0101,
+      "h95_sum": 265.215534762065,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 53.043106952413,
+        "if_us_short_tons": 48.119897189417
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 180.6673,
+          "interval": 5.14969286814773,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.02993857362955,
+            "if_us_short_tons": 0.93434455713409
+          }
+        },
+        "21": {
+          "total": 4528.7163,
+          "interval": 34.3889222837522,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.87778445675045,
+            "if_us_short_tons": 6.2394211041732
+          }
+        },
+        "31": {
+          "total": 9014.5064,
+          "interval": 236.136871252361,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 47.2273742504723,
+            "if_us_short_tons": 42.8439532302974
+          }
+        },
+        "32": {
+          "total": 687.3222,
+          "interval": 19.4886207614295,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.89772415228591,
+            "if_us_short_tons": 3.53595587168321
+          }
+        },
+        "41": {
+          "total": 222.2792,
+          "interval": 16.7848757504225,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.3569751500845,
+            "if_us_short_tons": 3.04539662871587
+          }
+        },
+        "42": {
+          "total": 85.5845,
+          "interval": 4.94072006652651,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.988144013305302,
+            "if_us_short_tons": 0.896429169792927
+          }
+        },
+        "43": {
+          "total": 380.3924,
+          "interval": 25.4229198818266,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.08458397636532,
+            "if_us_short_tons": 4.61265699260714
+          }
+        },
+        "51": {
+          "total": 151.831,
+          "interval": 7.34014053095639,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.46802810619128,
+            "if_us_short_tons": 1.33177269582783
+          }
+        },
+        "52": {
+          "total": 2616.8112,
+          "interval": 74.5175447893248,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 14.903508957865,
+            "if_us_short_tons": 13.5202358990284
+          }
+        },
+        "53": {
+          "total": 135.2375,
+          "interval": 2.90833772523229,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.581667545046458,
+            "if_us_short_tons": 0.527679920619409
+          }
+        },
+        "54": {
+          "total": 154.1595,
+          "interval": 12.6652784793027,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.53305569586053,
+            "if_us_short_tons": 2.29794947285476
+          }
+        },
+        "61": {
+          "total": 682.4389,
+          "interval": 60.5731542095885,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.1146308419177,
+            "if_us_short_tons": 10.9902082305211
+          }
+        },
+        "62": {
+          "total": 1910.0637,
+          "interval": 50.9170872688347,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 10.1834174537669,
+            "if_us_short_tons": 9.23824091510702
+          }
+        }
+      },
+      "vmt": 41106879.5570817,
+      "secs": 0.533658027648926
+    },
+    {
+      "tract_geoid": "36109000700",
+      "pop": 4411.5877218008,
+      "area_km2": 1.580191,
+      "total": 12500.0892,
+      "h95_sum": 160.421899129604,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 32.0843798259208,
+        "if_us_short_tons": 29.1064597704392
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 89.3893,
+          "interval": 2.5269566142273,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.50539132284546,
+            "if_us_short_tons": 0.458483295813814
+          }
+        },
+        "21": {
+          "total": 3545.6545,
+          "interval": 27.1583726559678,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.43167453119356,
+            "if_us_short_tons": 4.92753224734545
+          }
+        },
+        "31": {
+          "total": 5719.2073,
+          "interval": 149.467784862486,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 29.8935569724972,
+            "if_us_short_tons": 27.1189787097701
+          }
+        },
+        "32": {
+          "total": 525.3654,
+          "interval": 15.9471526615038,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.18943053230075,
+            "if_us_short_tons": 2.89340270819332
+          }
+        },
+        "41": {
+          "total": 153.3938,
+          "interval": 11.3201590827333,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.26403181654666,
+            "if_us_short_tons": 2.05389511484561
+          }
+        },
+        "42": {
+          "total": 62.5412,
+          "interval": 3.58512350269006,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.717024700538011,
+            "if_us_short_tons": 0.650473866531154
+          }
+        },
+        "43": {
+          "total": 164.2461,
+          "interval": 10.0764933364532,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.01529866729064,
+            "if_us_short_tons": 1.82824819750841
+          }
+        },
+        "51": {
+          "total": 80.1031,
+          "interval": 3.78662203842465,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.75732440768493,
+            "if_us_short_tons": 0.687033145881307
+          }
+        },
+        "52": {
+          "total": 1287.9211,
+          "interval": 39.4786938521279,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.89573877042558,
+            "if_us_short_tons": 7.16289372355645
+          }
+        },
+        "53": {
+          "total": 63.4013,
+          "interval": 1.30554393391715,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.26110878678343,
+            "if_us_short_tons": 0.236873906849841
+          }
+        },
+        "54": {
+          "total": 43.7696,
+          "interval": 3.30141411781024,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.660282823562047,
+            "if_us_short_tons": 0.598998501619602
+          }
+        },
+        "61": {
+          "total": 218.4566,
+          "interval": 19.0498069472962,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.80996138945923,
+            "if_us_short_tons": 3.45633883250661
+          }
+        },
+        "62": {
+          "total": 546.6399,
+          "interval": 14.3301460509315,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.86602921018631,
+            "if_us_short_tons": 2.60001796387527
+          }
+        }
+      },
+      "vmt": 27408938.2125403,
+      "secs": 0.375792026519775
+    },
+    {
+      "tract_geoid": "36109000800",
+      "pop": 2927.07393099731,
+      "area_km2": 1.270612,
+      "total": 9091.9262,
+      "h95_sum": 115.124702322693,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 23.0249404645386,
+        "if_us_short_tons": 20.8878746288379
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 65.71,
+          "interval": 1.86617555832235,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.373235111664471,
+            "if_us_short_tons": 0.338593197734204
+          }
+        },
+        "21": {
+          "total": 2559.4407,
+          "interval": 19.411304494911,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.88226089898219,
+            "if_us_short_tons": 3.52192784425533
+          }
+        },
+        "31": {
+          "total": 4101.5529,
+          "interval": 106.535842936068,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 21.3071685872137,
+            "if_us_short_tons": 19.3295381949276
+          }
+        },
+        "32": {
+          "total": 375.1661,
+          "interval": 11.2604309806631,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.25208619613262,
+            "if_us_short_tons": 2.04305823029616
+          }
+        },
+        "41": {
+          "total": 101.0485,
+          "interval": 7.45071147025887,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.49014229405177,
+            "if_us_short_tons": 1.35183434959236
+          }
+        },
+        "42": {
+          "total": 41.8118,
+          "interval": 2.38782567563126,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.477565135126252,
+            "if_us_short_tons": 0.433239802942574
+          }
+        },
+        "43": {
+          "total": 105.9402,
+          "interval": 6.46504766258888,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.29300953251778,
+            "if_us_short_tons": 1.17299851657466
+          }
+        },
+        "51": {
+          "total": 53.2858,
+          "interval": 2.50183352971282,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.500366705942564,
+            "if_us_short_tons": 0.453925040035161
+          }
+        },
+        "52": {
+          "total": 918.9764,
+          "interval": 28.4775841801128,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.69551683602255,
+            "if_us_short_tons": 5.16688596005274
+          }
+        },
+        "53": {
+          "total": 41.9489,
+          "interval": 0.860070327456574,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.172014065491315,
+            "if_us_short_tons": 0.156048535279081
+          }
+        },
+        "54": {
+          "total": 31.9503,
+          "interval": 2.42512153831048,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.485024307662097,
+            "if_us_short_tons": 0.440006650440119
+          }
+        },
+        "61": {
+          "total": 191.3933,
+          "interval": 17.0319668983701,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.40639337967402,
+            "if_us_short_tons": 3.0902280924773
+          }
+        },
+        "62": {
+          "total": 503.7013,
+          "interval": 13.4082115789037,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.68164231578074,
+            "if_us_short_tons": 2.43274498701455
+          }
+        }
+      },
+      "vmt": 19795408.132592,
+      "secs": 0.383342981338501
+    },
+    {
+      "tract_geoid": "36109000900",
+      "pop": 4819.29114695625,
+      "area_km2": 24.651176,
+      "total": 24267.3287,
+      "h95_sum": 300.475355062455,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 60.095071012491,
+        "if_us_short_tons": 54.5173313717482
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 220.6488,
+          "interval": 6.19973307838317,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.23994661567664,
+            "if_us_short_tons": 1.12486064815649
+          }
+        },
+        "21": {
+          "total": 4675.5291,
+          "interval": 35.1745557278857,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.03491114557715,
+            "if_us_short_tons": 6.3819640385235
+          }
+        },
+        "31": {
+          "total": 10277.3643,
+          "interval": 258.888935644302,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 51.7777871288603,
+            "if_us_short_tons": 46.9720183542705
+          }
+        },
+        "32": {
+          "total": 784.5295,
+          "interval": 21.8778835672362,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.37557671344724,
+            "if_us_short_tons": 3.96945642313869
+          }
+        },
+        "41": {
+          "total": 267.9541,
+          "interval": 19.8294468815426,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.96588937630852,
+            "if_us_short_tons": 3.59779432271521
+          }
+        },
+        "42": {
+          "total": 101.1241,
+          "interval": 5.79302829518186,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.15860565903637,
+            "if_us_short_tons": 1.05106937355544
+          }
+        },
+        "43": {
+          "total": 458.9743,
+          "interval": 30.4794050084199,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.09588100168398,
+            "if_us_short_tons": 5.53009022158362
+          }
+        },
+        "51": {
+          "total": 176.5282,
+          "interval": 8.55993523273191,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.71198704654638,
+            "if_us_short_tons": 1.55308852370455
+          }
+        },
+        "52": {
+          "total": 3316.9175,
+          "interval": 89.5552241410702,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 17.911044828214,
+            "if_us_short_tons": 16.2486265456117
+          }
+        },
+        "53": {
+          "total": 146.6975,
+          "interval": 3.3344493558832,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.666889871176639,
+            "if_us_short_tons": 0.604992314392013
+          }
+        },
+        "54": {
+          "total": 179.0629,
+          "interval": 14.2500793588178,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.85001587176357,
+            "if_us_short_tons": 2.5854909076217
+          }
+        },
+        "61": {
+          "total": 866.0765,
+          "interval": 78.0918813161618,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.6183762632324,
+            "if_us_short_tons": 14.1687526095826
+          }
+        },
+        "62": {
+          "total": 2795.9219,
+          "interval": 75.8019391347168,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.1603878269434,
+            "if_us_short_tons": 13.7532724890848
+          }
+        }
+      },
+      "vmt": 46242683.215317,
+      "secs": 0.357277870178223
+    },
+    {
+      "tract_geoid": "36109001000",
+      "pop": 5110.81523196186,
+      "area_km2": 31.123905,
+      "total": 28988.967,
+      "h95_sum": 359.593452490679,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 71.9186904981358,
+        "if_us_short_tons": 65.2435385406918
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 264.4653,
+          "interval": 7.39967520589115,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.47993504117823,
+            "if_us_short_tons": 1.34257448554816
+          }
+        },
+        "21": {
+          "total": 5137.1656,
+          "interval": 38.7929964122566,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.75859928245133,
+            "if_us_short_tons": 7.03848287281479
+          }
+        },
+        "31": {
+          "total": 11953.0482,
+          "interval": 301.820626258105,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 60.3641252516209,
+            "if_us_short_tons": 54.7614132717192
+          }
+        },
+        "32": {
+          "total": 913.8931,
+          "interval": 24.7274879972445,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.9454975994489,
+            "if_us_short_tons": 4.48647995392667
+          }
+        },
+        "41": {
+          "total": 317.6402,
+          "interval": 23.3604589156057,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.67209178312113,
+            "if_us_short_tons": 4.23845036952688
+          }
+        },
+        "42": {
+          "total": 119.9428,
+          "interval": 6.85513497244335,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.37102699448867,
+            "if_us_short_tons": 1.24377476752819
+          }
+        },
+        "43": {
+          "total": 529.1887,
+          "interval": 34.9697256295876,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.99394512591751,
+            "if_us_short_tons": 6.34480029062975
+          }
+        },
+        "51": {
+          "total": 209.893,
+          "interval": 10.1243631742035,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.0248726348407,
+            "if_us_short_tons": 1.83693355477107
+          }
+        },
+        "52": {
+          "total": 4155.5769,
+          "interval": 110.08644154091,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 22.0172883081819,
+            "if_us_short_tons": 19.973747969363
+          }
+        },
+        "53": {
+          "total": 193.9695,
+          "interval": 4.38774440592399,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.877548881184798,
+            "if_us_short_tons": 0.796098953614922
+          }
+        },
+        "54": {
+          "total": 233.2757,
+          "interval": 18.5141675091453,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.70283350182906,
+            "if_us_short_tons": 3.35915404762008
+          }
+        },
+        "61": {
+          "total": 1172.6304,
+          "interval": 105.489028062996,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 21.0978056125992,
+            "if_us_short_tons": 19.1396072992363
+          }
+        },
+        "62": {
+          "total": 3788.2776,
+          "interval": 102.53577670262,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 20.5071553405241,
+            "if_us_short_tons": 18.603778385733
+          }
+        }
+      },
+      "vmt": 53540952.458446,
+      "secs": 0.490092992782593
+    },
+    {
+      "tract_geoid": "36109001100",
+      "pop": 6792.18846024146,
+      "area_km2": 17.813473,
+      "total": 31525.6518,
+      "h95_sum": 394.988667767894,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 78.9977335535788,
+        "if_us_short_tons": 71.6655383743927
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 275.8682,
+          "interval": 7.80324872945577,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.56064974589115,
+            "if_us_short_tons": 1.41579763395733
+          }
+        },
+        "21": {
+          "total": 6600.9215,
+          "interval": 49.4822154724573,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 9.89644309449146,
+            "if_us_short_tons": 8.97790215560103
+          }
+        },
+        "31": {
+          "total": 13451.0583,
+          "interval": 346.062784709116,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 69.2125569418233,
+            "if_us_short_tons": 62.7885754740032
+          }
+        },
+        "32": {
+          "total": 1065.6575,
+          "interval": 30.1690660843858,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.03381321687716,
+            "if_us_short_tons": 5.47378327436127
+          }
+        },
+        "41": {
+          "total": 342.1565,
+          "interval": 25.257397013325,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.05147940266499,
+            "if_us_short_tons": 4.582625028522
+          }
+        },
+        "42": {
+          "total": 127.7531,
+          "interval": 7.29031013307503,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.45806202661501,
+            "if_us_short_tons": 1.32273162051861
+          }
+        },
+        "43": {
+          "total": 592.3974,
+          "interval": 39.3889976293295,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.8777995258659,
+            "if_us_short_tons": 7.14661951464478
+          }
+        },
+        "51": {
+          "total": 219.4576,
+          "interval": 10.5462649139976,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.10925298279951,
+            "if_us_short_tons": 1.9134821187952
+          }
+        },
+        "52": {
+          "total": 4249.7659,
+          "interval": 114.736816417118,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 22.9473632834236,
+            "if_us_short_tons": 20.8174977939582
+          }
+        },
+        "53": {
+          "total": 211.7362,
+          "interval": 4.58078495588645,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.91615699117729,
+            "if_us_short_tons": 0.831123641840352
+          }
+        },
+        "54": {
+          "total": 234.6624,
+          "interval": 19.0863958400268,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.81727916800536,
+            "if_us_short_tons": 3.46297740953436
+          }
+        },
+        "61": {
+          "total": 1131.7775,
+          "interval": 101.932909841798,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 20.3865819683596,
+            "if_us_short_tons": 18.494396062455
+          }
+        },
+        "62": {
+          "total": 3022.4397,
+          "interval": 80.8895111018518,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 16.1779022203704,
+            "if_us_short_tons": 14.6763460195321
+          }
+        }
+      },
+      "vmt": 61637348.6447075,
+      "secs": 0.359417200088501
+    },
+    {
+      "tract_geoid": "36109001200",
+      "pop": 3513.34930490159,
+      "area_km2": 1.337369,
+      "total": 9950.1407,
+      "h95_sum": 127.4889576832,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 25.49779153664,
+        "if_us_short_tons": 23.131207385741
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 70.8409,
+          "interval": 2.00261090452385,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.400522180904771,
+            "if_us_short_tons": 0.363347610548327
+          }
+        },
+        "21": {
+          "total": 2816.4559,
+          "interval": 21.5727677711199,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.31455355422399,
+            "if_us_short_tons": 3.91409714430476
+          }
+        },
+        "31": {
+          "total": 4543.0923,
+          "interval": 118.727063603162,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 23.7454127206324,
+            "if_us_short_tons": 21.5414760651596
+          }
+        },
+        "32": {
+          "total": 416.1524,
+          "interval": 12.6315020870466,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.52630041740933,
+            "if_us_short_tons": 2.29182118732937
+          }
+        },
+        "41": {
+          "total": 121.9243,
+          "interval": 8.97778103523698,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.7955562070474,
+            "if_us_short_tons": 1.62890119084568
+          }
+        },
+        "42": {
+          "total": 49.5955,
+          "interval": 2.83479551799369,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.566959103598738,
+            "if_us_short_tons": 0.514336646988854
+          }
+        },
+        "43": {
+          "total": 130.2079,
+          "interval": 7.98735699716826,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.59747139943365,
+            "if_us_short_tons": 1.44920167615265
+          }
+        },
+        "51": {
+          "total": 63.5737,
+          "interval": 3.00440321421938,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.600880642843877,
+            "if_us_short_tons": 0.545109749749355
+          }
+        },
+        "52": {
+          "total": 1020.8983,
+          "interval": 31.2869974893284,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.25739949786567,
+            "if_us_short_tons": 5.6766173365474
+          }
+        },
+        "53": {
+          "total": 51.63,
+          "interval": 1.06254741367218,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.212509482734436,
+            "if_us_short_tons": 0.192785359841974
+          }
+        },
+        "54": {
+          "total": 34.6946,
+          "interval": 2.6169294549051,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.523385890981021,
+            "if_us_short_tons": 0.474807693429286
+          }
+        },
+        "61": {
+          "total": 178.0197,
+          "interval": 15.5059553236242,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.10119106472485,
+            "if_us_short_tons": 2.81335320974273
+          }
+        },
+        "62": {
+          "total": 453.0552,
+          "interval": 11.8160897512617,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.36321795025234,
+            "if_us_short_tons": 2.143875261763
+          }
+        }
+      },
+      "vmt": 21786278.0385415,
+      "secs": 0.358146905899048
+    },
+    {
+      "tract_geoid": "36109001301",
+      "pop": 3641.36172599261,
+      "area_km2": 1.126799,
+      "total": 10387.9615,
+      "h95_sum": 135.004605068008,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 27.0009210136016,
+        "if_us_short_tons": 24.4948235094847
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 75.3058,
+          "interval": 2.12997997030906,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.425995994061812,
+            "if_us_short_tons": 0.386457065114007
+          }
+        },
+        "21": {
+          "total": 2998.2813,
+          "interval": 22.9684613639947,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.59369227279893,
+            "if_us_short_tons": 4.16732753013911
+          }
+        },
+        "31": {
+          "total": 4835.8108,
+          "interval": 126.398966582676,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 25.2797933165352,
+            "if_us_short_tons": 22.9334427271147
+          }
+        },
+        "32": {
+          "total": 440.8983,
+          "interval": 13.363192103262,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.6726384206524,
+            "if_us_short_tons": 2.42457679075356
+          }
+        },
+        "41": {
+          "total": 128.5601,
+          "interval": 9.56757739733587,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.91351547946717,
+            "if_us_short_tons": 1.7359120427264
+          }
+        },
+        "42": {
+          "total": 52.4151,
+          "interval": 3.02607370883628,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.605214741767256,
+            "if_us_short_tons": 0.549041578154295
+          }
+        },
+        "43": {
+          "total": 118.6992,
+          "interval": 7.31909407629875,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.46381881525975,
+            "if_us_short_tons": 1.32795409132852
+          }
+        },
+        "51": {
+          "total": 64.6799,
+          "interval": 3.11270884741252,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.622541769482505,
+            "if_us_short_tons": 0.564760393287126
+          }
+        },
+        "52": {
+          "total": 1083.0329,
+          "interval": 33.3669790691058,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.67339581382117,
+            "if_us_short_tons": 6.05400284627844
+          }
+        },
+        "53": {
+          "total": 40.8002,
+          "interval": 0.840172368720536,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.168034473744107,
+            "if_us_short_tons": 0.152438310374585
+          }
+        },
+        "54": {
+          "total": 35.7531,
+          "interval": 2.7334038671849,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.54668077343698,
+            "if_us_short_tons": 0.495940455313426
+          }
+        },
+        "61": {
+          "total": 145.2891,
+          "interval": 12.6479096001072,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.52958192002144,
+            "if_us_short_tons": 2.29479811642335
+          }
+        },
+        "62": {
+          "total": 368.4357,
+          "interval": 9.66574629998943,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.93314925999789,
+            "if_us_short_tons": 1.75372350881237
+          }
+        }
+      },
+      "vmt": 23058661.7714046,
+      "secs": 0.368449926376343
+    },
+    {
+      "tract_geoid": "36109001302",
+      "pop": 3197.08332338258,
+      "area_km2": 17.935436,
+      "total": 17816.5693,
+      "h95_sum": 221.020366055163,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 44.2040732110326,
+        "if_us_short_tons": 40.1012606628916
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 164.0923,
+          "interval": 4.59126570303542,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.918253140607083,
+            "if_us_short_tons": 0.83302523661582
+          }
+        },
+        "21": {
+          "total": 3166.6088,
+          "interval": 23.9124549659175,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.7824909931835,
+            "if_us_short_tons": 4.33860284820352
+          }
+        },
+        "31": {
+          "total": 7367.9984,
+          "interval": 186.045750539179,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 37.2091501078359,
+            "if_us_short_tons": 33.7555731661981
+          }
+        },
+        "32": {
+          "total": 563.3343,
+          "interval": 15.2423117015924,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.04846234031849,
+            "if_us_short_tons": 2.76551851560162
+          }
+        },
+        "41": {
+          "total": 191.8702,
+          "interval": 14.1108320468641,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.82216640937281,
+            "if_us_short_tons": 2.56022630032361
+          }
+        },
+        "42": {
+          "total": 72.4508,
+          "interval": 4.14082867995851,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.828165735991701,
+            "if_us_short_tons": 0.75129931788254
+          }
+        },
+        "43": {
+          "total": 326.3251,
+          "interval": 21.5641394162063,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.31282788324126,
+            "if_us_short_tons": 3.91253164192297
+          }
+        },
+        "51": {
+          "total": 127.6451,
+          "interval": 6.15706327999329,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.23141265599866,
+            "if_us_short_tons": 1.11711877016485
+          }
+        },
+        "52": {
+          "total": 2562.5434,
+          "interval": 67.8849870990599,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 13.576997419812,
+            "if_us_short_tons": 12.3168448742728
+          }
+        },
+        "53": {
+          "total": 119.6115,
+          "interval": 2.70570987871773,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.541141975743546,
+            "if_us_short_tons": 0.490915742567995
+          }
+        },
+        "54": {
+          "total": 141.8097,
+          "interval": 11.2548839982715,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.25097679965429,
+            "if_us_short_tons": 2.04205180274041
+          }
+        },
+        "61": {
+          "total": 708.4643,
+          "interval": 63.7329854076955,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.7465970815391,
+            "if_us_short_tons": 11.5635183593008
+          }
+        },
+        "62": {
+          "total": 2303.8154,
+          "interval": 62.3564420555234,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.4712884111047,
+            "if_us_short_tons": 11.313762534693
+          }
+        }
+      },
+      "vmt": 32977822.2257173,
+      "secs": 0.385932922363281
+    },
+    {
+      "tract_geoid": "36109001400",
+      "pop": 3720.96608868787,
+      "area_km2": 53.043055,
+      "total": 19456.9294,
+      "h95_sum": 240.646500231365,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 48.129300046273,
+        "if_us_short_tons": 43.6621665488602
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 185.9434,
+          "interval": 5.20669253224753,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.04133850644951,
+            "if_us_short_tons": 0.944686402225384
+          }
+        },
+        "21": {
+          "total": 3302.253,
+          "interval": 24.9382118104734,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.98764236209467,
+            "if_us_short_tons": 4.52471303946984
+          }
+        },
+        "31": {
+          "total": 8038.8385,
+          "interval": 200.021170468086,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 40.0042340936172,
+            "if_us_short_tons": 36.2912307051173
+          }
+        },
+        "32": {
+          "total": 630.8123,
+          "interval": 16.8472159439123,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.36944318878246,
+            "if_us_short_tons": 3.05670744316039
+          }
+        },
+        "41": {
+          "total": 221.434,
+          "interval": 16.2213211462136,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.24426422924272,
+            "if_us_short_tons": 2.94314700129686
+          }
+        },
+        "42": {
+          "total": 89.7219,
+          "interval": 5.15168897221414,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.03033779444283,
+            "if_us_short_tons": 0.93470672416379
+          }
+        },
+        "43": {
+          "total": 384.1572,
+          "interval": 25.5029691859956,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.10059383719913,
+            "if_us_short_tons": 4.62718089404509
+          }
+        },
+        "51": {
+          "total": 147.3609,
+          "interval": 7.07447764838575,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.41489552967715,
+            "if_us_short_tons": 1.28357163321733
+          }
+        },
+        "52": {
+          "total": 2921.8458,
+          "interval": 79.0596182426799,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.811923648536,
+            "if_us_short_tons": 14.344335843997
+          }
+        },
+        "53": {
+          "total": 137.5279,
+          "interval": 3.08033033596203,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.616066067192405,
+            "if_us_short_tons": 0.558885734988765
+          }
+        },
+        "54": {
+          "total": 163.0661,
+          "interval": 12.9269856702615,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.58539713405231,
+            "if_us_short_tons": 2.34543282685199
+          }
+        },
+        "61": {
+          "total": 816.799,
+          "interval": 72.7585430466054,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 14.5517086093211,
+            "if_us_short_tons": 13.2010879913027
+          }
+        },
+        "62": {
+          "total": 2417.1694,
+          "interval": 65.2569663021183,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 13.0513932604237,
+            "if_us_short_tons": 11.8400248015952
+          }
+        }
+      },
+      "vmt": 35738028.0486758,
+      "secs": 0.339354038238525
+    },
+    {
+      "tract_geoid": "36109001500",
+      "pop": 6689.99367029485,
+      "area_km2": 44.399339,
+      "total": 39265.1077,
+      "h95_sum": 486.904438591504,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 97.3808877183008,
+        "if_us_short_tons": 88.3424553056959
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 360.5567,
+          "interval": 10.0882911053503,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.01765822107005,
+            "if_us_short_tons": 1.8303887486903
+          }
+        },
+        "21": {
+          "total": 6925.9345,
+          "interval": 52.3007762911629,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 10.4601552582326,
+            "if_us_short_tons": 9.48929322829937
+          }
+        },
+        "31": {
+          "total": 16058.0886,
+          "interval": 405.475006542968,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 81.0950013085935,
+            "if_us_short_tons": 73.5681476774361
+          }
+        },
+        "32": {
+          "total": 1227.7515,
+          "interval": 33.219659245222,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.64393184904441,
+            "if_us_short_tons": 6.02727358705307
+          }
+        },
+        "41": {
+          "total": 431.9395,
+          "interval": 31.7664456285547,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.35328912571095,
+            "if_us_short_tons": 5.76360694365291
+          }
+        },
+        "42": {
+          "total": 163.7828,
+          "interval": 9.36077373089757,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.87215474617951,
+            "if_us_short_tons": 1.69839021665263
+          }
+        },
+        "43": {
+          "total": 705.9669,
+          "interval": 46.6515140307838,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 9.33030280615676,
+            "if_us_short_tons": 8.46430832532459
+          }
+        },
+        "51": {
+          "total": 279.0266,
+          "interval": 13.4590761118323,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.69181522236646,
+            "if_us_short_tons": 2.44197369263056
+          }
+        },
+        "52": {
+          "total": 5582.7286,
+          "interval": 147.893472879882,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 29.5786945759764,
+            "if_us_short_tons": 26.8333403484466
+          }
+        },
+        "53": {
+          "total": 259.6852,
+          "interval": 5.87427771372592,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.17485554274518,
+            "if_us_short_tons": 1.06581102008285
+          }
+        },
+        "54": {
+          "total": 314.707,
+          "interval": 24.9770703325962,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.99541406651925,
+            "if_us_short_tons": 4.5317634111276
+          }
+        },
+        "61": {
+          "total": 1654.7813,
+          "interval": 148.863013169476,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 29.7726026338952,
+            "if_us_short_tons": 27.0092507795535
+          }
+        },
+        "62": {
+          "total": 5300.1585,
+          "interval": 143.457247901068,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 28.6914495802135,
+            "if_us_short_tons": 26.0284452276491
+          }
+        }
+      },
+      "vmt": 72170167.6600799,
+      "secs": 0.376573085784912
+    },
+    {
+      "tract_geoid": "36109001600",
+      "pop": 4592.31113981166,
+      "area_km2": 67.150862,
+      "total": 24013.1923,
+      "h95_sum": 296.999106530124,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 59.3998213060248,
+        "if_us_short_tons": 53.8866114475526
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 229.4861,
+          "interval": 6.42595270892303,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.28519054178461,
+            "if_us_short_tons": 1.16590524749933
+          }
+        },
+        "21": {
+          "total": 4075.5475,
+          "interval": 30.7780359117984,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.15560718235969,
+            "if_us_short_tons": 5.58427290127111
+          }
+        },
+        "31": {
+          "total": 9921.3072,
+          "interval": 246.860473179607,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 49.3720946359214,
+            "if_us_short_tons": 44.7896108355437
+          }
+        },
+        "32": {
+          "total": 778.5309,
+          "interval": 20.7923575786532,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.15847151573065,
+            "if_us_short_tons": 3.77250190079551
+          }
+        },
+        "41": {
+          "total": 273.2875,
+          "interval": 20.0198959159253,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.00397918318506,
+            "if_us_short_tons": 3.63234881426315
+          }
+        },
+        "42": {
+          "total": 110.7322,
+          "interval": 6.35806887030417,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.27161377406083,
+            "if_us_short_tons": 1.1535886110018
+          }
+        },
+        "43": {
+          "total": 474.116,
+          "interval": 31.4750434966798,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.29500869933595,
+            "if_us_short_tons": 5.71073583020482
+          }
+        },
+        "51": {
+          "total": 181.8689,
+          "interval": 8.73112028937808,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.74622405787562,
+            "if_us_short_tons": 1.58414781792564
+          }
+        },
+        "52": {
+          "total": 3606.059,
+          "interval": 97.573145498121,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 19.5146290996242,
+            "if_us_short_tons": 17.703373725939
+          }
+        },
+        "53": {
+          "total": 169.7326,
+          "interval": 3.80165660717603,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.760331321435205,
+            "if_us_short_tons": 0.689760972150053
+          }
+        },
+        "54": {
+          "total": 201.2518,
+          "interval": 15.9541202157695,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.19082404315389,
+            "if_us_short_tons": 2.89466687997431
+          }
+        },
+        "61": {
+          "total": 1008.0703,
+          "interval": 89.7965366481523,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 17.9593073296305,
+            "if_us_short_tons": 16.2924095504109
+          }
+        },
+        "62": {
+          "total": 2983.2023,
+          "interval": 80.5383027301945,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 16.1076605460389,
+            "if_us_short_tons": 14.6126238444666
+          }
+        }
+      },
+      "vmt": 44106863.7582529,
+      "secs": 0.493613958358765
+    },
+    {
+      "tract_geoid": "36109001700",
+      "pop": 4437.40535294521,
+      "area_km2": 119.634912,
+      "total": 24334.2035,
+      "h95_sum": 301.564288710968,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 60.3128577421936,
+        "if_us_short_tons": 54.7149041695089
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 242.4434,
+          "interval": 6.7887801494021,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.35775602988042,
+            "if_us_short_tons": 1.2317355509505
+          }
+        },
+        "21": {
+          "total": 4138.1378,
+          "interval": 31.2507996408435,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.2501599281687,
+            "if_us_short_tons": 5.67004970939414
+          }
+        },
+        "31": {
+          "total": 10081.9818,
+          "interval": 250.657240655207,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 50.1314481310413,
+            "if_us_short_tons": 45.4784847385822
+          }
+        },
+        "32": {
+          "total": 790.3665,
+          "interval": 21.0169495865932,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.20338991731864,
+            "if_us_short_tons": 3.81325118926133
+          }
+        },
+        "41": {
+          "total": 275.058,
+          "interval": 20.1470764509196,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.02941529018393,
+            "if_us_short_tons": 3.65542406237753
+          }
+        },
+        "42": {
+          "total": 112.6193,
+          "interval": 6.46942334802971,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.29388466960594,
+            "if_us_short_tons": 1.17379242758645
+          }
+        },
+        "43": {
+          "total": 474.3634,
+          "interval": 31.479630557794,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.29592611155881,
+            "if_us_short_tons": 5.71156809257369
+          }
+        },
+        "51": {
+          "total": 179.2514,
+          "interval": 8.60354128757478,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.72070825751496,
+            "if_us_short_tons": 1.56100027320956
+          }
+        },
+        "52": {
+          "total": 3681.6637,
+          "interval": 99.4698657863233,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 19.8939731572647,
+            "if_us_short_tons": 18.0475088662401
+          }
+        },
+        "53": {
+          "total": 171.6086,
+          "interval": 3.83915623040234,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.767831246080468,
+            "if_us_short_tons": 0.696564789339385
+          }
+        },
+        "54": {
+          "total": 196.9306,
+          "interval": 15.6205348371245,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.1241069674249,
+            "if_us_short_tons": 2.83414216697554
+          }
+        },
+        "61": {
+          "total": 1039.4174,
+          "interval": 92.8734691799266,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 18.5746938359853,
+            "if_us_short_tons": 16.8506787981779
+          }
+        },
+        "62": {
+          "total": 2950.3616,
+          "interval": 79.7266194686222,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.9453238937244,
+            "if_us_short_tons": 14.4653545107442
+          }
+        }
+      },
+      "vmt": 44784000.5229583,
+      "secs": 0.476114988327026
+    },
+    {
+      "tract_geoid": "36109001800",
+      "pop": 5173.20784056085,
+      "area_km2": 165.139687,
+      "total": 27223.8711,
+      "h95_sum": 336.931045047793,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 67.3862090095586,
+        "if_us_short_tons": 61.1317404999221
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 273.8057,
+          "interval": 7.6669683813026,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.53339367626052,
+            "if_us_short_tons": 1.39107134351604
+          }
+        },
+        "21": {
+          "total": 4606.2189,
+          "interval": 34.7857001783708,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.95714003567416,
+            "if_us_short_tons": 6.31141127440666
+          }
+        },
+        "31": {
+          "total": 11222.3943,
+          "interval": 279.010064420048,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 55.8020128840096,
+            "if_us_short_tons": 50.6227345496569
+          }
+        },
+        "32": {
+          "total": 889.6915,
+          "interval": 23.6581415681745,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.7316283136349,
+            "if_us_short_tons": 4.29246100148151
+          }
+        },
+        "41": {
+          "total": 317.9082,
+          "interval": 23.3340877197337,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.66681754394673,
+            "if_us_short_tons": 4.23366566023275
+          }
+        },
+        "42": {
+          "total": 128.6024,
+          "interval": 7.38757675901389,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.47751535180278,
+            "if_us_short_tons": 1.34037938027121
+          }
+        },
+        "43": {
+          "total": 541.6859,
+          "interval": 35.9472822507326,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.18945645014652,
+            "if_us_short_tons": 6.52216518046749
+          }
+        },
+        "51": {
+          "total": 207.1371,
+          "interval": 9.96154678289296,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.99230935657859,
+            "if_us_short_tons": 1.80739264564732
+          }
+        },
+        "52": {
+          "total": 4135.58,
+          "interval": 112.039653027178,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 22.4079306054356,
+            "if_us_short_tons": 20.3281327002302
+          }
+        },
+        "53": {
+          "total": 195.964,
+          "interval": 4.38401690787194,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.876803381574387,
+            "if_us_short_tons": 0.795422647744681
+          }
+        },
+        "54": {
+          "total": 226.7809,
+          "interval": 17.9550325096228,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.59100650192455,
+            "if_us_short_tons": 3.25770629978673
+          }
+        },
+        "61": {
+          "total": 1173.1474,
+          "interval": 104.822427507744,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 20.9644855015487,
+            "if_us_short_tons": 19.0186613289562
+          }
+        },
+        "62": {
+          "total": 3304.9548,
+          "interval": 89.3009219127025,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 17.8601843825405,
+            "if_us_short_tons": 16.2024867254271
+          }
+        }
+      },
+      "vmt": 49971722.3813665,
+      "secs": 0.36191201210022
+    },
+    {
+      "tract_geoid": "36109001901",
+      "pop": 3286.369297757,
+      "area_km2": 153.739856,
+      "total": 14945.0402,
+      "h95_sum": 185.656308217527,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 37.1312616435054,
+        "if_us_short_tons": 33.6849139399354
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 147.1841,
+          "interval": 4.12108721752439,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.824217443504878,
+            "if_us_short_tons": 0.747717487189438
+          }
+        },
+        "21": {
+          "total": 2461.7374,
+          "interval": 18.6039509703727,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.72079019407454,
+            "if_us_short_tons": 3.37544408480606
+          }
+        },
+        "31": {
+          "total": 6252.2313,
+          "interval": 155.220746076398,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 31.0441492152796,
+            "if_us_short_tons": 28.1627784343846
+          }
+        },
+        "32": {
+          "total": 461.412,
+          "interval": 12.5246680014101,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.50493360028203,
+            "if_us_short_tons": 2.27243753688911
+          }
+        },
+        "41": {
+          "total": 184.5632,
+          "interval": 13.5011840908575,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.70023681817151,
+            "if_us_short_tons": 2.44961363583135
+          }
+        },
+        "42": {
+          "total": 67.1425,
+          "interval": 3.86471082863242,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.772942165726484,
+            "if_us_short_tons": 0.701201337649617
+          }
+        },
+        "43": {
+          "total": 294.6252,
+          "interval": 19.4257328552291,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.88514657104583,
+            "if_us_short_tons": 3.5245456819161
+          }
+        },
+        "51": {
+          "total": 120.1779,
+          "interval": 5.80457706535393,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.16091541307079,
+            "if_us_short_tons": 1.05316474716861
+          }
+        },
+        "52": {
+          "total": 2359.7542,
+          "interval": 64.2294282560323,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.8458856512065,
+            "if_us_short_tons": 11.6535914345595
+          }
+        },
+        "53": {
+          "total": 110.4366,
+          "interval": 2.47279337066202,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.494558674132405,
+            "if_us_short_tons": 0.44865608220755
+          }
+        },
+        "54": {
+          "total": 130.927,
+          "interval": 10.389064746247,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.0778129492494,
+            "if_us_short_tons": 1.88496020013345
+          }
+        },
+        "61": {
+          "total": 590.0544,
+          "interval": 52.3920604065617,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 10.4784120813123,
+            "if_us_short_tons": 9.5058555395982
+          }
+        },
+        "62": {
+          "total": 1764.7944,
+          "interval": 47.5621920618447,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 9.51243841236894,
+            "if_us_short_tons": 8.62953896789093
+          }
+        }
+      },
+      "vmt": 27435533.5131255,
+      "secs": 0.368559122085571
+    },
+    {
+      "tract_geoid": "36109001902",
+      "pop": 3532.71252825989,
+      "area_km2": 114.308238,
+      "total": 18590.8067,
+      "h95_sum": 230.085579525256,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 46.0171159050512,
+        "if_us_short_tons": 41.7460253278737
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 186.9781,
+          "interval": 5.23566732464083,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.04713346492817,
+            "if_us_short_tons": 0.949943500126158
+          }
+        },
+        "21": {
+          "total": 3145.5234,
+          "interval": 23.7546765202266,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.75093530404533,
+            "if_us_short_tons": 4.30997600855718
+          }
+        },
+        "31": {
+          "total": 7663.6189,
+          "interval": 190.532137982,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 38.1064275964001,
+            "if_us_short_tons": 34.569569611369
+          }
+        },
+        "32": {
+          "total": 607.5581,
+          "interval": 16.1558196942992,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.23116393885985,
+            "if_us_short_tons": 2.93126261777195
+          }
+        },
+        "41": {
+          "total": 217.0951,
+          "interval": 15.9345277753391,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.18690555506782,
+            "if_us_short_tons": 2.89111208737875
+          }
+        },
+        "42": {
+          "total": 87.8206,
+          "interval": 5.04487462603485,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.00897492520697,
+            "if_us_short_tons": 0.915326655190405
+          }
+        },
+        "43": {
+          "total": 369.9101,
+          "interval": 24.5479049514256,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.90958099028512,
+            "if_us_short_tons": 4.45389695418075
+          }
+        },
+        "51": {
+          "total": 141.4512,
+          "interval": 6.80260337596599,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.3605206751932,
+            "if_us_short_tons": 1.23424359498977
+          }
+        },
+        "52": {
+          "total": 2824.1305,
+          "interval": 76.5103390603563,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.3020678120713,
+            "if_us_short_tons": 13.8818024095562
+          }
+        },
+        "53": {
+          "total": 133.821,
+          "interval": 2.99378488780441,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.598756977560882,
+            "if_us_short_tons": 0.543183193011755
+          }
+        },
+        "54": {
+          "total": 154.8655,
+          "interval": 12.2612449077981,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.45224898155962,
+            "if_us_short_tons": 2.22464285475143
+          }
+        },
+        "61": {
+          "total": 801.1261,
+          "interval": 71.581794954342,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 14.3163589908684,
+            "if_us_short_tons": 12.9875824088776
+          }
+        },
+        "62": {
+          "total": 2256.9081,
+          "interval": 60.9823721275349,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 12.196474425507,
+            "if_us_short_tons": 11.0644554806202
+          }
+        }
+      },
+      "vmt": 34125002.3498456,
+      "secs": 0.376787900924683
+    },
+    {
+      "tract_geoid": "36109002000",
+      "pop": 4638.56772894539,
+      "area_km2": 55.09399,
+      "total": 27673.4266,
+      "h95_sum": 341.353346194372,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 68.2706692388744,
+        "if_us_short_tons": 61.9341093230943
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 261.893,
+          "interval": 7.33339915603982,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.46667983120796,
+            "if_us_short_tons": 1.33054956133764
+          }
+        },
+        "21": {
+          "total": 4642.8466,
+          "interval": 35.0775012566583,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 7.01550025133166,
+            "if_us_short_tons": 6.36435477147425
+          }
+        },
+        "31": {
+          "total": 11215.212,
+          "interval": 279.058243133737,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 55.8116486267473,
+            "if_us_short_tons": 50.6314759484271
+          }
+        },
+        "32": {
+          "total": 880.4109,
+          "interval": 23.4916784435073,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.69833568870147,
+            "if_us_short_tons": 4.26225844018736
+          }
+        },
+        "41": {
+          "total": 311.8118,
+          "interval": 22.9427295537607,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.58854591075214,
+            "if_us_short_tons": 4.16265882902374
+          }
+        },
+        "42": {
+          "total": 120.7492,
+          "interval": 6.94265412050756,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.38853082410151,
+            "if_us_short_tons": 1.25965397464452
+          }
+        },
+        "43": {
+          "total": 504.6831,
+          "interval": 33.4765267109728,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.69530534219456,
+            "if_us_short_tons": 6.07387883607939
+          }
+        },
+        "51": {
+          "total": 199.7445,
+          "interval": 9.61022360345749,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.9220447206915,
+            "if_us_short_tons": 1.74364964020889
+          }
+        },
+        "52": {
+          "total": 4169.8994,
+          "interval": 112.587570964434,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 22.5175141928867,
+            "if_us_short_tons": 20.4275452585202
+          }
+        },
+        "53": {
+          "total": 187.4038,
+          "interval": 4.20768135616797,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.841536271233593,
+            "if_us_short_tons": 0.763428863419617
+          }
+        },
+        "54": {
+          "total": 232.5999,
+          "interval": 18.4850477165006,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.69700954330012,
+            "if_us_short_tons": 3.35387064131624
+          }
+        },
+        "61": {
+          "total": 1213.0464,
+          "interval": 108.6758277366,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 21.73516554732,
+            "if_us_short_tons": 19.7178105059025
+          }
+        },
+        "62": {
+          "total": 3733.126,
+          "interval": 100.891691125608,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 20.1783382251216,
+            "if_us_short_tons": 18.305480516389
+          }
+        }
+      },
+      "vmt": 50267347.4235277,
+      "secs": 0.378484964370728
+    },
+    {
+      "tract_geoid": "36109002100",
+      "pop": 4981.72707623982,
+      "area_km2": 87.447965,
+      "total": 25941.7167,
+      "h95_sum": 320.917705769243,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 64.1835411538486,
+        "if_us_short_tons": 58.2263290939335
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 248.1572,
+          "interval": 6.94877439053832,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.38975487810766,
+            "if_us_short_tons": 1.26076441775983
+          }
+        },
+        "21": {
+          "total": 4407.1381,
+          "interval": 33.2821664619467,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.65643329238934,
+            "if_us_short_tons": 6.03861470568357
+          }
+        },
+        "31": {
+          "total": 10728.5144,
+          "interval": 266.945278275183,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 53.3890556550366,
+            "if_us_short_tons": 48.4337365732599
+          }
+        },
+        "32": {
+          "total": 838.3847,
+          "interval": 22.3908857639738,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.47817715279477,
+            "if_us_short_tons": 4.06253397603206
+          }
+        },
+        "41": {
+          "total": 295.5222,
+          "interval": 21.6487338676881,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.32974677353763,
+            "if_us_short_tons": 3.92788020101757
+          }
+        },
+        "42": {
+          "total": 119.7415,
+          "interval": 6.87536745763772,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.37507349152754,
+            "if_us_short_tons": 1.24744568789231
+          }
+        },
+        "43": {
+          "total": 510.5657,
+          "interval": 33.8948626044125,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.7789725208825,
+            "if_us_short_tons": 6.14978042382394
+          }
+        },
+        "51": {
+          "total": 195.8514,
+          "interval": 9.40237374484601,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.8804747489692,
+            "if_us_short_tons": 1.70593799622019
+          }
+        },
+        "52": {
+          "total": 3899.4516,
+          "interval": 105.511790290664,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 21.1023580581328,
+            "if_us_short_tons": 19.1437372083541
+          }
+        },
+        "53": {
+          "total": 183.5422,
+          "interval": 4.11096303850529,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.822192607701057,
+            "if_us_short_tons": 0.745880587047206
+          }
+        },
+        "54": {
+          "total": 216.7239,
+          "interval": 17.1806819820544,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.43613639641088,
+            "if_us_short_tons": 3.11721050338255
+          }
+        },
+        "61": {
+          "total": 1085.5712,
+          "interval": 96.7001450645264,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 19.3400290129053,
+            "if_us_short_tons": 17.5449791916649
+          }
+        },
+        "62": {
+          "total": 3212.5526,
+          "interval": 86.7301328978463,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 17.3460265795693,
+            "if_us_short_tons": 15.7360506126196
+          }
+        }
+      },
+      "vmt": 47675904.817654,
+      "secs": 0.355817079544067
+    },
+    {
+      "tract_geoid": "36109002200",
+      "pop": 4508.40383859233,
+      "area_km2": 79.314153,
+      "total": 23476.946,
+      "h95_sum": 290.426712346987,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 58.0853424693974,
+        "if_us_short_tons": 52.6941363059112
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 224.5795,
+          "interval": 6.2885582964254,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.25771165928508,
+            "if_us_short_tons": 1.1409768246235
+          }
+        },
+        "21": {
+          "total": 3988.4075,
+          "interval": 30.1199653729256,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.02399307458512,
+            "if_us_short_tons": 5.4648745911293
+          }
+        },
+        "31": {
+          "total": 9709.1784,
+          "interval": 241.582306467564,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 48.3164612935128,
+            "if_us_short_tons": 43.8319563762755
+          }
+        },
+        "32": {
+          "total": 758.728,
+          "interval": 20.2634856913873,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.05269713827745,
+            "if_us_short_tons": 3.67654499968697
+          }
+        },
+        "41": {
+          "total": 267.4445,
+          "interval": 19.5918470394042,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.91836940788084,
+            "if_us_short_tons": 3.55468493251234
+          }
+        },
+        "42": {
+          "total": 108.3644,
+          "interval": 6.22212589396668,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.24442517879334,
+            "if_us_short_tons": 1.12892353227309
+          }
+        },
+        "43": {
+          "total": 462.056,
+          "interval": 30.674448105181,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 6.1348896210362,
+            "if_us_short_tons": 5.56547824578842
+          }
+        },
+        "51": {
+          "total": 177.243,
+          "interval": 8.50903657193902,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.7018073143878,
+            "if_us_short_tons": 1.543853626033
+          }
+        },
+        "52": {
+          "total": 3528.9574,
+          "interval": 95.4869171039027,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 19.0973834207805,
+            "if_us_short_tons": 17.3248548132611
+          }
+        },
+        "53": {
+          "total": 166.1037,
+          "interval": 3.72037272605823,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 0.744074545211645,
+            "if_us_short_tons": 0.675013072838445
+          }
+        },
+        "54": {
+          "total": 196.1325,
+          "interval": 15.5483131476549,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 3.10966262953099,
+            "if_us_short_tons": 2.82103848405878
+          }
+        },
+        "61": {
+          "total": 982.4292,
+          "interval": 87.5124828256165,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 17.5024965651233,
+            "if_us_short_tons": 15.8779977957823
+          }
+        },
+        "62": {
+          "total": 2907.3219,
+          "interval": 78.4897402234666,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 15.6979480446933,
+            "if_us_short_tons": 14.2409389154586
+          }
+        }
+      },
+      "vmt": 43146127.6378294,
+      "secs": 0.565363168716431
+    },
+    {
+      "tract_geoid": "36109002300",
+      "pop": 6126.30872364193,
+      "area_km2": 169.762369,
+      "total": 33154.2277,
+      "h95_sum": 410.647090518608,
+      "se_sum": 3408.0403,
+      "cars_of_error": {
+        "if_metric_tonnes": 82.1294181037216,
+        "if_us_short_tons": 74.506554808776
+      },
+      "by_sourcetype": {
+        "11": {
+          "total": 329.467,
+          "interval": 9.22556876133273,
+          "n_rows": 4,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.84511375226655,
+            "if_us_short_tons": 1.67385903962035
+          }
+        },
+        "21": {
+          "total": 5623.4953,
+          "interval": 42.4680715221904,
+          "n_rows": 16,
+          "cars_of_error": {
+            "if_metric_tonnes": 8.49361430443808,
+            "if_us_short_tons": 7.70527728443194
+          }
+        },
+        "31": {
+          "total": 13700.8438,
+          "interval": 340.629031770046,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 68.1258063540092,
+            "if_us_short_tons": 61.8026919245522
+          }
+        },
+        "32": {
+          "total": 1074.0633,
+          "interval": 28.5608473536524,
+          "n_rows": 28,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.71216947073048,
+            "if_us_short_tons": 5.18199297614057
+          }
+        },
+        "41": {
+          "total": 379.1851,
+          "interval": 27.7740319707391,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 5.55480639414782,
+            "if_us_short_tons": 5.03923559442532
+          }
+        },
+        "42": {
+          "total": 155.2528,
+          "interval": 8.91851338024884,
+          "n_rows": 40,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.78370267604977,
+            "if_us_short_tons": 1.61814784840951
+          }
+        },
+        "43": {
+          "total": 653.9406,
+          "interval": 43.3966817800664,
+          "n_rows": 44,
+          "cars_of_error": {
+            "if_metric_tonnes": 8.67933635601328,
+            "if_us_short_tons": 7.87376149550246
+          }
+        },
+        "51": {
+          "total": 247.1093,
+          "interval": 11.860531296677,
+          "n_rows": 36,
+          "cars_of_error": {
+            "if_metric_tonnes": 2.37210625933539,
+            "if_us_short_tons": 2.15193860012755
+          }
+        },
+        "52": {
+          "total": 5003.1732,
+          "interval": 135.17392908549,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 27.0347858170981,
+            "if_us_short_tons": 24.5255451424398
+          }
+        },
+        "53": {
+          "total": 236.5741,
+          "interval": 5.29252212566005,
+          "n_rows": 52,
+          "cars_of_error": {
+            "if_metric_tonnes": 1.05850442513201,
+            "if_us_short_tons": 0.960259061702231
+          }
+        },
+        "54": {
+          "total": 271.4812,
+          "interval": 21.5339051808947,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 4.30678103617894,
+            "if_us_short_tons": 3.90704603454292
+          }
+        },
+        "61": {
+          "total": 1427.5566,
+          "interval": 127.554275329714,
+          "n_rows": 32,
+          "cars_of_error": {
+            "if_metric_tonnes": 25.5108550659428,
+            "if_us_short_tons": 23.143058420175
+          }
+        },
+        "62": {
+          "total": 4052.0854,
+          "interval": 109.498129666142,
+          "n_rows": 20,
+          "cars_of_error": {
+            "if_metric_tonnes": 21.8996259332283,
+            "if_us_short_tons": 19.867006458333
+          }
+        }
+      },
+      "vmt": 60910073.0548083,
+      "secs": 0.332459926605225
+    }
+  ],
+  "per_person_summary": {
+    "candidate": "P4",
+    "run_vmt": "1bf7f3f06f14",
+    "run_vehicles": "ed0c22e5f8f3",
+    "cars_per_ton_year": 5,
+    "units_status": "API states no units for pollutant 98; values labelled US short tons per project plan, cars = tons / cars_per_ton_year",
+    "county_total": {
+      "us_short_tons": 403121.7327,
+      "cars": 80624.34654
+    },
+    "tract_sum": {
+      "us_short_tons": 502647.2634,
+      "cars": 100529.45268
+    },
+    "ratio": 1.24688703839757,
+    "county_h95": {
+      "us_short_tons": 5041.96082641995,
+      "cars": 1008.39216528399
+    },
+    "county_by_sourcetype": {
+      "11": {
+        "total": {
+          "us_short_tons": 3331.4027,
+          "cars": 666.28054
+        },
+        "h95": {
+          "us_short_tons": 95.2458997994317,
+          "cars": 19.0491799598863
+        }
+      },
+      "21": {
+        "total": {
+          "us_short_tons": 101228.1248,
+          "cars": 20245.62496
+        },
+        "h95": {
+          "us_short_tons": 763.975500954069,
+          "cars": 152.795100190814
+        }
+      },
+      "31": {
+        "total": {
+          "us_short_tons": 174581.7119,
+          "cars": 34916.34238
+        },
+        "h95": {
+          "us_short_tons": 4544.00643480742,
+          "cars": 908.801286961483
+        }
+      },
+      "32": {
+        "total": {
+          "us_short_tons": 14977.6691,
+          "cars": 2995.53382
+        },
+        "h95": {
+          "us_short_tons": 429.875417714285,
+          "cars": 85.975083542857
+        }
+      },
+      "41": {
+        "total": {
+          "us_short_tons": 4220.0029,
+          "cars": 844.00058
+        },
+        "h95": {
+          "us_short_tons": 314.517060209974,
+          "cars": 62.9034120419948
+        }
+      },
+      "42": {
+        "total": {
+          "us_short_tons": 1765.3179,
+          "cars": 353.06358
+        },
+        "h95": {
+          "us_short_tons": 101.701922660817,
+          "cars": 20.3403845321634
+        }
+      },
+      "43": {
+        "total": {
+          "us_short_tons": 5658.181,
+          "cars": 1131.6362
+        },
+        "h95": {
+          "us_short_tons": 361.412288885293,
+          "cars": 72.2824577770585
+        }
+      },
+      "51": {
+        "total": {
+          "us_short_tons": 2746.9582,
+          "cars": 549.39164
+        },
+        "h95": {
+          "us_short_tons": 132.053968602736,
+          "cars": 26.4107937205471
+        }
+      },
+      "52": {
+        "total": {
+          "us_short_tons": 48768.1602,
+          "cars": 9753.63204
+        },
+        "h95": {
+          "us_short_tons": 1407.70847355843,
+          "cars": 281.541694711686
+        }
+      },
+      "53": {
+        "total": {
+          "us_short_tons": 2406.2038,
+          "cars": 481.24076
+        },
+        "h95": {
+          "us_short_tons": 50.6606520458402,
+          "cars": 10.132130409168
+        }
+      },
+      "54": {
+        "total": {
+          "us_short_tons": 2341.3067,
+          "cars": 468.26134
+        },
+        "h95": {
+          "us_short_tons": 185.054658015655,
+          "cars": 37.0109316031309
+        }
+      },
+      "61": {
+        "total": {
+          "us_short_tons": 11740.0234,
+          "cars": 2348.00468
+        },
+        "h95": {
+          "us_short_tons": 1048.22322217264,
+          "cars": 209.644644434528
+        }
+      },
+      "62": {
+        "total": {
+          "us_short_tons": 29356.6701,
+          "cars": 5871.33402
+        },
+        "h95": {
+          "us_short_tons": 788.22783493997,
+          "cars": 157.645566987994
+        }
+      }
+    },
+    "tract_sum_by_sourcetype": {
+      "11": {
+        "us_short_tons": 4590.1915,
+        "cars": 918.0383
+      },
+      "21": {
+        "us_short_tons": 98149.5446,
+        "cars": 19629.90892
+      },
+      "31": {
+        "us_short_tons": 211933.2994,
+        "cars": 42386.65988
+      },
+      "32": {
+        "us_short_tons": 17079.9498,
+        "cars": 3415.98996
+      },
+      "41": {
+        "us_short_tons": 5701.2836,
+        "cars": 1140.25672
+      },
+      "42": {
+        "us_short_tons": 2262.6955,
+        "cars": 452.5391
+      },
+      "43": {
+        "us_short_tons": 9012.445,
+        "cars": 1802.489
+      },
+      "51": {
+        "us_short_tons": 3607.0437,
+        "cars": 721.40874
+      },
+      "52": {
+        "us_short_tons": 70243.6655,
+        "cars": 14048.7331
+      },
+      "53": {
+        "us_short_tons": 3272.0166,
+        "cars": 654.40332
+      },
+      "54": {
+        "us_short_tons": 3663.8345,
+        "cars": 732.7669
+      },
+      "61": {
+        "us_short_tons": 18551.0992,
+        "cars": 3710.21984
+      },
+      "62": {
+        "us_short_tons": 54580.1945,
+        "cars": 10916.0389
+      }
+    },
+    "served_for_comparison": {
+      "county_total": {
+        "us_short_tons": 188056.6099,
+        "cars": 37611.32198
+      },
+      "tract_sum": {
+        "us_short_tons": 604403.7301,
+        "cars": 120880.74602
+      },
+      "ratio": 3.21394568593678,
+      "county_h95": {
+        "us_short_tons": 2418.46971162394,
+        "cars": 483.693942324788
+      }
+    }
+  }
+}

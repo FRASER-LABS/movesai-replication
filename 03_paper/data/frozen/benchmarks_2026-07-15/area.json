@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "service": "movesai-ml-api",
+    "base_url": "https://<movesai-api>",
+    "instance_config_benchmarked": "AWS App Runner, 2 vCPU / 4096 MB, always-on (min instances=1, no scale-to-zero)",
+    "auth_header_used": "Authorization: Bearer <redacted, fetched from Secrets Manager movesai/ml-api-key>",
+    "pollutant": "98 (CO2e) - only pollutant with models loaded by default",
+    "suite": "Suite 2 of 3: ONE AREA over MULTIPLE YEARS",
+    "execution_order": "strictly sequential, ~5s pause between calls, no parallel curls; one 502 retry policy in place (unused - no 502s occurred)",
+    "query_shape_source": "app/web/src/pages/scenarios/Timeseries.tsx onRun() - the app's area-over-time view. For each year in [yearMin..yearMax], sequential `await api.baselineEmissions(data, 'all')` where data = scope.geoids.map(g => ({geoid:g, year, pollutant})). This is a for-loop with await per year (NOT parallel/batched); the live API call only fires when either a scenario condition is active for that year or the year is off the bundled country-snapshot grid (isSnapshotEligible false). We replicate the wire shape exactly: POST /emissions/baseline body {by:'all', data:[...]} once per year, sequential.",
+    "county_used": "36109 (Tompkins County, NY) - this is literally the app's own default Timeseries scope (see Timeseries.tsx initial state), and not a CT geoid.",
+    "state_used": "36 (New York), all 62 counties per data/geoids.csv",
+    "years_used": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "years_note": "2016-2024 as instructed to avoid the 2025-2028 country-snapshot fast-path years. Note pollutant 98's snapshot RDS files also cover 2015 and 2020 (per Suite 1 findings) - 2020 is included in this range at the user's instruction; see anomalies for whether it shows a snapshot-shortcut signature at this (much smaller) geoid scope."
+  },
+  "raw_measurements": [
+    {
+      "label": "county_2016",
+      "http_code": "200",
+      "wall_s": 0.369665,
+      "wire_bytes": 7048,
+      "decoded_bytes": 73973,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "213",
+      "content_encoding": "deflate",
+      "server_total_ms": 200,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2017",
+      "http_code": "200",
+      "wall_s": 0.345841,
+      "wire_bytes": 7050,
+      "decoded_bytes": 73974,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "218",
+      "content_encoding": "deflate",
+      "server_total_ms": 199,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2018",
+      "http_code": "200",
+      "wall_s": 0.334531,
+      "wire_bytes": 7060,
+      "decoded_bytes": 73991,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "211",
+      "content_encoding": "deflate",
+      "server_total_ms": 197,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2019",
+      "http_code": "200",
+      "wall_s": 0.348681,
+      "wire_bytes": 6690,
+      "decoded_bytes": 73362,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "218",
+      "content_encoding": "deflate",
+      "server_total_ms": 205,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2020",
+      "http_code": "200",
+      "wall_s": 0.341803,
+      "wire_bytes": 6597,
+      "decoded_bytes": 73160,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "211",
+      "content_encoding": "deflate",
+      "server_total_ms": 197,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2021",
+      "http_code": "200",
+      "wall_s": 0.618858,
+      "wire_bytes": 7138,
+      "decoded_bytes": 74165,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "516",
+      "content_encoding": "deflate",
+      "server_total_ms": 503,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2022",
+      "http_code": "200",
+      "wall_s": 0.419311,
+      "wire_bytes": 7246,
+      "decoded_bytes": 74283,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "210",
+      "content_encoding": "deflate",
+      "server_total_ms": 197,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2023",
+      "http_code": "200",
+      "wall_s": 0.350216,
+      "wire_bytes": 7204,
+      "decoded_bytes": 74243,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "217",
+      "content_encoding": "deflate",
+      "server_total_ms": 203,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2024",
+      "http_code": "200",
+      "wall_s": 0.348172,
+      "wire_bytes": 7222,
+      "decoded_bytes": 74261,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "215",
+      "content_encoding": "deflate",
+      "server_total_ms": 202,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "county_2024_repeat",
+      "http_code": "200",
+      "wall_s": 0.133153,
+      "wire_bytes": 7222,
+      "decoded_bytes": 74261,
+      "wire_cache": "hit",
+      "envoy_upstream_ms": "7",
+      "content_encoding": "deflate",
+      "server_total_ms": 202,
+      "input_rows": 1,
+      "output_rows": 446,
+      "error": null
+    },
+    {
+      "label": "state_2016",
+      "http_code": "200",
+      "wall_s": 0.826049,
+      "wire_bytes": 398199,
+      "decoded_bytes": 4524318,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "643",
+      "content_encoding": "deflate",
+      "server_total_ms": 551,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2017",
+      "http_code": "200",
+      "wall_s": 0.871742,
+      "wire_bytes": 398130,
+      "decoded_bytes": 4524633,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "670",
+      "content_encoding": "deflate",
+      "server_total_ms": 553,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2018",
+      "http_code": "200",
+      "wall_s": 0.865126,
+      "wire_bytes": 397718,
+      "decoded_bytes": 4524284,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "646",
+      "content_encoding": "deflate",
+      "server_total_ms": 555,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2019",
+      "http_code": "200",
+      "wall_s": 0.846555,
+      "wire_bytes": 396414,
+      "decoded_bytes": 4521402,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "653",
+      "content_encoding": "deflate",
+      "server_total_ms": 558,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2020",
+      "http_code": "200",
+      "wall_s": 1.034805,
+      "wire_bytes": 392264,
+      "decoded_bytes": 4512232,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "722",
+      "content_encoding": "deflate",
+      "server_total_ms": 560,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2021",
+      "http_code": "200",
+      "wall_s": 0.831987,
+      "wire_bytes": 400433,
+      "decoded_bytes": 4528066,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "653",
+      "content_encoding": "deflate",
+      "server_total_ms": 561,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2022",
+      "http_code": "200",
+      "wall_s": 0.956977,
+      "wire_bytes": 404454,
+      "decoded_bytes": 4534548,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "737",
+      "content_encoding": "deflate",
+      "server_total_ms": 583,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2023",
+      "http_code": "200",
+      "wall_s": 0.840317,
+      "wire_bytes": 401916,
+      "decoded_bytes": 4530628,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "645",
+      "content_encoding": "deflate",
+      "server_total_ms": 552,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2024",
+      "http_code": "200",
+      "wall_s": 0.961011,
+      "wire_bytes": 402485,
+      "decoded_bytes": 4531239,
+      "wire_cache": "miss_or_absent",
+      "envoy_upstream_ms": "665",
+      "content_encoding": "deflate",
+      "server_total_ms": 571,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    },
+    {
+      "label": "state_2024_repeat",
+      "http_code": "200",
+      "wall_s": 0.210359,
+      "wire_bytes": 402485,
+      "decoded_bytes": 4531239,
+      "wire_cache": "hit",
+      "envoy_upstream_ms": "8",
+      "content_encoding": "deflate",
+      "server_total_ms": 571,
+      "input_rows": 62,
+      "output_rows": 27652,
+      "error": null
+    }
+  ],
+  "summary": {
+    "app_query_shape": {
+      "endpoint": "POST /emissions/baseline",
+      "body_shape": "{\"by\":\"all\",\"data\":[{\"geoid\":<g>,\"year\":<y>,\"pollutant\":\"98\"}, ...]}",
+      "calls_per_sweep": "1 call per year, sequential for-loop with await (Timeseries.tsx onRun) - NOT one call for the whole year range, NOT parallel."
+    },
+    "county_sweep_36109_tompkins_ny": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "n_calls": 9,
+      "sweep_total_wall_s": 3.477,
+      "sweep_total_server_ms": 2103,
+      "per_call_server_total_ms": {
+        "values": [
+          200,
+          199,
+          197,
+          205,
+          197,
+          503,
+          197,
+          203,
+          202
+        ],
+        "median": 200,
+        "mean": 233.67,
+        "stdev": 95.26
+      },
+      "per_call_wall_s": {
+        "values": [
+          0.369665,
+          0.345841,
+          0.334531,
+          0.348681,
+          0.341803,
+          0.618858,
+          0.419311,
+          0.350216,
+          0.348172
+        ],
+        "median": 0.348681,
+        "mean": 0.39,
+        "stdev": 0.09
+      },
+      "per_call_envoy_upstream_ms": {
+        "values": [
+          213,
+          218,
+          211,
+          218,
+          211,
+          516,
+          210,
+          217,
+          215
+        ],
+        "median": 215,
+        "mean": 247.67,
+        "stdev": 94.92
+      },
+      "output_rows_per_call": 446,
+      "note": "As the app would issue this sweep (sequential, no artificial delay), the full 9-year Tompkins County line-chart population takes ~3.5s wall / ~2.1s summed server compute. All calls HTTP 200, all wire-cache miss (fresh years each call)."
+    },
+    "state_sweep_36_ny_62_counties": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "n_calls": 9,
+      "sweep_total_wall_s": 8.035,
+      "sweep_total_server_ms": 5044,
+      "per_call_server_total_ms": {
+        "values": [
+          551,
+          553,
+          555,
+          558,
+          560,
+          561,
+          583,
+          552,
+          571
+        ],
+        "median": 558,
+        "mean": 560.44,
+        "stdev": 9.84
+      },
+      "per_call_wall_s": {
+        "values": [
+          0.826049,
+          0.871742,
+          0.865126,
+          0.846555,
+          1.034805,
+          0.831987,
+          0.956977,
+          0.840317,
+          0.961011
+        ],
+        "median": 0.865126,
+        "mean": 0.89,
+        "stdev": 0.07
+      },
+      "per_call_envoy_upstream_ms": {
+        "values": [
+          643,
+          670,
+          646,
+          653,
+          722,
+          653,
+          737,
+          645,
+          665
+        ],
+        "median": 653,
+        "mean": 670.44,
+        "stdev": 32.87
+      },
+      "output_rows_per_call": 27652,
+      "note": "62-county NY statewide 9-year sweep takes ~8.0s wall / ~5.0s summed server compute. All calls HTTP 200, all wire-cache miss (fresh years each call). Scaling from 1 county (median 200ms server) to 62 counties (median 558ms server) is sublinear (~2.8x for 62x the geoids), consistent with a mostly-fixed per-request overhead (parse/normalize/cache-lookup/serialize) plus a much smaller per-geoid compute increment than the full-country suite showed."
+    },
+    "cache_hit_repeats": {
+      "county_36109_year_2024": {
+        "first_occurrence": {
+          "wall_s": 0.348172,
+          "server_total_ms": 202
+        },
+        "repeat": {
+          "wall_s": 0.133153,
+          "wire_cache_header": "hit",
+          "envoy_upstream_service_time_ms": "7",
+          "embedded_timing_total_ms_STALE": 202
+        },
+        "note": "Wire-cache hit. Honest server handling time is envoy_upstream_service_time_ms (7ms), not the embedded _timing.total_ms (stale copy of the original 202ms compute)."
+      },
+      "state_36_ny_year_2024": {
+        "first_occurrence": {
+          "wall_s": 0.961011,
+          "server_total_ms": 571
+        },
+        "repeat": {
+          "wall_s": 0.210359,
+          "wire_cache_header": "hit",
+          "envoy_upstream_service_time_ms": "8",
+          "embedded_timing_total_ms_STALE": 571
+        },
+        "note": "Wire-cache hit. Honest server handling time is envoy_upstream_service_time_ms (8ms), not the embedded _timing.total_ms (stale copy of the original 571ms compute)."
+      }
+    }
+  },
+  "anomalies": [
+    {
+      "type": "One elevated single-county call (county_2021)",
+      "detail": "county_2021 server_total_ms=503 / envoy_ms=516 vs the other 8 county-sweep calls clustered at 197-205ms server / 210-218ms envoy. Not a snapshot year, not a wire-cache event (all misses), no HTTP errors. Looks like a one-off scheduling/GC blip on a lightly-loaded instance rather than a systemic issue - the other 8 calls (including the very next one, county_2022) returned to baseline immediately.",
+      "recommendation": "Informational only. If this recurs consistently at small-geoid scale it would be worth a closer look, but a single outlier in 9 calls is not enough to act on."
+    },
+    {
+      "type": "No 502s or instability observed in this suite (contrast with Suite 1)",
+      "detail": "Suite 1 (full country-tier, 3228 geoids, 1.44M output rows/call) crashed the instance (502s + a dead /health) after 6 consecutive heavy calls. This suite's heaviest single call (62 counties, 27,652 output rows) is ~52x smaller by output-row count than a country-tier call, and all 20 sequential calls (9 county + 9 state + 2 cache-hit repeats) completed cleanly with zero errors and no retries needed. Area-scoped queries (the actual Timeseries/app usage pattern for a realistic county or state selection) do not appear to stress this instance size the way full-country queries do.",
+      "recommendation": "None needed for this suite; reinforces that the OOM risk found in Suite 1 is specific to country-tier (~3200+ geoid) payloads, not typical app usage."
+    },
+    {
+      "type": "Area queries are compute-cheap relative to country-tier - sub-linear geoid scaling",
+      "detail": "Single-county (1 geoid) server compute: median 200ms. 62-county NY statewide: median 558ms. That's a 2.8x increase in server time for a 62x increase in geoid count, implying most of the ~200ms floor is fixed per-request overhead (parse/normalize/activity-runtime-lookup/cache-lookup/serialize) rather than per-geoid LightGBM predict cost. This tracks with Suite 1's finding that the full 1.44M-row country-tier predict_detail stage alone took ~18-20s - the marginal per-geoid cost only becomes dominant at much larger scale.",
+      "recommendation": "None needed - informational scaling characterization for whoever is reasoning about Timeseries-tab latency for typical (single-county to single-state) user selections."
+    }
+  ]
+}

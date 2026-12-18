@@ -1,0 +1,10 @@
+{
+  "geoid": "36109",
+  "county_name": "Tompkins County, NY",
+  "year": 2026,
+  "pollutant_code": "110",
+  "pollutant_name": "PM25",
+  "emissions_pm25": 9.5985,
+  "vehicles": 84576.5033,
+  "vmt": 869650136.00590003
+}

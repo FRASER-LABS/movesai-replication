@@ -1,0 +1,8 @@
+# P7: one per-person model for miles (every road type row kept), NEI rate (source type x fuel, no road) as a feature, learning rate 0.15
+label: Rate + NEI rate (source type x fuel) feature, fast
+hypothesis: "One per-person model on every road type row, with the county's NEI rate matched by source type x fuel as a feature and a learning rate of 0.15, replaces P4's two models (644 + 483 trees) with one of about 100-200 trees at similar county accuracy."
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15

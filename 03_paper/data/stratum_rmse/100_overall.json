@@ -1,0 +1,21 @@
+{
+  "pollutant": "100",
+  "served_trees": 268,
+  "strategy": "RT-W",
+  "variant": "RT-W-100-268t",
+  "source_file": "lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/100/benchmark.json",
+  "source_trail": "full_curve_detail/0",
+  "fingerprint_partA_sha256": "63c8093a54a58b29175ac71af75c3fea1fbfed879be0dd12f379559aa398d60a",
+  "split_fingerprint": "0b570c8c5e33eec1",
+  "n": 5983617,
+  "rmse": 0.07475884732020821,
+  "mae": 0.00652308462145627,
+  "r2": 0.9954696991216082,
+  "rmse_rate": null,
+  "mae_pct_of_mean": 9.314491320414895,
+  "sum_calibration_ratio": 0.9977798726742765,
+  "overall_rmse_matched_manifest": true,
+  "manifest_rmse": 0.07475884732020821,
+  "three_way_exists": false,
+  "p34_note": "Extracted from lab benchmark.json that matches the served rate_v1/manifest.json metrics_full_split.rmse. Not yet published via /snapshots or a fresh /model/summary performance table."
+}
