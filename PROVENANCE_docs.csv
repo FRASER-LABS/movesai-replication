@@ -1,0 +1,17 @@
+public_path,source_repo,source_commit,source_path,source_sha256,change_class
+AGENTS.md,moves_anywhere,0208c6bf,AGENTS.md,a5f8da7875b76612b6eebe9e0e2f090878b0cae3c1503b8ccb488f967705f1c4,new_doc
+tests/test_agent_files.sh,moves_anywhere,0208c6bf,tests/test_agent_files.sh,e634fe166f33bea62056b550b94e7af346fe9a953a3b655d2448ac534a5d6726,new_wrapper
+.claude/skills/retrain-emissions/SKILL.md,movesai,d2b849c,.claude/skills/rate-tweedie-recipe/SKILL.md,f53889ff46a7a681976b18f4dd1ebc11f1f407859bc42e8b9967871ad6eae5b3,new_doc
+data/fetch_data.py,movesai,d2b849c,.claude/hooks/fetch-training-data.sh,4815f8d03aa1e08eb9fe06a8c9b3fb48d6927c49511b1c2ca20d21d70c1b64cb,new_wrapper
+data/DATA_DICTIONARY.md,movesai,d2b849c,docs/DATA_CORPUS_V3.md,f33ea9fe50ced81a5d0424f4b11eaf59b9e204d9a5b06455fa2e9444a46fb38d,new_doc
+README.md,,,,,new_doc
+CLAUDE.md,,,,,new_doc
+docs/REPLICATION_LEVELS.md,,,,,new_doc
+docs/KNOWN_DIFFERENCES.md,,,,,new_doc
+data/README.md,,,,,new_doc
+data/MANIFEST.csv,,,,,new_doc
+.claude/skills/movesai-replication/SKILL.md,,,,,new_doc
+.claude/skills/check-the-numbers/SKILL.md,,,,,new_doc
+.claude/skills/score-the-models/SKILL.md,,,,,new_doc
+.claude/skills/activity-model/SKILL.md,,,,,new_doc
+.claude/skills/troubleshoot/SKILL.md,,,,,new_doc
