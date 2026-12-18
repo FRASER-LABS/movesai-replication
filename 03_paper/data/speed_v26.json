@@ -1,0 +1,24 @@
+{
+ "source": [
+  "verify/v26_verify/speed/01_RESULTS.md (country tier, by=all, 3,228 geoids, n=5 genuine probes, median _timing.total_ms)",
+  "county_ms/state_ms: carried from the :v25 probes (verify/v25_verify/county_state); not re-measured on :v26"
+ ],
+ "measured_at": "2026-10-05",
+ "country_ms_by_pollutant": {
+  "98": 13152,
+  "3": 18710,
+  "110": 12331
+ },
+ "county_ms": 77,
+ "county_n": 10,
+ "state_ms": 284.5,
+ "state_n": 10,
+ "state_counties": 62,
+ "country_counties": 3228,
+ "instance": {
+  "vcpu": 4,
+  "gb": 8
+ },
+ "country_n": 5,
+ "county_state_measured_on": "v25"
+}

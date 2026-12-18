@@ -1,0 +1,358 @@
+{
+  "generated": "2026-12-15T20:16:34Z",
+  "snapshot_fingerprint": "71f85c39bcde9faa",
+  "units": {
+    "emissions": "US short tons/yr (metric also given)",
+    "vmt": "miles/yr"
+  },
+  "movesai": {
+    "co2e": {
+      "2025": {
+        "counties": 3143,
+        "emissions_us_tons": 1722642379.470746,
+        "emissions_metric_tonnes": 1562754879.13315,
+        "vmt_miles": 3285865607459.3916,
+        "vehicles": 285763169.327221,
+        "vmt_per_vehicle": 11498.562306665983,
+        "g_per_mile": 475.59914671661244,
+        "by_class": {
+          "motorcycle": {
+            "vehicles": 9672835.810405,
+            "vmt": 24313141348.89287,
+            "emissions": 10415380.682274
+          },
+          "passenger": {
+            "vehicles": 94074463.38766,
+            "vmt": 1185972469387.6729,
+            "emissions": 396335424.578462
+          },
+          "lightTruck": {
+            "vehicles": 165231069.068973,
+            "vmt": 1711609594657.169,
+            "emissions": 763735605.962783
+          },
+          "bus": {
+            "vehicles": 954706.399492,
+            "vmt": 18884481110.173996,
+            "emissions": 29846955.287238
+          },
+          "heavyDuty": {
+            "vehicles": 12242026.818671,
+            "vmt": 147877725263.21973,
+            "emissions": 154078869.268697
+          },
+          "combination": {
+            "vehicles": 3588067.84202,
+            "vmt": 197208195692.26004,
+            "emissions": 368230143.691295
+          }
+        }
+      },
+      "2022": {
+        "counties": 3143,
+        "emissions_us_tons": 1796478637.796987,
+        "emissions_metric_tonnes": 1629738005.945414,
+        "vmt_miles": 3174301699451.9194,
+        "vehicles": 279285775.349156,
+        "vmt_per_vehicle": 11365.783651113228,
+        "g_per_mile": 513.4162282768544,
+        "by_class": {
+          "motorcycle": {
+            "vehicles": 9481589.821615,
+            "vmt": 23737495687.5444,
+            "emissions": 10501711.363287
+          },
+          "passenger": {
+            "vehicles": 101778282.742931,
+            "vmt": 1177005593305.7122,
+            "emissions": 437133571.88453
+          },
+          "lightTruck": {
+            "vehicles": 152850332.435031,
+            "vmt": 1627132914794.3254,
+            "emissions": 795643671.399513
+          },
+          "bus": {
+            "vehicles": 890247.953669,
+            "vmt": 18192808540.381702,
+            "emissions": 29318944.324675
+          },
+          "heavyDuty": {
+            "vehicles": 10793786.113334,
+            "vmt": 142465198813.38474,
+            "emissions": 157371868.346998
+          },
+          "combination": {
+            "vehicles": 3491536.282576,
+            "vmt": 185767688310.57184,
+            "emissions": 366508870.477986
+          }
+        }
+      },
+      "2023": {
+        "counties": 3143,
+        "emissions_us_tons": 1805176139.492595,
+        "emissions_metric_tonnes": 1637628246.7597935,
+        "vmt_miles": 3278840212654.2197,
+        "vehicles": 280218591.699385,
+        "vmt_per_vehicle": 11701.008818757175,
+        "g_per_mile": 499.45350811533876,
+        "by_class": {
+          "motorcycle": {
+            "vehicles": 9665275.273203,
+            "vmt": 23441081151.347378,
+            "emissions": 10390595.510082
+          },
+          "passenger": {
+            "vehicles": 95003257.035656,
+            "vmt": 1212480641801.7363,
+            "emissions": 436310022.187362
+          },
+          "lightTruck": {
+            "vehicles": 160107658.889442,
+            "vmt": 1690314063499.4436,
+            "emissions": 804678253.587737
+          },
+          "bus": {
+            "vehicles": 900949.288213,
+            "vmt": 18239367519.597008,
+            "emissions": 29331446.062477
+          },
+          "heavyDuty": {
+            "vehicles": 11023360.290067,
+            "vmt": 146237440439.5524,
+            "emissions": 158493786.724531
+          },
+          "combination": {
+            "vehicles": 3518090.922805,
+            "vmt": 188127618242.53778,
+            "emissions": 365972035.420406
+          }
+        }
+      }
+    },
+    "nox": {
+      "2025": {
+        "counties": 3143,
+        "emissions_us_tons": 1771784.308023,
+        "emissions_metric_tonnes": 1607335.6868099251,
+        "vmt_miles": 3285865607459.3916,
+        "vehicles": 285763169.327221,
+        "vmt_per_vehicle": 11498.562306665983,
+        "g_per_mile": 0.48916659377700655,
+        "by_class": {
+          "motorcycle": {
+            "vehicles": 9672835.810405,
+            "vmt": 24313141348.89287,
+            "emissions": 20784.593657
+          },
+          "passenger": {
+            "vehicles": 94074463.38766,
+            "vmt": 1185972469387.6729,
+            "emissions": 162407.364636
+          },
+          "lightTruck": {
+            "vehicles": 165231069.068973,
+            "vmt": 1711609594657.169,
+            "emissions": 474611.837922
+          },
+          "bus": {
+            "vehicles": 954706.399492,
+            "vmt": 18884481110.173996,
+            "emissions": 67844.418633
+          },
+          "heavyDuty": {
+            "vehicles": 12242026.818671,
+            "vmt": 147877725263.21973,
+            "emissions": 205170.795615
+          },
+          "combination": {
+            "vehicles": 3588067.84202,
+            "vmt": 197208195692.26004,
+            "emissions": 840965.297559
+          }
+        }
+      }
+    },
+    "pm25": {
+      "2025": {
+        "counties": 3143,
+        "emissions_us_tons": 40137.059985,
+        "emissions_metric_tonnes": 36411.72832685663,
+        "vmt_miles": 3285865607459.3916,
+        "vehicles": 285763169.327221,
+        "vmt_per_vehicle": 11498.562306665983,
+        "g_per_mile": 0.01108132001631373,
+        "by_class": {
+          "motorcycle": {
+            "vehicles": 9672835.810405,
+            "vmt": 24313141348.89287,
+            "emissions": 557.530812
+          },
+          "passenger": {
+            "vehicles": 94074463.38766,
+            "vmt": 1185972469387.6729,
+            "emissions": 4997.003342
+          },
+          "lightTruck": {
+            "vehicles": 165231069.068973,
+            "vmt": 1711609594657.169,
+            "emissions": 13300.284392
+          },
+          "bus": {
+            "vehicles": 954706.399492,
+            "vmt": 18884481110.173996,
+            "emissions": 1766.784476
+          },
+          "heavyDuty": {
+            "vehicles": 12242026.818671,
+            "vmt": 147877725263.21973,
+            "emissions": 5227.077127
+          },
+          "combination": {
+            "vehicles": 3588067.84202,
+            "vmt": 197208195692.26004,
+            "emissions": 14288.379836
+          }
+        }
+      }
+    }
+  },
+  "external": {
+    "fhwa_vm1_2023": {
+      "vmt_millions": {
+        "light_duty_short_wb": 2173555,
+        "motorcycles": 20181,
+        "buses": 17701,
+        "light_duty_long_wb": 705521,
+        "single_unit_trucks": 134101,
+        "combination_trucks": 195758,
+        "total": 3246817
+      },
+      "vehicles": {
+        "light_duty_short_wb": 197134299,
+        "motorcycles": 9516910,
+        "buses": 967525,
+        "light_duty_long_wb": 62103995,
+        "single_unit_trucks": 11567428,
+        "combination_trucks": 3324112,
+        "total": 284614269
+      },
+      "year": 2023,
+      "table": "Highway Statistics 2023, Table VM-1",
+      "url": "https://www.fhwa.dot.gov/policyinformation/statistics/2023/vm1.cfm",
+      "accessed": "2026-10-01"
+    },
+    "epa_ghgi_onroad_co2_2022": {
+      "value_mmt_co2": 1438.6,
+      "rows": {
+        "gasoline": {
+          "passenger_cars": 356.0,
+          "light_duty_trucks": 609.5,
+          "mhd_trucks": 27.9,
+          "buses": 2.9,
+          "motorcycles": 7.4
+        },
+        "diesel": {
+          "passenger_cars": 2.7,
+          "light_duty_trucks": 33.8,
+          "mhd_trucks": 375.6,
+          "buses": 21.4
+        },
+        "natural_gas": {
+          "mhd_trucks": 0.1,
+          "buses": 0.7
+        },
+        "lpg": {
+          "buses": 0.6
+        }
+      },
+      "year": 2022,
+      "unit": "million metric tons CO2",
+      "table": "Inventory of U.S. GHG Emissions and Sinks 1990-2022, Table 3-13 (on-road rows, excl. electricity)",
+      "url": "https://www.epa.gov/system/files/documents/2024-04/us-ghg-inventory-2024-chapter-3-energy.pdf",
+      "accessed": "2026-10-01"
+    }
+  },
+  "ratios": {
+    "vmt_2023_vs_vm1_2023": 1.009862955828499,
+    "vehicles_2023_vs_vm1_2023": 0.9845556678656368,
+    "vmt_per_vehicle_2023_vs_vm1": 1.0257042732969326,
+    "co2e_2022_vs_epa_onroad_co2_2022": 1.1328638995866913,
+    "vmt_2025_vs_vm1_2023": 1.0120267349405254
+  },
+  "by_class_2023": {
+    "motorcycle": {
+      "vm1_columns": [
+        "motorcycles"
+      ],
+      "ours_vmt_2023": 23441081151.347378,
+      "vm1_vmt_2023": 20181000000.0,
+      "vmt_ratio": 1.1615421015483562,
+      "ours_vehicles_2023": 9665275.273203,
+      "vm1_vehicles_2023": 9516910,
+      "vehicle_ratio": 1.0155896476065236
+    },
+    "passenger": {
+      "vm1_columns": [
+        "light_duty_short_wb"
+      ],
+      "ours_vmt_2023": 1212480641801.7363,
+      "vm1_vmt_2023": 2173555000000.0,
+      "vmt_ratio": 0.5578329703190102,
+      "ours_vehicles_2023": 95003257.035656,
+      "vm1_vehicles_2023": 197134299,
+      "vehicle_ratio": 0.48192149979773946
+    },
+    "lightTruck": {
+      "vm1_columns": [
+        "light_duty_long_wb"
+      ],
+      "ours_vmt_2023": 1690314063499.4436,
+      "vm1_vmt_2023": 705521000000.0,
+      "vmt_ratio": 2.3958380593907815,
+      "ours_vehicles_2023": 160107658.889442,
+      "vm1_vehicles_2023": 62103995,
+      "vehicle_ratio": 2.5780573196529786
+    },
+    "bus": {
+      "vm1_columns": [
+        "buses"
+      ],
+      "ours_vmt_2023": 18239367519.597008,
+      "vm1_vmt_2023": 17701000000.0,
+      "vmt_ratio": 1.0304145257102428,
+      "ours_vehicles_2023": 900949.288213,
+      "vm1_vehicles_2023": 967525,
+      "vehicle_ratio": 0.931189672838428
+    },
+    "heavyDuty": {
+      "vm1_columns": [
+        "single_unit_trucks"
+      ],
+      "ours_vmt_2023": 146237440439.5524,
+      "vm1_vmt_2023": 134101000000.0,
+      "vmt_ratio": 1.0905022366690211,
+      "ours_vehicles_2023": 11023360.290067,
+      "vm1_vehicles_2023": 11567428,
+      "vehicle_ratio": 0.9529655416975148
+    },
+    "combination": {
+      "vm1_columns": [
+        "combination_trucks"
+      ],
+      "ours_vmt_2023": 188127618242.53778,
+      "vm1_vmt_2023": 195758000000.0,
+      "vmt_ratio": 0.9610213541338682,
+      "ours_vehicles_2023": 3518090.922805,
+      "vm1_vehicles_2023": 3324112,
+      "vehicle_ratio": 1.058355110418963
+    },
+    "light_duty_combined": {
+      "ours_vmt_2023": 2902794705301.1797,
+      "vm1_vmt_2023": 2879076000000.0,
+      "vmt_ratio": 1.008238304685663
+    }
+  },
+  "finding": "MOVESAI's national VMT is 101% of FHWA VM-1 (2023), vehicles 98%, miles per vehicle 103%; CO2e 2022 is 113% of EPA GHG Inventory on-road CO2. The per-mile rate (499 g/mi) is plausible and all 3143 counties are present, so the shortfall is in activity (vehicles and miles per vehicle), not geography or the emission rate. The root cause in the activity inputs is not established by this check."
+}

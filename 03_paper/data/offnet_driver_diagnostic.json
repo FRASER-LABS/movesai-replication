@@ -1,0 +1,2992 @@
+{
+ "pollutants": {
+  "98": {
+   "mechanism": {
+    "top_classes": [
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61421,
+      "mass_share": 0.4052475942454928,
+      "corr_V_M": 0.9622982831668395,
+      "corr_logV_logM": 0.9472969437694078,
+      "mpv_median": 10191.270242937235,
+      "mpv_cv": 0.6571612510095646,
+      "mpv_p90_over_p10": 2.7154720722871883,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 3.543153728582294e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.8021112087290764,
+       "r2_M_only": 0.9011396533589537,
+       "r2_V_plus_M": 0.9011396533589537
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.019259119190254775,
+       "r2_per_mile": 3.444987847489699e-05,
+       "V_share": 0.055229820093828284,
+       "r2_V_only": 0.7986304905672905,
+       "r2_M_only": 0.9005784926495091,
+       "r2_V_plus_M": 0.8983595770602435
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.6129283724739817,
+       "median_r2_V_only": 0.9893110116951696,
+       "median_r2_V_plus_M": 0.9957319617106202,
+       "median_corr_V_M": 0.9766370460558422
+      }
+     },
+     {
+      "sourcetype": 21,
+      "fueltype": 1,
+      "regclass": 20,
+      "n": 61421,
+      "mass_share": 0.29196175845571076,
+      "corr_V_M": 0.9501717570748526,
+      "corr_logV_logM": 0.959433042018879,
+      "mpv_median": 13871.144827247368,
+      "mpv_cv": 0.6075311345578642,
+      "mpv_p90_over_p10": 3.185817471655331,
+      "none": {
+       "r1_per_vehicle": 0.3483182547151138,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.9704720735693939,
+       "r2_M_only": 0.8507664560007797,
+       "r2_V_plus_M": 0.9704720735693939
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.3423109647564545,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.9701598539407155,
+       "r2_M_only": 0.8173313561485931,
+       "r2_V_plus_M": 0.9701598539407155
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.5445969052826023,
+       "median_r2_V_only": 0.9818250203484371,
+       "median_r2_V_plus_M": 0.9959375033494311,
+       "median_corr_V_M": 0.9791661392959408
+      }
+     },
+     {
+      "sourcetype": 62,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61346,
+      "mass_share": 0.04881577915579937,
+      "corr_V_M": 0.6904675009675552,
+      "corr_logV_logM": 0.8082029101472132,
+      "mpv_median": 78278.81009264872,
+      "mpv_cv": 63.54563057563212,
+      "mpv_p90_over_p10": 6.820613719307349,
+      "none": {
+       "r1_per_vehicle": 0.11237670718405852,
+       "r2_per_mile": 4.7827150817653764e-05,
+       "V_share": 0.030765036370898124,
+       "r2_V_only": 0.4136704386691181,
+       "r2_M_only": 0.9724606159234205,
+       "r2_V_plus_M": 0.9737320666243391
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.06759952368611853,
+       "r2_per_mile": 4.875017749125304e-05,
+       "V_share": 0.01838797366223768,
+       "r2_V_only": -0.317154965582944,
+       "r2_M_only": 0.9724492148974428,
+       "r2_V_plus_M": 0.973494499137518
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.01532392554824701,
+       "median_r2_V_only": -0.42549807864590683,
+       "median_r2_V_plus_M": 0.9999967379638917,
+       "median_corr_V_M": 0.6937819571969945
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61410,
+      "mass_share": 0.0428092532088738,
+      "corr_V_M": 0.857764272647797,
+      "corr_logV_logM": 0.9139598204127496,
+      "mpv_median": 10740.150386832385,
+      "mpv_cv": 0.9622812113130095,
+      "mpv_p90_over_p10": 4.172150477954875,
+      "none": {
+       "r1_per_vehicle": 0.061727606715453194,
+       "r2_per_mile": 3.139478096938006e-05,
+       "V_share": 0.14131638756619183,
+       "r2_V_only": 0.7488701099033714,
+       "r2_M_only": 0.9379576319148637,
+       "r2_V_plus_M": 0.9424113318814032
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.06375747317472569,
+       "r2_per_mile": 3.0109955443018697e-05,
+       "V_share": 0.15055453948661127,
+       "r2_V_only": 0.7485926214282126,
+       "r2_M_only": 0.9354198935121337,
+       "r2_V_plus_M": 0.9413381672721711
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.6488502404107037,
+       "median_r2_V_only": 0.9906501676570744,
+       "median_r2_V_plus_M": 0.9959858228937458,
+       "median_corr_V_M": 0.9776761783128863
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61406,
+      "mass_share": 0.03710174842693255,
+      "corr_V_M": 0.7250682255241603,
+      "corr_logV_logM": 0.8270397731005047,
+      "mpv_median": 44585.68554739524,
+      "mpv_cv": 47.24268137174971,
+      "mpv_p90_over_p10": 6.3931924918041725,
+      "none": {
+       "r1_per_vehicle": 0.07830058419032096,
+       "r2_per_mile": 7.54122802080223e-05,
+       "V_share": 0.024973505855303873,
+       "r2_V_only": 0.4957800019392612,
+       "r2_M_only": 0.9863577117099009,
+       "r2_V_plus_M": 0.9870437918029598
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.04273344280233501,
+       "r2_per_mile": 7.587960903225068e-05,
+       "V_share": 0.01370222266055372,
+       "r2_V_only": -0.05637599757105938,
+       "r2_M_only": 0.9861589576693315,
+       "r2_V_plus_M": 0.9868540251686863
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.025760301868155498,
+       "median_r2_V_only": -0.08253635732383424,
+       "median_r2_V_plus_M": 0.9999888949652356,
+       "median_corr_V_M": 0.7029157594985617
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.024172119037571764,
+      "corr_V_M": 0.837344433224782,
+      "corr_logV_logM": 0.9029331701098174,
+      "mpv_median": 14194.056532387161,
+      "mpv_cv": 0.7976564377852347,
+      "mpv_p90_over_p10": 5.006591229704205,
+      "none": {
+       "r1_per_vehicle": 0.06898809546388203,
+       "r2_per_mile": 4.8475479199579085e-05,
+       "V_share": 0.10859990945847546,
+       "r2_V_only": 0.7285385748224007,
+       "r2_M_only": 0.9724523201076841,
+       "r2_V_plus_M": 0.9761446559114729
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.996310312378647e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.6679821917199437,
+       "r2_M_only": 0.9563180531235012,
+       "r2_V_plus_M": 0.9563180531235012
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.17806518163489782,
+       "median_r2_V_only": 0.7900914616429876,
+       "median_r2_V_plus_M": 0.9994930913315526,
+       "median_corr_V_M": 0.8535468335079025
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.021484018392016264,
+      "corr_V_M": 0.8395959901856614,
+      "corr_logV_logM": 0.9090177916094336,
+      "mpv_median": 11721.808297536643,
+      "mpv_cv": 0.7386708803718293,
+      "mpv_p90_over_p10": 4.525831761531116,
+      "none": {
+       "r1_per_vehicle": 0.19647862286760603,
+       "r2_per_mile": 8.310185503733414e-05,
+       "V_share": 0.1768047886642895,
+       "r2_V_only": 0.7827588507737642,
+       "r2_M_only": 0.9878129145815995,
+       "r2_V_plus_M": 0.9970181077156217
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.2513154333782789,
+       "r2_per_mile": 8.02694299049875e-05,
+       "V_share": 0.22143666406531953,
+       "r2_V_only": 0.7685860818568486,
+       "r2_M_only": 0.987805888073927,
+       "r2_V_plus_M": 0.9961050745144119
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.1993947905774786,
+       "median_r2_V_only": 0.7983466829068794,
+       "median_r2_V_plus_M": 0.9998206576907936,
+       "median_corr_V_M": 0.8535467034192685
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.015587131523082222,
+      "corr_V_M": 0.9635254648548839,
+      "corr_logV_logM": 0.9523582920582819,
+      "mpv_median": 9149.399204107798,
+      "mpv_cv": 0.657311022894491,
+      "mpv_p90_over_p10": 2.684484946383974,
+      "none": {
+       "r1_per_vehicle": 0.16682994246194918,
+       "r2_per_mile": 3.908355179398051e-05,
+       "V_share": 0.3115251307949999,
+       "r2_V_only": 0.9452080947408917,
+       "r2_M_only": 0.9756028752520115,
+       "r2_V_plus_M": 0.981634752057187
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.1911693616147467,
+       "r2_per_mile": 3.464660076014947e-05,
+       "V_share": 0.36904593176754835,
+       "r2_V_only": 0.9383648391429732,
+       "r2_M_only": 0.9743770118210843,
+       "r2_V_plus_M": 0.9797389139191887
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.589429108577805,
+       "median_r2_V_only": 0.9874146384539068,
+       "median_r2_V_plus_M": 0.9966280229964437,
+       "median_corr_V_M": 0.976637019571288
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61410,
+      "mass_share": 0.015387688849645413,
+      "corr_V_M": 0.8415877090760363,
+      "corr_logV_logM": 0.9227228146803274,
+      "mpv_median": 10211.632512229738,
+      "mpv_cv": 1.003547343343293,
+      "mpv_p90_over_p10": 4.415648329348163,
+      "none": {
+       "r1_per_vehicle": 0.29940265036994473,
+       "r2_per_mile": 2.6996082943012546e-05,
+       "V_share": 0.45844122400188475,
+       "r2_V_only": 0.884048755112731,
+       "r2_M_only": 0.9312430148280352,
+       "r2_V_plus_M": 0.987743617160354
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.26920012782837965,
+       "r2_per_mile": 2.7479219570210652e-05,
+       "V_share": 0.42783444990782926,
+       "r2_V_only": 0.8834725302690974,
+       "r2_M_only": 0.9267427436325055,
+       "r2_V_plus_M": 0.9863828583833854
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.5966898977030389,
+       "median_r2_V_only": 0.9860115641303828,
+       "median_r2_V_plus_M": 0.9967645733122126,
+       "median_corr_V_M": 0.9776760578499616
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61421,
+      "mass_share": 0.011369404975037344,
+      "corr_V_M": 0.7859538186402197,
+      "corr_logV_logM": 0.8633287769171603,
+      "mpv_median": 11280.26635877644,
+      "mpv_cv": 0.8324363912293403,
+      "mpv_p90_over_p10": 5.324581295704551,
+      "none": {
+       "r1_per_vehicle": 0.014075844956207346,
+       "r2_per_mile": 9.41701296586501e-05,
+       "V_share": 0.013786741548519325,
+       "r2_V_only": 0.6118646779857277,
+       "r2_M_only": 0.9854003189079718,
+       "r2_V_plus_M": 0.9854643413859495
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 9.695251690556607e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.5921828012684752,
+       "r2_M_only": 0.9850019276720529,
+       "r2_V_plus_M": 0.9850019276720529
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.16958813772762948,
+       "median_r2_V_only": 0.7795602445684114,
+       "median_r2_V_plus_M": 0.999733847874364,
+       "median_corr_V_M": 0.8535467806204926
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.009607611265609417,
+      "corr_V_M": 0.9599745663865705,
+      "corr_logV_logM": 0.9452050786234731,
+      "mpv_median": 9716.648000559206,
+      "mpv_cv": 0.7050228321510454,
+      "mpv_p90_over_p10": 3.0391943403592285,
+      "none": {
+       "r1_per_vehicle": 0.06301331528917668,
+       "r2_per_mile": 3.9973136133819154e-05,
+       "V_share": 0.13591378220398484,
+       "r2_V_only": 0.9215222800041821,
+       "r2_M_only": 0.9788121599027932,
+       "r2_V_plus_M": 0.9800673389733481
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.08188047093138018,
+       "r2_per_mile": 3.574122972022115e-05,
+       "V_share": 0.1860573949080203,
+       "r2_V_only": 0.9149493284823881,
+       "r2_M_only": 0.9748840911194344,
+       "r2_V_plus_M": 0.9765540024097803
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.592498851934574,
+       "median_r2_V_only": 0.9871077460127815,
+       "median_r2_V_plus_M": 0.9969760790928951,
+       "median_corr_V_M": 0.9766370118432216
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61421,
+      "mass_share": 0.008826570631854234,
+      "corr_V_M": 0.7895150610535945,
+      "corr_logV_logM": 0.8644289444657012,
+      "mpv_median": 9891.518795880169,
+      "mpv_cv": 0.8310510593354222,
+      "mpv_p90_over_p10": 5.318716674911817,
+      "none": {
+       "r1_per_vehicle": 0.06816326876056543,
+       "r2_per_mile": 9.848108683651668e-05,
+       "V_share": 0.06513353843392151,
+       "r2_V_only": 0.6539253146497127,
+       "r2_M_only": 0.9950667411699615,
+       "r2_V_plus_M": 0.9963713109889724
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.060237889512379454,
+       "r2_per_mile": 9.942270940357497e-05,
+       "V_share": 0.05748193172634779,
+       "r2_V_only": 0.6489448857226121,
+       "r2_M_only": 0.9950647122523373,
+       "r2_V_plus_M": 0.996339576926094
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.1510941481667485,
+       "median_r2_V_only": 0.7711302168488944,
+       "median_r2_V_plus_M": 0.9997863562974915,
+       "median_corr_V_M": 0.8535466419617979
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 42,
+      "n": 61421,
+      "mass_share": 0.007347016978614001,
+      "corr_V_M": 0.7586116929182035,
+      "corr_logV_logM": 0.8412108344372561,
+      "mpv_median": 12620.781552217613,
+      "mpv_cv": 0.9217010030822289,
+      "mpv_p90_over_p10": 6.1536896458610615,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 6.430624359605663e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.5394382544267438,
+       "r2_M_only": 0.965591259516587,
+       "r2_V_plus_M": 0.965591259516587
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 6.701780820617867e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.4791475131729206,
+       "r2_M_only": 0.9635801220380953,
+       "r2_V_plus_M": 0.9635801220380953
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.23461743044343894,
+       "median_r2_V_only": 0.8013122957757219,
+       "median_r2_V_plus_M": 0.9994510228296711,
+       "median_corr_V_M": 0.8535466961650003
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 1,
+      "regclass": 42,
+      "n": 61421,
+      "mass_share": 0.006604829274502394,
+      "corr_V_M": 0.7501130332079672,
+      "corr_logV_logM": 0.8401031764320727,
+      "mpv_median": 11212.986066560266,
+      "mpv_cv": 0.9145153892865405,
+      "mpv_p90_over_p10": 6.167670718577091,
+      "none": {
+       "r1_per_vehicle": 0.21447484804171016,
+       "r2_per_mile": 8.736657838513558e-05,
+       "V_share": 0.18520554086261304,
+       "r2_V_only": 0.6599672089761408,
+       "r2_M_only": 0.9671720095327736,
+       "r2_V_plus_M": 0.9812931456809004
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.2588056372531548,
+       "r2_per_mile": 8.465624523209588e-05,
+       "V_share": 0.2206176139354353,
+       "r2_V_only": 0.6405458651595781,
+       "r2_M_only": 0.9667806958642717,
+       "r2_V_plus_M": 0.9806824729675278
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.23872095688142503,
+       "median_r2_V_only": 0.8248895876769454,
+       "median_r2_V_plus_M": 0.9997254579412365,
+       "median_corr_V_M": 0.8535466569516399
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61406,
+      "mass_share": 0.005506524441711453,
+      "corr_V_M": 0.741622815444963,
+      "corr_logV_logM": 0.8241844142656698,
+      "mpv_median": 42284.22003804312,
+      "mpv_cv": 50.56375364030169,
+      "mpv_p90_over_p10": 7.071158687912331,
+      "none": {
+       "r1_per_vehicle": 0.05691705704434128,
+       "r2_per_mile": 7.70617524258929e-05,
+       "V_share": 0.017538753075240995,
+       "r2_V_only": 0.5318871529161491,
+       "r2_M_only": 0.9933268722837342,
+       "r2_V_plus_M": 0.9936306442082057
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 7.590983617845639e-05,
+       "V_share": 0.0,
+       "r2_V_only": 0.10796531109867513,
+       "r2_M_only": 0.9920185391109988,
+       "r2_V_plus_M": 0.9920185391109988
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.027248707252392475,
+       "median_r2_V_only": -0.07817196567592677,
+       "median_r2_V_plus_M": 0.9999879503965037,
+       "median_corr_V_M": 0.7029163048690936
+      }
+     }
+    ],
+    "top15_mass_share": 0.9518290488624537
+   },
+   "models": {
+    "train_rows": 4601393,
+    "heldout_rows": 1152885,
+    "train_frac": 1.0,
+    "train_rows_M_gt0": 4601266,
+    "fit_seconds": {
+     "a": 10.002276999992318,
+     "b": 12.633613900048658,
+     "b_mono": 17.306453500059433,
+     "c_total": 192.68916509998962
+    },
+    "construct_seconds": {
+     "F6": 0.63966420001816,
+     "F7": 0.4283727000001818,
+     "F7mono": 0.4286028000060469,
+     "F6_Mpos": 0.38236779998987913
+    },
+    "backfit_history": [
+     {
+      "round": 1,
+      "fit_s_r1": 11.393165900022723,
+      "fit_s_r2": 11.220976100070402,
+      "train_mae": 31.833837716812262,
+      "heldout_mae": 34.01097765012691,
+      "train_V_share": 0.9514138877131524,
+      "heldout_V_share": 0.9511756855190283
+     },
+     {
+      "round": 2,
+      "fit_s_r1": 12.255331499967724,
+      "fit_s_r2": 11.001009700004943,
+      "train_mae": 28.008857145408285,
+      "heldout_mae": 29.924776021151718,
+      "train_V_share": 0.9186403486075438,
+      "heldout_V_share": 0.9185792819880033
+     },
+     {
+      "round": 3,
+      "fit_s_r1": 11.176681800046936,
+      "fit_s_r2": 9.622953800018877,
+      "train_mae": 26.03517692524562,
+      "heldout_mae": 27.792618267743585,
+      "train_V_share": 0.8938983385567374,
+      "heldout_V_share": 0.8938676251217738
+     },
+     {
+      "round": 4,
+      "fit_s_r1": 11.216148599982262,
+      "fit_s_r2": 11.959338499931619,
+      "train_mae": 24.156583774773267,
+      "heldout_mae": 25.829634786980712,
+      "train_V_share": 0.8749579457401164,
+      "heldout_V_share": 0.8749212699021566
+     },
+     {
+      "round": 5,
+      "fit_s_r1": 11.490275399992242,
+      "fit_s_r2": 10.017585800029337,
+      "train_mae": 23.037603944498677,
+      "heldout_mae": 24.88720913715102,
+      "train_V_share": 0.8597375373725664,
+      "heldout_V_share": 0.8598395863148263
+     }
+    ],
+    "heldout": {
+     "a": {
+      "mae": 39.339244527407246,
+      "mae_pct_of_mean": 10.608918623359598,
+      "r2": 0.9913120623333987,
+      "totals_ratio": 1.0006229516012897,
+      "mae_1dp": 39.34068100926526,
+      "totals_ratio_1dp": 1.0006254118082383,
+      "n": 1152885
+     },
+     "b": {
+      "mae": 14.305097736833467,
+      "mae_pct_of_mean": 3.8577664521122426,
+      "r2": 0.9979260784774409,
+      "totals_ratio": 1.0004393168250674,
+      "mae_1dp": 14.30741503999439,
+      "totals_ratio_1dp": 1.0004417765805176,
+      "n": 1152885
+     },
+     "b_mono": {
+      "mae": 15.675596825190071,
+      "mae_pct_of_mean": 4.22735955122817,
+      "r2": 0.9974216701050539,
+      "totals_ratio": 1.001078367694503,
+      "mae_1dp": 15.677997275747282,
+      "totals_ratio_1dp": 1.001080829021172,
+      "n": 1152885
+     },
+     "c": {
+      "mae": 24.88720913715102,
+      "mae_pct_of_mean": 6.711526356705253,
+      "r2": 0.9951887515880347,
+      "totals_ratio": 1.0160971346294303,
+      "mae_1dp": 24.889071105478646,
+      "totals_ratio_1dp": 1.0160996328823708,
+      "n": 1152885
+     }
+    },
+    "heldout_excl0": {
+     "a": {
+      "mae": 39.299386288494645,
+      "mae_pct_of_mean": 10.582140045827726,
+      "r2": 0.991328144479244,
+      "totals_ratio": 1.0004198741901902,
+      "mae_1dp": 39.3008201223774,
+      "totals_ratio_1dp": 1.0004223278029805,
+      "n": 1149516
+     },
+     "b": {
+      "mae": 14.293153391470954,
+      "mae_pct_of_mean": 3.848715340608868,
+      "r2": 0.997936608281644,
+      "totals_ratio": 1.0004580226017148,
+      "mae_1dp": 14.295467418148085,
+      "totals_ratio_1dp": 1.0004604763080673,
+      "n": 1149516
+     },
+     "b_mono": {
+      "mae": 15.66567724256136,
+      "mae_pct_of_mean": 4.218294638917901,
+      "r2": 0.9974299221012379,
+      "totals_ratio": 1.0010858960338018,
+      "mae_1dp": 15.66807443507542,
+      "totals_ratio_1dp": 1.001088351280066,
+      "n": 1149516
+     },
+     "c": {
+      "mae": 24.84733776680758,
+      "mae_pct_of_mean": 6.6906390365520885,
+      "r2": 0.995198068750255,
+      "totals_ratio": 1.0159687714729888,
+      "mae_1dp": 24.849197280646898,
+      "totals_ratio_1dp": 1.0159712632207405,
+      "n": 1149516
+     }
+    },
+    "c_heldout_V_share": 0.8598395863148263,
+    "direction": {
+     "a": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.0,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 1.0
+      }
+     },
+     "b": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.6425,
+       "share_with_a_decrease": 0.3575,
+       "median_ratio_2x": 1.3937585677950113,
+       "p10_ratio_2x": 0.9721684691301876,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 0.9305,
+       "share_with_a_decrease": 0.0695,
+       "median_ratio_2x": 1.484486384172127,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 2.0540535417491226
+      }
+     },
+     "b_mono": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.6505,
+       "share_with_a_decrease": 0.3495,
+       "median_ratio_2x": 1.3327163470358205,
+       "p10_ratio_2x": 0.9584153104224498,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.5432974689471886,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 2.090344434519679
+      }
+     },
+     "c": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.738321545031824,
+       "p10_ratio_2x": 1.3783257787027057,
+       "p90_ratio_2x": 1.9462540459217965
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.2616784549681759,
+       "p10_ratio_2x": 1.053745954078204,
+       "p90_ratio_2x": 1.6216742212972945
+      }
+     }
+    },
+    "predict_100k_seconds": {
+     "a": 0.14815969998016953,
+     "b": 0.14089560008142143,
+     "b_mono": 0.15309469995554537,
+     "c": 0.32466879999265075
+    },
+    "predict_rel_to_a": {
+     "a": 1.0,
+     "b": 0.9509711487015675,
+     "b_mono": 1.0333086525960593,
+     "c": 2.1913435302319466
+    },
+    "peak_rss_gb": 2.0
+   },
+   "conclusion": "MOVES itself drives road-type-1 activity two ways: starts = population x starts per vehicle per day (matches to three digits in the Tompkins run) and off-network idle source-hours = a fixed share of on-road source-hours (VMT / speed), with hotelling tied to long-haul truck VMT. The CO2e data show both. Diesel trucks (61/62/52 diesel) are almost purely VMT-driven: within class x year the population term carries 2-23% of the fit, population alone has R2 < 0 and population+VMT reaches 0.999. Gasoline light-duty classes (21/31/32, about 77% of road-type-1 CO2e) look like a mix (population term 54-65% within year), but population and VMT correlate at 0.98 inside those cells, so that split is only weakly pinned down. The mass-weighted population share is about 0.50. Held-out MAE: (b) V*r(x, mpv) 14.3 (-64% vs (a) 39.3) < (b+) monotone 15.7 < (c) two-driver 24.9 after 5 rounds (still falling). Started with the per-mile term instead, the same backfit reaches 13.6 by round 8, which beats (b), but its population share is 0.10 against 0.83 for the default start. Monotonicity: (a) is monotone in every case but does not respond to VMT at all (ratio 1.00 at 2x VMT). (b) is monotone in 64% of records when only population changes and 93% when only VMT changes. (b+) is 100% monotone in VMT and 65% in population. (c) is 100% monotone in all three cases by construction. All models are exactly proportional in case (i)."
+  },
+  "3": {
+   "mechanism": {
+    "top_classes": [
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61421,
+      "mass_share": 0.27064557787857424,
+      "corr_V_M": 0.9622982831668395,
+      "corr_logV_logM": 0.9472969437694078,
+      "mpv_median": 10191.270242937235,
+      "mpv_cv": 0.6571612510095646,
+      "mpv_p90_over_p10": 2.7154720722871883,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 8.200664207550753e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.5144959796760071,
+       "r2_M_only": 0.6417098892070912,
+       "r2_V_plus_M": 0.6417098892070912
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 9.105590857698986e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.49390435660785814,
+       "r2_M_only": 0.6322688646127559,
+       "r2_V_plus_M": 0.6322688646127559
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.9732746937426424,
+       "median_r2_V_plus_M": 0.9734522395490088,
+       "median_corr_V_M": 0.9766370460558422
+      }
+     },
+     {
+      "sourcetype": 21,
+      "fueltype": 1,
+      "regclass": 20,
+      "n": 61421,
+      "mass_share": 0.2078970624794316,
+      "corr_V_M": 0.9501717570748526,
+      "corr_logV_logM": 0.959433042018879,
+      "mpv_median": 13871.144827247368,
+      "mpv_cv": 0.6075311345578642,
+      "mpv_p90_over_p10": 3.185817471655331,
+      "none": {
+       "r1_per_vehicle": 0.0010501458737964865,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.7989687472461606,
+       "r2_M_only": 0.5950482355376435,
+       "r2_V_plus_M": 0.7989687472461606
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0009014507727014854,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.7819716659315068,
+       "r2_M_only": 0.5361061607306717,
+       "r2_V_plus_M": 0.7819716659315068
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.9631336253433995,
+       "median_r2_V_plus_M": 0.9631336253433999,
+       "median_corr_V_M": 0.9791661392959408
+      }
+     },
+     {
+      "sourcetype": 62,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61346,
+      "mass_share": 0.10265070262502643,
+      "corr_V_M": 0.6904675009675552,
+      "corr_logV_logM": 0.8082029101472132,
+      "mpv_median": 78278.81009264872,
+      "mpv_cv": 63.54563057563212,
+      "mpv_p90_over_p10": 6.820613719307349,
+      "none": {
+       "r1_per_vehicle": 0.002366421019140103,
+       "r2_per_mile": 3.4563418631875835e-07,
+       "V_share": 0.08466108266910248,
+       "r2_V_only": 0.3273565198473126,
+       "r2_M_only": 0.6577113156315308,
+       "r2_V_plus_M": 0.6642043015112828
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 3.8914162271248834e-07,
+       "V_share": 0.0,
+       "r2_V_only": -0.1435695786981972,
+       "r2_M_only": 0.657271854477415,
+       "r2_V_plus_M": 0.657271854477415
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.032067570584104345,
+       "median_r2_V_only": -0.3854522865483496,
+       "median_r2_V_plus_M": 0.9980490415729211,
+       "median_corr_V_M": 0.6937819571969945
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61406,
+      "mass_share": 0.08636999792979815,
+      "corr_V_M": 0.7250682255241603,
+      "corr_logV_logM": 0.8270397731005047,
+      "mpv_median": 44585.68554739524,
+      "mpv_cv": 47.24268137174971,
+      "mpv_p90_over_p10": 6.3931924918041725,
+      "none": {
+       "r1_per_vehicle": 0.0013049446794295688,
+       "r2_per_mile": 7.048720578597109e-07,
+       "V_share": 0.04367447771155811,
+       "r2_V_only": 0.4006365821217035,
+       "r2_M_only": 0.738814484013512,
+       "r2_V_plus_M": 0.7403226723580303
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 7.085320803948827e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.16204001599566908,
+       "r2_M_only": 0.737251120063788,
+       "r2_V_plus_M": 0.737251120063788
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.05151780845867776,
+       "median_r2_V_only": -0.01957965838939546,
+       "median_r2_V_plus_M": 0.9976640398694873,
+       "median_corr_V_M": 0.7029157594985617
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.0420143825721186,
+      "corr_V_M": 0.837344433224782,
+      "corr_logV_logM": 0.9029331701098174,
+      "mpv_median": 14194.056532387161,
+      "mpv_cv": 0.7976564377852347,
+      "mpv_p90_over_p10": 5.006591229704205,
+      "none": {
+       "r1_per_vehicle": 0.0013046027091144284,
+       "r2_per_mile": 1.83713572136959e-07,
+       "V_share": 0.3780759923869733,
+       "r2_V_only": 0.561939724968264,
+       "r2_M_only": 0.6185616272144739,
+       "r2_V_plus_M": 0.6519997548285394
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.146099246017469e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.430212454954226,
+       "r2_M_only": 0.43777764204599956,
+       "r2_V_plus_M": 0.43777764204599956
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.7219354803324567,
+       "median_r2_V_only": 0.9710109190683299,
+       "median_r2_V_plus_M": 0.9997992780586064,
+       "median_corr_V_M": 0.8535468335079025
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.036731276858765864,
+      "corr_V_M": 0.9635254648548839,
+      "corr_logV_logM": 0.9523582920582819,
+      "mpv_median": 9149.399204107798,
+      "mpv_cv": 0.657311022894491,
+      "mpv_p90_over_p10": 2.684484946383974,
+      "none": {
+       "r1_per_vehicle": 0.0003029196430541879,
+       "r2_per_mile": 4.830593652818725e-07,
+       "V_share": 0.06233065180930029,
+       "r2_V_only": 0.8571388718605086,
+       "r2_M_only": 0.9152995964609526,
+       "r2_V_plus_M": 0.9155081952149617
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0012006119130813263,
+       "r2_per_mile": 3.5128416820326703e-07,
+       "V_share": 0.26594763484676587,
+       "r2_V_only": 0.8405382041206452,
+       "r2_M_only": 0.9068874734904484,
+       "r2_V_plus_M": 0.9044143752209702
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.9835774041338748,
+       "median_r2_V_only": 0.9921517879083136,
+       "median_r2_V_plus_M": 0.992264722879748,
+       "median_corr_V_M": 0.976637019571288
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61410,
+      "mass_share": 0.031240984966759092,
+      "corr_V_M": 0.857764272647797,
+      "corr_logV_logM": 0.9139598204127496,
+      "mpv_median": 10740.150386832385,
+      "mpv_cv": 0.9622812113130095,
+      "mpv_p90_over_p10": 4.172150477954875,
+      "none": {
+       "r1_per_vehicle": 0.00013733421538303494,
+       "r2_per_mile": 8.852533069620178e-08,
+       "V_share": 0.11492830833846648,
+       "r2_V_only": 0.6206349459395392,
+       "r2_M_only": 0.7886711777552669,
+       "r2_V_plus_M": 0.7911134582859758
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.00014079278231820833,
+       "r2_per_mile": 8.388195662622147e-08,
+       "V_share": 0.12318483914056105,
+       "r2_V_only": 0.620609255830336,
+       "r2_M_only": 0.7856696613334773,
+       "r2_V_plus_M": 0.789366033698112
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.9650373192222904,
+       "median_r2_V_plus_M": 0.9650373192222904,
+       "median_corr_V_M": 0.9776761783128863
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61410,
+      "mass_share": 0.02955174636963651,
+      "corr_V_M": 0.8415877090760363,
+      "corr_logV_logM": 0.9227228146803274,
+      "mpv_median": 10211.632512229738,
+      "mpv_cv": 1.003547343343293,
+      "mpv_p90_over_p10": 4.415648329348163,
+      "none": {
+       "r1_per_vehicle": 0.0031214123866023964,
+       "r2_per_mile": 1.5385698790150125e-07,
+       "V_share": 0.6076155558787909,
+       "r2_V_only": 0.8512621666883458,
+       "r2_M_only": 0.8090709267952826,
+       "r2_V_plus_M": 0.9025097648350793
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.002152960015011072,
+       "r2_per_mile": 1.767766326063027e-07,
+       "V_share": 0.48175682581091955,
+       "r2_V_only": 0.8377010597997325,
+       "r2_M_only": 0.7925544236783439,
+       "r2_V_plus_M": 0.8854166911315984
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.990559963384655,
+       "median_r2_V_plus_M": 0.991181755990158,
+       "median_corr_V_M": 0.9776760578499616
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.028359019114799267,
+      "corr_V_M": 0.9599745663865705,
+      "corr_logV_logM": 0.9452050786234731,
+      "mpv_median": 9716.648000559206,
+      "mpv_cv": 0.7050228321510454,
+      "mpv_p90_over_p10": 3.0391943403592285,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.122659255691974e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.8202496526241131,
+       "r2_M_only": 0.918760592731943,
+       "r2_V_plus_M": 0.918760592731943
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.00034410667849424576,
+       "r2_per_mile": 4.450124611755982e-07,
+       "V_share": 0.071628375292533,
+       "r2_V_only": 0.8137926802056613,
+       "r2_M_only": 0.9133661687019727,
+       "r2_V_plus_M": 0.9115325322176226
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.8015511825220314,
+       "median_r2_V_only": 0.9861276636785762,
+       "median_r2_V_plus_M": 0.9899345759193721,
+       "median_corr_V_M": 0.9766370118432216
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61421,
+      "mass_share": 0.02226113210222285,
+      "corr_V_M": 0.7895150610535945,
+      "corr_logV_logM": 0.8644289444657012,
+      "mpv_median": 9891.518795880169,
+      "mpv_cv": 0.8310510593354222,
+      "mpv_p90_over_p10": 5.318716674911817,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 1.1237591572425997e-06,
+       "V_share": 0.0,
+       "r2_V_only": 0.41390851725335664,
+       "r2_M_only": 0.8430159498322763,
+       "r2_V_plus_M": 0.8430159498322763
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 1.1036992740535344e-06,
+       "V_share": 0.0,
+       "r2_V_only": 0.41230483183437305,
+       "r2_M_only": 0.84271938273011,
+       "r2_V_plus_M": 0.84271938273011
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.23863637287777564,
+       "median_r2_V_only": 0.8038159728194318,
+       "median_r2_V_plus_M": 0.9982830709679457,
+       "median_corr_V_M": 0.8535466419617979
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61421,
+      "mass_share": 0.019961886870161958,
+      "corr_V_M": 0.7859538186402197,
+      "corr_logV_logM": 0.8633287769171603,
+      "mpv_median": 11280.26635877644,
+      "mpv_cv": 0.8324363912293403,
+      "mpv_p90_over_p10": 5.324581295704551,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 6.865216328433695e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.3156711577059228,
+       "r2_M_only": 0.7263295025222356,
+       "r2_V_plus_M": 0.7263295025222356
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 7.353282660265452e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.2970049696267266,
+       "r2_M_only": 0.7221935200447778,
+       "r2_V_plus_M": 0.7221935200447778
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.28269554432545035,
+       "median_r2_V_only": 0.8247446552291948,
+       "median_r2_V_plus_M": 0.9986922259368167,
+       "median_corr_V_M": 0.8535467806204926
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 42,
+      "n": 61421,
+      "mass_share": 0.014369763734759452,
+      "corr_V_M": 0.7586116929182035,
+      "corr_logV_logM": 0.8412108344372561,
+      "mpv_median": 12620.781552217613,
+      "mpv_cv": 0.9217010030822289,
+      "mpv_p90_over_p10": 6.1536896458610615,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.7205086889158976e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.21087848115750374,
+       "r2_M_only": 0.6237614632600024,
+       "r2_V_plus_M": 0.6237614632600024
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.933907373084992e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.12280459863758109,
+       "r2_M_only": 0.5757210769190884,
+       "r2_V_plus_M": 0.5757210769190884
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.5271392584993552,
+       "median_r2_V_only": 0.9206773858912989,
+       "median_r2_V_plus_M": 0.9992921576279962,
+       "median_corr_V_M": 0.8535466961650003
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61410,
+      "mass_share": 0.01304750583693575,
+      "corr_V_M": 0.8434132715688872,
+      "corr_logV_logM": 0.9119464794844502,
+      "mpv_median": 10618.785528892582,
+      "mpv_cv": 1.018665834314986,
+      "mpv_p90_over_p10": 4.496418720695234,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.088542052170552e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.629708950504783,
+       "r2_M_only": 0.893148495168977,
+       "r2_V_plus_M": 0.893148495168977
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.899628222150094e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.6296371185076399,
+       "r2_M_only": 0.8918328913256688,
+       "r2_V_plus_M": 0.8918328913256688
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.8974575786795784,
+       "median_r2_V_only": 0.9958789512078364,
+       "median_r2_V_plus_M": 0.9964647194466375,
+       "median_corr_V_M": 0.9776761273796695
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61406,
+      "mass_share": 0.01080141014438551,
+      "corr_V_M": 0.741622815444963,
+      "corr_logV_logM": 0.8241844142656698,
+      "mpv_median": 42284.22003804312,
+      "mpv_cv": 50.56375364030169,
+      "mpv_p90_over_p10": 7.071158687912331,
+      "none": {
+       "r1_per_vehicle": 0.0002131112153989701,
+       "r2_per_mile": 6.809853713601633e-07,
+       "V_share": 0.007507159368180747,
+       "r2_V_only": 0.42367686824330375,
+       "r2_M_only": 0.7758131788333269,
+       "r2_V_plus_M": 0.7758547736190968
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 6.120464853032155e-07,
+       "V_share": 0.0,
+       "r2_V_only": 0.30035293060758284,
+       "r2_M_only": 0.7657504692132873,
+       "r2_V_plus_M": 0.7657504692132873
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.06511531690450051,
+       "median_r2_V_only": 0.009117069280967671,
+       "median_r2_V_plus_M": 0.9981880974429111,
+       "median_corr_V_M": 0.7029163048690936
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.010452337893624077,
+      "corr_V_M": 0.8395959901856614,
+      "corr_logV_logM": 0.9090177916094336,
+      "mpv_median": 11721.808297536643,
+      "mpv_cv": 0.7386708803718293,
+      "mpv_p90_over_p10": 4.525831761531116,
+      "none": {
+       "r1_per_vehicle": 0.00024485008967338543,
+       "r2_per_mile": 7.64076731354833e-08,
+       "V_share": 0.2254697480472245,
+       "r2_V_only": 0.0955416633493047,
+       "r2_M_only": 0.13145439767363354,
+       "r2_V_plus_M": 0.13453165538925638
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.00010854833837973153,
+       "r2_per_mile": 1.7564312548937827e-07,
+       "V_share": 0.053156551983421736,
+       "r2_V_only": -0.11854788357272361,
+       "r2_M_only": -0.06580825850807814,
+       "r2_V_plus_M": -0.06665960647562663
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.9869710015275075,
+       "median_r2_V_plus_M": 0.9899117718748507,
+       "median_corr_V_M": 0.8535467034192685
+      }
+     }
+    ],
+    "top15_mass_share": 0.9263547873769993
+   },
+   "models": {
+    "train_rows": 4601393,
+    "heldout_rows": 1152885,
+    "train_frac": 1.0,
+    "train_rows_M_gt0": 4601266,
+    "fit_seconds": {
+     "a": 11.442604099982418,
+     "b": 12.818881599931046,
+     "b_mono": 13.999677599989809,
+     "c_total": 255.52544190001208
+    },
+    "construct_seconds": {
+     "F6": 0.35000289999879897,
+     "F7": 0.4060958999907598,
+     "F7mono": 0.47322990000247955,
+     "F6_Mpos": 0.4599239999661222
+    },
+    "backfit_history": [
+     {
+      "round": 1,
+      "fit_s_r1": 11.522499199956656,
+      "fit_s_r2": 10.101997299934737,
+      "train_mae": 0.1499779325339413,
+      "heldout_mae": 0.1609190643862525,
+      "train_V_share": 0.9399491838952985,
+      "heldout_V_share": 0.940527237045341
+     },
+     {
+      "round": 2,
+      "fit_s_r1": 11.678364899940789,
+      "fit_s_r2": 13.609853299916722,
+      "train_mae": 0.12832805513690038,
+      "heldout_mae": 0.1373757736228415,
+      "train_V_share": 0.9026771125352983,
+      "heldout_V_share": 0.9033110951812423
+     },
+     {
+      "round": 3,
+      "fit_s_r1": 14.21199300000444,
+      "fit_s_r2": 10.761208900017664,
+      "train_mae": 0.11702461703369128,
+      "heldout_mae": 0.12456255657347295,
+      "train_V_share": 0.8763442059185057,
+      "heldout_V_share": 0.8771133111471592
+     },
+     {
+      "round": 4,
+      "fit_s_r1": 15.264067100011744,
+      "fit_s_r2": 12.723484000074677,
+      "train_mae": 0.11164307631923782,
+      "heldout_mae": 0.1190512132867621,
+      "train_V_share": 0.8556301802559996,
+      "heldout_V_share": 0.8565104224468859
+     },
+     {
+      "round": 5,
+      "fit_s_r1": 14.072532100020908,
+      "fit_s_r2": 14.536620500031859,
+      "train_mae": 0.10810250337945349,
+      "heldout_mae": 0.11495981441447081,
+      "train_V_share": 0.8385792132117631,
+      "heldout_V_share": 0.8394961825505798
+     }
+    ],
+    "heldout": {
+     "a": {
+      "mae": 0.18346502765184888,
+      "mae_pct_of_mean": 13.308676039830111,
+      "r2": 0.9876004944090687,
+      "totals_ratio": 0.9991865628829562,
+      "mae_1dp": 0.1878364555520548,
+      "totals_ratio_1dp": 1.0011070633819028,
+      "n": 1152885
+     },
+     "b": {
+      "mae": 0.0760627345564085,
+      "mae_pct_of_mean": 5.517641731893474,
+      "r2": 0.9981974470925382,
+      "totals_ratio": 0.9981500740559763,
+      "mae_1dp": 0.08175855793055134,
+      "totals_ratio_1dp": 1.0000685823570858,
+      "n": 1152885
+     },
+     "b_mono": {
+      "mae": 0.08108483830140842,
+      "mae_pct_of_mean": 5.8819485027046134,
+      "r2": 0.997706862088515,
+      "totals_ratio": 0.9984646698939663,
+      "mae_1dp": 0.08680720585723853,
+      "totals_ratio_1dp": 1.0003837828684035,
+      "n": 1152885
+     },
+     "c": {
+      "mae": 0.11495981441447081,
+      "mae_pct_of_mean": 8.33926196846904,
+      "r2": 0.9947116816996859,
+      "totals_ratio": 1.0146711813476714,
+      "mae_1dp": 0.12018779350002026,
+      "totals_ratio_1dp": 1.0166214442739687,
+      "n": 1152885
+     }
+    },
+    "heldout_excl0": {
+     "a": {
+      "mae": 0.18342959616638632,
+      "mae_pct_of_mean": 13.282064350886817,
+      "r2": 0.9876443664687351,
+      "totals_ratio": 0.9990985825421982,
+      "mae_1dp": 0.18780416758516058,
+      "totals_ratio_1dp": 1.0010165408303715,
+      "n": 1149516
+     },
+     "b": {
+      "mae": 0.07597705842292077,
+      "mae_pct_of_mean": 5.50146868474241,
+      "r2": 0.9982302084953273,
+      "totals_ratio": 0.9981775337373137,
+      "mae_1dp": 0.08167641471007064,
+      "totals_ratio_1dp": 1.0000937238984773,
+      "n": 1149516
+     },
+     "b_mono": {
+      "mae": 0.0810186652462745,
+      "mae_pct_of_mean": 5.866529436437646,
+      "r2": 0.9977413391878218,
+      "totals_ratio": 0.9985003186485715,
+      "mae_1dp": 0.08674499001890536,
+      "totals_ratio_1dp": 1.000417128456291,
+      "n": 1149516
+     },
+     "c": {
+      "mae": 0.11487402678945532,
+      "mae_pct_of_mean": 8.317982746246921,
+      "r2": 0.9947512474675533,
+      "totals_ratio": 1.0146455212891896,
+      "mae_1dp": 0.12010579894660921,
+      "totals_ratio_1dp": 1.0165933248604475,
+      "n": 1149516
+     }
+    },
+    "c_heldout_V_share": 0.8394961825505798,
+    "direction": {
+     "a": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.0,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 1.0
+      }
+     },
+     "b": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.766,
+       "share_with_a_decrease": 0.234,
+       "median_ratio_2x": 1.8104702425635717,
+       "p10_ratio_2x": 1.00729486940487,
+       "p90_ratio_2x": 2.0075826807396995
+      },
+      "iii_M_only": {
+       "share_monotone": 0.736,
+       "share_with_a_decrease": 0.264,
+       "median_ratio_2x": 1.1552509404747355,
+       "p10_ratio_2x": 0.9765887197294623,
+       "p90_ratio_2x": 2.045305379458822
+      }
+     },
+     "b_mono": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.661,
+       "share_with_a_decrease": 0.339,
+       "median_ratio_2x": 1.5826372696529338,
+       "p10_ratio_2x": 0.9329072792254492,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.3796212725166095,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 2.212007823478133
+      }
+     },
+     "c": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.788087374034423,
+       "p10_ratio_2x": 1.3786186643289586,
+       "p90_ratio_2x": 1.9524279295375646
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.211912625965577,
+       "p10_ratio_2x": 1.0475720704624354,
+       "p90_ratio_2x": 1.6213813356710414
+      }
+     }
+    },
+    "predict_100k_seconds": {
+     "a": 0.1843701999168843,
+     "b": 0.2038258999818936,
+     "b_mono": 0.3502062000334263,
+     "c": 0.5950045000063255
+    },
+    "predict_rel_to_a": {
+     "a": 1.0,
+     "b": 1.1055251883101505,
+     "b_mono": 1.8994729093492457,
+     "c": 3.2272270696379284
+    },
+    "peak_rss_gb": 2.0
+   },
+   "conclusion": "For NOx the starts driver is clearer. In gasoline light-duty classes the population term carries 98-100% of the fit within class x year (population alone R2 0.96-0.99), as expected for cold-start NOx. Diesel trucks 61/62 are VMT-driven (population share 0.03-0.05; population alone R2 < 0). The mass-weighted population share is about 0.73. Held-out MAE: (b) 0.076 (-59% vs (a) 0.183) < (b+) 0.081 < (c) 0.115 at round 5. The per-mile-first backfit reaches 0.104 at round 8 with population share 0.18; the default start reaches 0.107 with 0.80. Similar error with opposite splits: the learner cannot tell the two drivers apart. (b) is the most accurate here by a clear margin (27% below the best two-driver run). Monotonicity: (b) is 77% monotone when only population changes and 74% when only VMT changes. (b+) is 100% in VMT and 66% in population. (c) is 100% monotone everywhere."
+  },
+  "110": {
+   "mechanism": {
+    "top_classes": [
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61421,
+      "mass_share": 0.2554436628205399,
+      "corr_V_M": 0.9622982831668395,
+      "corr_logV_logM": 0.9472969437694078,
+      "mpv_median": 10191.270242937235,
+      "mpv_cv": 0.6571612510095646,
+      "mpv_p90_over_p10": 2.7154720722871883,
+      "none": {
+       "r1_per_vehicle": 9.581372231613005e-06,
+       "r2_per_mile": 1.4227017542386807e-09,
+       "V_share": 0.4132236512436081,
+       "r2_V_only": 0.6081040725042832,
+       "r2_M_only": 0.6175296057836674,
+       "r2_V_plus_M": 0.6261322254121042
+      },
+      "inv_V": {
+       "r1_per_vehicle": 1.4472420380757078e-05,
+       "r2_per_mile": 1.4281848607222276e-09,
+       "V_share": 0.5144766046033669,
+       "r2_V_only": 0.5692948230200044,
+       "r2_M_only": 0.5945976359138158,
+       "r2_V_plus_M": 0.5900448537305167
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.8627447974166704,
+       "median_r2_V_plus_M": 0.8627447974166702,
+       "median_corr_V_M": 0.9766370460558422
+      }
+     },
+     {
+      "sourcetype": 21,
+      "fueltype": 1,
+      "regclass": 20,
+      "n": 61421,
+      "mass_share": 0.25319371829171594,
+      "corr_V_M": 0.9501717570748526,
+      "corr_logV_logM": 0.959433042018879,
+      "mpv_median": 13871.144827247368,
+      "mpv_cv": 0.6075311345578642,
+      "mpv_p90_over_p10": 3.185817471655331,
+      "none": {
+       "r1_per_vehicle": 3.8892363262398216e-05,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.6581371605253221,
+       "r2_M_only": 0.4766948288648787,
+       "r2_V_plus_M": 0.6581371605253222
+      },
+      "inv_V": {
+       "r1_per_vehicle": 3.7991446130127635e-05,
+       "r2_per_mile": 0.0,
+       "V_share": 1.0,
+       "r2_V_only": 0.6577555639213928,
+       "r2_M_only": 0.45301403222649483,
+       "r2_V_plus_M": 0.6577555639213928
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.8993342662761113,
+       "median_r2_V_plus_M": 0.8993342662761115,
+       "median_corr_V_M": 0.9791661392959408
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61406,
+      "mass_share": 0.08976897384762561,
+      "corr_V_M": 0.7250682255241603,
+      "corr_logV_logM": 0.8270397731005047,
+      "mpv_median": 44585.68554739524,
+      "mpv_cv": 47.24268137174971,
+      "mpv_p90_over_p10": 6.3931924918041725,
+      "none": {
+       "r1_per_vehicle": 4.4029969125270114e-05,
+       "r2_per_mile": 2.791496670510024e-08,
+       "V_share": 0.03745190168789126,
+       "r2_V_only": 0.24178685138346367,
+       "r2_M_only": 0.4419364244780922,
+       "r2_V_plus_M": 0.44258355714233655
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 2.7689582772794848e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.15365285144888097,
+       "r2_M_only": 0.4407547169703616,
+       "r2_V_plus_M": 0.4407547169703616
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.06166807630459832,
+       "median_r2_V_only": 0.215413680794577,
+       "median_r2_V_plus_M": 0.9999966261250296,
+       "median_corr_V_M": 0.7029157594985617
+      }
+     },
+     {
+      "sourcetype": 62,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61346,
+      "mass_share": 0.06143813840898232,
+      "corr_V_M": 0.6904675009675552,
+      "corr_logV_logM": 0.8082029101472132,
+      "mpv_median": 78278.81009264872,
+      "mpv_cv": 63.54563057563212,
+      "mpv_p90_over_p10": 6.820613719307349,
+      "none": {
+       "r1_per_vehicle": 8.723449009049821e-05,
+       "r2_per_mile": 6.505517964656795e-09,
+       "V_share": 0.15336585912099143,
+       "r2_V_only": 0.19575178530113813,
+       "r2_M_only": 0.3282321495660875,
+       "r2_V_plus_M": 0.3388096894723669
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 8.259275187777394e-09,
+       "V_share": 0.0,
+       "r2_V_only": -0.022070731877640748,
+       "r2_M_only": 0.32667358652825007,
+       "r2_V_plus_M": 0.32667358652825007
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.017131009436907634,
+       "median_r2_V_only": -0.22274095344485967,
+       "median_r2_V_plus_M": 0.9999937014395432,
+       "median_corr_V_M": 0.6937819571969945
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.03880708704842653,
+      "corr_V_M": 0.837344433224782,
+      "corr_logV_logM": 0.9029331701098174,
+      "mpv_median": 14194.056532387161,
+      "mpv_cv": 0.7976564377852347,
+      "mpv_p90_over_p10": 5.006591229704205,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.380635457771181e-09,
+       "V_share": 0.0,
+       "r2_V_only": -0.02701446641641092,
+       "r2_M_only": 0.04785779505765253,
+       "r2_V_plus_M": 0.04785779505765253
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 1.9219091235854694e-08,
+       "V_share": 0.0,
+       "r2_V_only": -0.34785597409602187,
+       "r2_M_only": -0.6481148861294201,
+       "r2_V_plus_M": -0.6481148861294201
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.16873368541905737,
+       "median_r2_V_only": 0.8347090400286752,
+       "median_r2_V_plus_M": 0.9999926761764595,
+       "median_corr_V_M": 0.8535468335079025
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.0356422055916457,
+      "corr_V_M": 0.9599745663865705,
+      "corr_logV_logM": 0.9452050786234731,
+      "mpv_median": 9716.648000559206,
+      "mpv_cv": 0.7050228321510454,
+      "mpv_p90_over_p10": 3.0391943403592285,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 2.490672180328769e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.6665502286070181,
+       "r2_M_only": 0.8487874540810106,
+       "r2_V_plus_M": 0.8487874540810106
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 2.285897142726209e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.6539787604250644,
+       "r2_M_only": 0.8425466295273794,
+       "r2_V_plus_M": 0.8425466295273794
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.3021845790616333,
+       "median_r2_V_only": 0.9666351462486407,
+       "median_r2_V_plus_M": 0.9949970839846676,
+       "median_corr_V_M": 0.9766370118432216
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61421,
+      "mass_share": 0.0323190841765942,
+      "corr_V_M": 0.7859538186402197,
+      "corr_logV_logM": 0.8633287769171603,
+      "mpv_median": 11280.26635877644,
+      "mpv_cv": 0.8324363912293403,
+      "mpv_p90_over_p10": 5.324581295704551,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.197847427031295e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.14514536431597946,
+       "r2_M_only": 0.5424419740728273,
+       "r2_V_plus_M": 0.5424419740728273
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.762963506935849e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.12001336574840826,
+       "r2_M_only": 0.5315868881223413,
+       "r2_V_plus_M": 0.5315868881223413
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.05844789287378147,
+       "median_r2_V_only": 0.7705102194777966,
+       "median_r2_V_plus_M": 0.9999926698919002,
+       "median_corr_V_M": 0.8535467806204926
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 30,
+      "n": 61410,
+      "mass_share": 0.029208899708866316,
+      "corr_V_M": 0.857764272647797,
+      "corr_logV_logM": 0.9139598204127496,
+      "mpv_median": 10740.150386832385,
+      "mpv_cv": 0.9622812113130095,
+      "mpv_p90_over_p10": 4.172150477954875,
+      "none": {
+       "r1_per_vehicle": 1.0885102602330576e-05,
+       "r2_per_mile": 1.7904609207004505e-09,
+       "V_share": 0.33725145633496034,
+       "r2_V_only": 0.6725260249632411,
+       "r2_M_only": 0.75487820088479,
+       "r2_V_plus_M": 0.7781068481983213
+      },
+      "inv_V": {
+       "r1_per_vehicle": 1.231441710669513e-05,
+       "r2_per_mile": 2.064465710041582e-09,
+       "V_share": 0.33301286629366994,
+       "r2_V_only": 0.644424093630526,
+       "r2_M_only": 0.7463931232471874,
+       "r2_V_plus_M": 0.759110932270977
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.8794186607701844,
+       "median_r2_V_plus_M": 0.8794186607701843,
+       "median_corr_V_M": 0.9776761783128863
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 42,
+      "n": 61421,
+      "mass_share": 0.026507895999025196,
+      "corr_V_M": 0.7586116929182035,
+      "corr_logV_logM": 0.8412108344372561,
+      "mpv_median": 12620.781552217613,
+      "mpv_cv": 0.9217010030822289,
+      "mpv_p90_over_p10": 6.1536896458610615,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 3.30177352571301e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.05107591857062299,
+       "r2_M_only": 0.4295843003180141,
+       "r2_V_plus_M": 0.4295843003180141
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.613352393714587e-08,
+       "V_share": 0.0,
+       "r2_V_only": -0.04548821363136435,
+       "r2_M_only": 0.3526982193320025,
+       "r2_V_plus_M": 0.3526982193320025
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.08830073909870409,
+       "median_r2_V_only": 0.7867535559456345,
+       "median_r2_V_plus_M": 0.999991461509452,
+       "median_corr_V_M": 0.8535466961650003
+      }
+     },
+     {
+      "sourcetype": 52,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 61421,
+      "mass_share": 0.024590160418895644,
+      "corr_V_M": 0.7895150610535945,
+      "corr_logV_logM": 0.8644289444657012,
+      "mpv_median": 9891.518795880169,
+      "mpv_cv": 0.8310510593354222,
+      "mpv_p90_over_p10": 5.318716674911817,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.938854509103288e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.23127631807043203,
+       "r2_M_only": 0.6571574241503035,
+       "r2_V_plus_M": 0.6571574241503035
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.875605561383565e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.22992820886914178,
+       "r2_M_only": 0.6570413764242293,
+       "r2_V_plus_M": 0.6570413764242293
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.09981969801044256,
+       "median_r2_V_only": 0.7947253832525891,
+       "median_r2_V_plus_M": 0.9999926749675832,
+       "median_corr_V_M": 0.8535466419617979
+      }
+     },
+     {
+      "sourcetype": 61,
+      "fueltype": 2,
+      "regclass": 46,
+      "n": 61406,
+      "mass_share": 0.021571620917851687,
+      "corr_V_M": 0.741622815444963,
+      "corr_logV_logM": 0.8241844142656698,
+      "mpv_median": 42284.22003804312,
+      "mpv_cv": 50.56375364030169,
+      "mpv_p90_over_p10": 7.071158687912331,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.1035964908032915e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.3863701049246383,
+       "r2_M_only": 0.7870023664004511,
+       "r2_V_plus_M": 0.7870023664004511
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 4.456858556369343e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.2891321912439456,
+       "r2_M_only": 0.7732917837755003,
+       "r2_V_plus_M": 0.7732917837755003
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.015047493774558579,
+       "median_r2_V_only": -0.04597024223349555,
+       "median_r2_V_plus_M": 0.9999742550090206,
+       "median_corr_V_M": 0.7029163048690936
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 2,
+      "regclass": 41,
+      "n": 61410,
+      "mass_share": 0.016218869366107534,
+      "corr_V_M": 0.8434132715688872,
+      "corr_logV_logM": 0.9119464794844502,
+      "mpv_median": 10618.785528892582,
+      "mpv_cv": 1.018665834314986,
+      "mpv_p90_over_p10": 4.496418720695234,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 2.7025804818540893e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.45763686021552785,
+       "r2_M_only": 0.8811571597125047,
+       "r2_V_plus_M": 0.8811571597125047
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 2.6029409066803486e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.45510473165509446,
+       "r2_M_only": 0.8799066871906898,
+       "r2_V_plus_M": 0.8799066871906898
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.44015717352643124,
+       "median_r2_V_only": 0.9742449236180412,
+       "median_r2_V_plus_M": 0.9956300795651247,
+       "median_corr_V_M": 0.9776761273796695
+      }
+     },
+     {
+      "sourcetype": 31,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61421,
+      "mass_share": 0.015508730419297827,
+      "corr_V_M": 0.9635254648548839,
+      "corr_logV_logM": 0.9523582920582819,
+      "mpv_median": 9149.399204107798,
+      "mpv_cv": 0.657311022894491,
+      "mpv_p90_over_p10": 2.684484946383974,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 6.7605020931096e-09,
+       "V_share": 0.0,
+       "r2_V_only": 0.6962489455178856,
+       "r2_M_only": 0.7551539686444936,
+       "r2_V_plus_M": 0.7551539686444936
+      },
+      "inv_V": {
+       "r1_per_vehicle": 2.3930043772375965e-05,
+       "r2_per_mile": 4.45545760513553e-09,
+       "V_share": 0.36279184791187735,
+       "r2_V_only": 0.6952357271680536,
+       "r2_M_only": 0.7551015505424207,
+       "r2_V_plus_M": 0.7473657740640052
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.8758441443873751,
+       "median_r2_V_plus_M": 0.8758441443873749,
+       "median_corr_V_M": 0.976637019571288
+      }
+     },
+     {
+      "sourcetype": 32,
+      "fueltype": 1,
+      "regclass": 41,
+      "n": 61410,
+      "mass_share": 0.011587320115933549,
+      "corr_V_M": 0.8415877090760363,
+      "corr_logV_logM": 0.9227228146803274,
+      "mpv_median": 10211.632512229738,
+      "mpv_cv": 1.003547343343293,
+      "mpv_p90_over_p10": 4.415648329348163,
+      "none": {
+       "r1_per_vehicle": 2.6128231707180526e-05,
+       "r2_per_mile": 2.2528410797038384e-09,
+       "V_share": 0.4695644809630764,
+       "r2_V_only": 0.7552089103417166,
+       "r2_M_only": 0.790350602964437,
+       "r2_V_plus_M": 0.8421633891141833
+      },
+      "inv_V": {
+       "r1_per_vehicle": 2.4274038060837856e-05,
+       "r2_per_mile": 2.7756085960801624e-09,
+       "V_share": 0.40030853582081544,
+       "r2_V_only": 0.7463101426168289,
+       "r2_M_only": 0.7860193757908673,
+       "r2_V_plus_M": 0.8309920841975409
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 1.0,
+       "median_r2_V_only": 0.8922074919970199,
+       "median_r2_V_plus_M": 0.8922074919970195,
+       "median_corr_V_M": 0.9776760578499616
+      }
+     },
+     {
+      "sourcetype": 41,
+      "fueltype": 2,
+      "regclass": 47,
+      "n": 52185,
+      "mass_share": 0.009020312854455061,
+      "corr_V_M": 0.7616082981461118,
+      "corr_logV_logM": 0.8905067950835039,
+      "mpv_median": 26829.208329043624,
+      "mpv_cv": 1.524337620680669,
+      "mpv_p90_over_p10": 11.953659801344223,
+      "none": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.377428000098227e-08,
+       "V_share": 0.0,
+       "r2_V_only": 0.10134071460675775,
+       "r2_M_only": 0.6129360360639965,
+       "r2_V_plus_M": 0.6129360360639965
+      },
+      "inv_V": {
+       "r1_per_vehicle": 0.0,
+       "r2_per_mile": 5.7960876215577454e-08,
+       "V_share": 0.0,
+       "r2_V_only": -0.11933921052016139,
+       "r2_M_only": 0.608964424237463,
+       "r2_V_plus_M": 0.608964424237463
+      },
+      "by_year_inv_V": {
+       "years": 61,
+       "median_V_share": 0.04129607545786217,
+       "median_r2_V_only": 0.708401199668974,
+       "median_r2_V_plus_M": 0.9999981608415547,
+       "median_corr_V_M": 0.8687029920282299
+      }
+     }
+    ],
+    "top15_mass_share": 0.9208266799859631
+   },
+   "models": {
+    "train_rows": 4601393,
+    "heldout_rows": 1152885,
+    "train_frac": 1.0,
+    "train_rows_M_gt0": 4601266,
+    "fit_seconds": {
+     "a": 11.365727399941534,
+     "b": 12.288111700094305,
+     "b_mono": 13.177603199961595,
+     "c_total": 190.48627960006706
+    },
+    "construct_seconds": {
+     "F6": 0.39987900003325194,
+     "F7": 0.3899518999969587,
+     "F7mono": 0.4385015999432653,
+     "F6_Mpos": 0.42108010000083596
+    },
+    "backfit_history": [
+     {
+      "round": 1,
+      "fit_s_r1": 11.297068100073375,
+      "fit_s_r2": 10.530660600052215,
+      "train_mae": 0.006373332702667327,
+      "heldout_mae": 0.006868967871945324,
+      "train_V_share": 0.9224761965711473,
+      "heldout_V_share": 0.9232374375462127
+     },
+     {
+      "round": 2,
+      "fit_s_r1": 11.11748939997051,
+      "fit_s_r2": 10.487487499951385,
+      "train_mae": 0.0057871134140869114,
+      "heldout_mae": 0.006284229660773724,
+      "train_V_share": 0.8684970208839539,
+      "heldout_V_share": 0.8698431815677325
+     },
+     {
+      "round": 3,
+      "fit_s_r1": 11.580849400022998,
+      "fit_s_r2": 12.039109600009397,
+      "train_mae": 0.005608141811494555,
+      "heldout_mae": 0.0060495035001987526,
+      "train_V_share": 0.8273745154943944,
+      "heldout_V_share": 0.8290617641911602
+     },
+     {
+      "round": 4,
+      "fit_s_r1": 11.342146199895069,
+      "fit_s_r2": 11.101672900025733,
+      "train_mae": 0.005264282396824959,
+      "heldout_mae": 0.005635949799697851,
+      "train_V_share": 0.7959618103564329,
+      "heldout_V_share": 0.7973482625904316
+     },
+     {
+      "round": 5,
+      "fit_s_r1": 11.63692479999736,
+      "fit_s_r2": 11.64796319999732,
+      "train_mae": 0.005095785053123838,
+      "heldout_mae": 0.0054980312105233934,
+      "train_V_share": 0.7695667930764168,
+      "heldout_V_share": 0.7714245683663614
+     }
+    ],
+    "heldout": {
+     "a": {
+      "mae": 0.008281234519928748,
+      "mae_pct_of_mean": 17.40482368014217,
+      "r2": 0.9749409309983871,
+      "totals_ratio": 0.9997438211253732,
+      "mae_1dp": 0.010699585421851676,
+      "totals_ratio_1dp": 1.0414793386595662,
+      "n": 1152885
+     },
+     "b": {
+      "mae": 0.004831647163482665,
+      "mae_pct_of_mean": 10.154762162900125,
+      "r2": 0.9851555868880167,
+      "totals_ratio": 1.0005453055145208,
+      "mae_1dp": 0.007853725825119236,
+      "totals_ratio_1dp": 1.0423142819859632,
+      "n": 1152885
+     },
+     "b_mono": {
+      "mae": 0.0048192723581155835,
+      "mae_pct_of_mean": 10.128753805695434,
+      "r2": 0.9857791232394535,
+      "totals_ratio": 1.0002238291940289,
+      "mae_1dp": 0.007838360791929462,
+      "totals_ratio_1dp": 1.0419793852468329,
+      "n": 1152885
+     },
+     "c": {
+      "mae": 0.0054980312105233934,
+      "mae_pct_of_mean": 11.555313833558914,
+      "r2": 0.9857687896840965,
+      "totals_ratio": 1.0265969346410617,
+      "mae_1dp": 0.008359620300117561,
+      "totals_ratio_1dp": 1.0694534679457948,
+      "n": 1152885
+     }
+    },
+    "heldout_excl0": {
+     "a": {
+      "mae": 0.00828807055138261,
+      "mae_pct_of_mean": 17.38169256114639,
+      "r2": 0.9750977399674896,
+      "totals_ratio": 0.9998518779017221,
+      "mae_1dp": 0.010709490006767455,
+      "totals_ratio_1dp": 1.0415422708594562,
+      "n": 1149516
+     },
+     "b": {
+      "mae": 0.004831283128586093,
+      "mae_pct_of_mean": 10.132138414643222,
+      "r2": 0.9853141461499346,
+      "totals_ratio": 1.000704740581343,
+      "mae_1dp": 0.007857944471363416,
+      "totals_ratio_1dp": 1.0424306949867657,
+      "n": 1149516
+     },
+     "b_mono": {
+      "mae": 0.004818700051546688,
+      "mae_pct_of_mean": 10.105749259867546,
+      "r2": 0.9859388170336842,
+      "totals_ratio": 1.0003755691679943,
+      "mae_1dp": 0.0078422679688496,
+      "totals_ratio_1dp": 1.0420877982548211,
+      "n": 1149516
+     },
+     "c": {
+      "mae": 0.005496825559700628,
+      "mae_pct_of_mean": 11.527910066478519,
+      "r2": 0.9859458383862061,
+      "totals_ratio": 1.0267729328928024,
+      "mae_1dp": 0.008362612528116839,
+      "totals_ratio_1dp": 1.0695858414813217,
+      "n": 1149516
+     }
+    },
+    "c_heldout_V_share": 0.7714245683663614,
+    "direction": {
+     "a": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.0,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 1.0
+      }
+     },
+     "b": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.8405,
+       "share_with_a_decrease": 0.1595,
+       "median_ratio_2x": 1.9015604582426062,
+       "p10_ratio_2x": 1.0860293849169214,
+       "p90_ratio_2x": 2.0221008933995432
+      },
+      "iii_M_only": {
+       "share_monotone": 0.778,
+       "share_with_a_decrease": 0.222,
+       "median_ratio_2x": 1.075769887461966,
+       "p10_ratio_2x": 0.9969643978511056,
+       "p90_ratio_2x": 1.892145928893147
+      }
+     },
+     "b_mono": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 0.8315,
+       "share_with_a_decrease": 0.1685,
+       "median_ratio_2x": 1.9023605653588809,
+       "p10_ratio_2x": 1.0472389364222505,
+       "p90_ratio_2x": 2.0
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.077112670607578,
+       "p10_ratio_2x": 1.0,
+       "p90_ratio_2x": 1.9457280281826084
+      }
+     },
+     "c": {
+      "i_both": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 2.0,
+       "p10_ratio_2x": 2.0,
+       "p90_ratio_2x": 2.0
+      },
+      "ii_V_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.6443923801645939,
+       "p10_ratio_2x": 1.255644182142497,
+       "p90_ratio_2x": 1.9063016486989794
+      },
+      "iii_M_only": {
+       "share_monotone": 1.0,
+       "share_with_a_decrease": 0.0,
+       "median_ratio_2x": 1.3556076198354061,
+       "p10_ratio_2x": 1.0936983513010203,
+       "p90_ratio_2x": 1.7443558178575027
+      }
+     }
+    },
+    "predict_100k_seconds": {
+     "a": 0.13627540005836636,
+     "b": 0.14262289996258914,
+     "b_mono": 0.13838739995844662,
+     "c": 0.2785667000571266
+    },
+    "predict_rel_to_a": {
+     "a": 1.0,
+     "b": 1.046578471987638,
+     "b_mono": 1.0154980275176275,
+     "c": 2.0441451644083766
+    },
+    "peak_rss_gb": 2.01
+   },
+   "conclusion": "PM2.5 exhaust looks like NOx in the light-duty gasoline classes (population share 100% within year: starts). Diesel classes (61/62/52/31-32 diesel/41) are VMT-driven (population share 0.02-0.44). The mass-weighted population share is about 0.66. Held-out MAE: (b) 0.0048 = (b+) 0.0048 (-42% vs (a) 0.0083) < (c) 0.0055 at round 5. The per-mile-first backfit reaches 0.0037 by round 8 (23% below (b)) with population share 0.21; the default start reaches 0.0052 with 0.71. Again the split follows the start order, not the data. The totals ratio on 1-dp targets is about 1.04 for every model (rounding of tiny PM rows) and 1.027 for (c) on exact targets: the clipped residual targets make (c) run high. Monotonicity: (b) is 84% monotone when only population changes and 78% when only VMT changes. (b+) is 100% in VMT and 83% in population. (c) is 100% monotone everywhere."
+  }
+ },
+ "generated": "2026-10-04 19:21",
+ "train_note": "all non-held-out rt1 rows (exclude_from_training == 0)",
+ "moves_inputs": {
+  "startsperdaypervehicle": {
+   "columns": [
+    "dayID",
+    "sourceTypeID",
+    "startsPerDayPerVehicle"
+   ],
+   "head": [
+    {
+     "dayID": 2,
+     "sourceTypeID": 11,
+     "startsPerDayPerVehicle": 0.3683139191335712
+    },
+    {
+     "dayID": 2,
+     "sourceTypeID": 21,
+     "startsPerDayPerVehicle": 3.130354958624016
+    },
+    {
+     "dayID": 2,
+     "sourceTypeID": 31,
+     "startsPerDayPerVehicle": 3.3217640792455083
+    },
+    {
+     "dayID": 2,
+     "sourceTypeID": 32,
+     "startsPerDayPerVehicle": 3.524998579563598
+    },
+    {
+     "dayID": 2,
+     "sourceTypeID": 41,
+     "startsPerDayPerVehicle": 1.9325264074975563
+    },
+    {
+     "dayID": 2,
+     "sourceTypeID": 42,
+     "startsPerDayPerVehicle": 2.1596360054412345
+    }
+   ],
+   "rows": 26
+  },
+  "hotellingactivitydistribution": {
+   "columns": [
+    "zoneID",
+    "fuelTypeID",
+    "beginModelYearID",
+    "endModelYearID",
+    "opModeID",
+    "opModeFraction"
+   ],
+   "head": [
+    {
+     "zoneID": 361090,
+     "fuelTypeID": 2,
+     "beginModelYearID": 1950,
+     "endModelYearID": 2009,
+     "opModeID": 200,
+     "opModeFraction": 0.800000011920929
+    },
+    {
+     "zoneID": 361090,
+     "fuelTypeID": 2,
+     "beginModelYearID": 1950,
+     "endModelYearID": 2009,
+     "opModeID": 201,
+     "opModeFraction": 0.0
+    },
+    {
+     "zoneID": 361090,
+     "fuelTypeID": 2,
+     "beginModelYearID": 1950,
+     "endModelYearID": 2009,
+     "opModeID": 203,
+     "opModeFraction": 0.0
+    },
+    {
+     "zoneID": 361090,
+     "fuelTypeID": 2,
+     "beginModelYearID": 1950,
+     "endModelYearID": 2009,
+     "opModeID": 204,
+     "opModeFraction": 0.2000000029802322
+    }
+   ],
+   "rows": 36
+  },
+  "idleregion": {
+   "columns": [
+    "idleRegionID",
+    "idleRegionDescription"
+   ],
+   "head": [
+    {
+     "idleRegionID": 101,
+     "idleRegionDescription": "Northeast"
+    }
+   ],
+   "rows": 1
+  },
+  "sourcetypeyear": {
+   "columns": [
+    "yearID",
+    "sourceTypeID",
+    "sourceTypePopulation"
+   ],
+   "head": [
+    {
+     "yearID": 2020,
+     "sourceTypeID": 11,
+     "sourceTypePopulation": 2132.0
+    },
+    {
+     "yearID": 2020,
+     "sourceTypeID": 21,
+     "sourceTypePopulation": 24471.48210503
+    },
+    {
+     "yearID": 2020,
+     "sourceTypeID": 31,
+     "sourceTypePopulation": 30620.0797418676
+    },
+    {
+     "yearID": 2020,
+     "sourceTypeID": 32,
+     "sourceTypePopulation": 2472.438152183
+    }
+   ],
+   "rows": 13
+  },
+  "totalidlefraction_present": false,
+  "activity_by_sourcetype": [
+   {
+    "sourcetype": 11,
+    "population": 2132.0,
+    "starts": 142943.0,
+    "starts_per_vehicle_day": 0.18356313558396997,
+    "input_starts_per_day_weekmean": 0.18368933632703172,
+    "offnet_SHO": 0.0,
+    "road_SHO": 113319.14208984375,
+    "offnet_SHO_over_road_SHO": 0.0,
+    "road_vmt": 4071935.0,
+    "mpv": 1909.9132270168855,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 21,
+    "population": 24471.44877243042,
+    "starts": 31492112.19921875,
+    "starts_per_vehicle_day": 3.5233183361918448,
+    "input_starts_per_day_weekmean": 3.5257277404906797,
+    "offnet_SHO": 1209506.3247680664,
+    "road_SHO": 6524727.929443359,
+    "offnet_SHO_over_road_SHO": 0.1853726834049389,
+    "road_vmt": 233838025.6982422,
+    "mpv": 9555.544825841474,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 31,
+    "population": 30620.08402442932,
+    "starts": 41660501.703125,
+    "starts_per_vehicle_day": 3.72501385983198,
+    "input_starts_per_day_weekmean": 3.7275689943014565,
+    "offnet_SHO": 1550644.6491699219,
+    "road_SHO": 7839488.391723633,
+    "offnet_SHO_over_road_SHO": 0.1977992149088429,
+    "road_vmt": 292083881.69921875,
+    "mpv": 9538.964082077251,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 32,
+    "population": 2472.440755367279,
+    "starts": 3569724.939453125,
+    "starts_per_vehicle_day": 3.9529255510411634,
+    "input_starts_per_day_weekmean": 3.955631735629594,
+    "offnet_SHO": 117552.3521270752,
+    "road_SHO": 658442.9116210938,
+    "offnet_SHO_over_road_SHO": 0.17853081877312643,
+    "road_vmt": 23523000.66821289,
+    "mpv": 9514.080617360867,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 41,
+    "population": 83.99998636869714,
+    "starts": 156669.08620977402,
+    "starts_per_vehicle_day": 5.106388697683664,
+    "input_starts_per_day_weekmean": 5.109882852027805,
+    "offnet_SHO": 22570.895307302475,
+    "road_SHO": 48440.76279105246,
+    "offnet_SHO_over_road_SHO": 0.4659483874079614,
+    "road_vmt": 1783622.8211841583,
+    "mpv": 21233.608459832216,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 42,
+    "population": 5.000001596245056,
+    "starts": 10421.464896461926,
+    "starts_per_vehicle_day": 5.706481352181041,
+    "input_starts_per_day_weekmean": 5.710393890614893,
+    "offnet_SHO": 857.2938076198334,
+    "road_SHO": 2649.2531026652578,
+    "offnet_SHO_over_road_SHO": 0.32359830276592316,
+    "road_vmt": 98627.93721372914,
+    "mpv": 19725.58114537355,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 43,
+    "population": 233.99948884919286,
+    "starts": 242660.1359615326,
+    "starts_per_vehicle_day": 2.8391824593943182,
+    "input_starts_per_day_weekmean": 2.8411197753029183,
+    "offnet_SHO": 8524.577046394348,
+    "road_SHO": 48137.40358698368,
+    "offnet_SHO_over_road_SHO": 0.17708842627938054,
+    "road_vmt": 1800184.6077976227,
+    "mpv": 7693.113419396395,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 51,
+    "population": 50.00003562355414,
+    "starts": 22827.005761384964,
+    "starts_per_vehicle_day": 1.2499378232889824,
+    "input_starts_per_day_weekmean": 1.2507964416849275,
+    "offnet_SHO": 30086.382263422012,
+    "road_SHO": 43850.95457339287,
+    "offnet_SHO_over_road_SHO": 0.6861055262335684,
+    "road_vmt": 1685497.7594032288,
+    "mpv": 33709.93117071341,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 52,
+    "population": 1524.9997675394407,
+    "starts": 8120948.280878305,
+    "starts_per_vehicle_day": 14.579638053936113,
+    "input_starts_per_day_weekmean": 14.589615431293137,
+    "offnet_SHO": 285259.6590266749,
+    "road_SHO": 675704.7586139739,
+    "offnet_SHO_over_road_SHO": 0.4221661241690945,
+    "road_vmt": 25905664.134999156,
+    "mpv": 16987.32333369301,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 53,
+    "population": 67.99999532749007,
+    "starts": 32924.897451723926,
+    "starts_per_vehicle_day": 1.3256391558604144,
+    "input_starts_per_day_weekmean": 1.3265449932645157,
+    "offnet_SHO": 12103.683233851567,
+    "road_SHO": 28443.43927066517,
+    "offnet_SHO_over_road_SHO": 0.42553515131113445,
+    "road_vmt": 1162938.64178475,
+    "mpv": 17102.04002491473,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 54,
+    "population": 300.0003409087658,
+    "starts": 51925.24035644531,
+    "starts_per_vehicle_day": 0.47387799544251596,
+    "input_starts_per_day_weekmean": 0.474202870845191,
+    "offnet_SHO": 0.0,
+    "road_SHO": 43487.63208627701,
+    "offnet_SHO_over_road_SHO": 0.0,
+    "road_vmt": 1664781.316986084,
+    "mpv": 5549.264750643622,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 61,
+    "population": 53.99995505408151,
+    "starts": 90192.00455141068,
+    "starts_per_vehicle_day": 4.572823262663767,
+    "input_starts_per_day_weekmean": 4.575952087598943,
+    "offnet_SHO": 40621.42741677165,
+    "road_SHO": 101152.78501170129,
+    "offnet_SHO_over_road_SHO": 0.4015848640457363,
+    "road_vmt": 4466413.081970215,
+    "mpv": 82711.4222131677,
+    "extended_idle_hours": 0.0,
+    "apu_hours": 0.0
+   },
+   {
+    "sourcetype": 62,
+    "population": 90.00001761317253,
+    "starts": 15448.847801208496,
+    "starts_per_vehicle_day": 0.4699625759476753,
+    "input_starts_per_day_weekmean": 0.47028350962427795,
+    "offnet_SHO": 30573.829376220703,
+    "road_SHO": 275985.1557006836,
+    "offnet_SHO_over_road_SHO": 0.11078070231204458,
+    "road_vmt": 13316393.005859375,
+    "mpv": 147959.89333129162,
+    "extended_idle_hours": 43163.13816833496,
+    "apu_hours": 11485.992282867432
+   }
+  ]
+ },
+ "data": {
+  "rt1_rows_V_gt0": 5767960,
+  "heldout": 1152885,
+  "train_excl0": 4601393,
+  "mpv_equals_M_over_V_maxabs": 7.450580596923828e-09,
+  "share_M_zero": 8.28715871816032e-05
+ },
+ "init_test": {
+  "98": {
+   "rounds": 8,
+   "runs": {
+    "V_first": [
+     {
+      "round": 1,
+      "train_mae": 31.94782814288691,
+      "heldout_mae": 34.11898586373106,
+      "heldout_V_share": 0.9511262365121701
+     },
+     {
+      "round": 2,
+      "train_mae": 27.60274386102074,
+      "heldout_mae": 29.51267387266394,
+      "heldout_V_share": 0.9195316973293071
+     },
+     {
+      "round": 3,
+      "train_mae": 25.998380378548745,
+      "heldout_mae": 27.709274604778127,
+      "heldout_V_share": 0.895105374045774
+     },
+     {
+      "round": 4,
+      "train_mae": 24.517642563342793,
+      "heldout_mae": 26.266670704495937,
+      "heldout_V_share": 0.8759017846752705
+     },
+     {
+      "round": 5,
+      "train_mae": 23.24829704939953,
+      "heldout_mae": 24.94865161241419,
+      "heldout_V_share": 0.8607477332530812
+     },
+     {
+      "round": 6,
+      "train_mae": 22.274588099201114,
+      "heldout_mae": 23.86755352063555,
+      "heldout_V_share": 0.8475894086449013
+     },
+     {
+      "round": 7,
+      "train_mae": 21.217511299895968,
+      "heldout_mae": 22.681266987089213,
+      "heldout_V_share": 0.8364945508451609
+     },
+     {
+      "round": 8,
+      "train_mae": 20.819620681266862,
+      "heldout_mae": 22.305249637077512,
+      "heldout_V_share": 0.8266511811540233
+     }
+    ],
+    "M_first": [
+     {
+      "round": 1,
+      "train_mae": 14.843189602432355,
+      "heldout_mae": 16.76102662895611,
+      "heldout_V_share": 0.02397348813613622
+     },
+     {
+      "round": 2,
+      "train_mae": 13.622562089762846,
+      "heldout_mae": 15.15288639363055,
+      "heldout_V_share": 0.040596748314669695
+     },
+     {
+      "round": 3,
+      "train_mae": 12.976503481938535,
+      "heldout_mae": 14.467776385470211,
+      "heldout_V_share": 0.05410201758198094
+     },
+     {
+      "round": 4,
+      "train_mae": 12.891576230160197,
+      "heldout_mae": 14.295599101089454,
+      "heldout_V_share": 0.06585559455215585
+     },
+     {
+      "round": 5,
+      "train_mae": 12.510343917849733,
+      "heldout_mae": 13.894457412834488,
+      "heldout_V_share": 0.07580200554570381
+     },
+     {
+      "round": 6,
+      "train_mae": 12.381904610625636,
+      "heldout_mae": 13.850019482136885,
+      "heldout_V_share": 0.08503721093396831
+     },
+     {
+      "round": 7,
+      "train_mae": 12.309732403706127,
+      "heldout_mae": 13.709947552938152,
+      "heldout_V_share": 0.09289806543264645
+     },
+     {
+      "round": 8,
+      "train_mae": 12.26917627156805,
+      "heldout_mae": 13.586187965124273,
+      "heldout_V_share": 0.10025262665649752
+     }
+    ]
+   }
+  },
+  "3": {
+   "rounds": 8,
+   "runs": {
+    "V_first": [
+     {
+      "round": 1,
+      "train_mae": 0.14997826442815262,
+      "heldout_mae": 0.16091908969601615,
+      "heldout_V_share": 0.9405274157975384
+     },
+     {
+      "round": 2,
+      "train_mae": 0.1269572287651874,
+      "heldout_mae": 0.1361016093342839,
+      "heldout_V_share": 0.9034801236380092
+     },
+     {
+      "round": 3,
+      "train_mae": 0.11828132938967353,
+      "heldout_mae": 0.12616036814571813,
+      "heldout_V_share": 0.8767390881659756
+     },
+     {
+      "round": 4,
+      "train_mae": 0.11186732194237191,
+      "heldout_mae": 0.11956322423783189,
+      "heldout_V_share": 0.8565097045216894
+     },
+     {
+      "round": 5,
+      "train_mae": 0.10879561032858888,
+      "heldout_mae": 0.11577132050441866,
+      "heldout_V_share": 0.8399955706349562
+     },
+     {
+      "round": 6,
+      "train_mae": 0.10475720279322868,
+      "heldout_mae": 0.11216691200001615,
+      "heldout_V_share": 0.8257054204565084
+     },
+     {
+      "round": 7,
+      "train_mae": 0.10309559181834108,
+      "heldout_mae": 0.11066187637996637,
+      "heldout_V_share": 0.812483198143394
+     },
+     {
+      "round": 8,
+      "train_mae": 0.10058486320988397,
+      "heldout_mae": 0.10726786087939234,
+      "heldout_V_share": 0.8007966822396761
+     }
+    ],
+    "M_first": [
+     {
+      "round": 1,
+      "train_mae": 0.12169493467232134,
+      "heldout_mae": 0.12894542944814977,
+      "heldout_V_share": 0.050782279843975694
+     },
+     {
+      "round": 2,
+      "train_mae": 0.10931222650726163,
+      "heldout_mae": 0.11589172409918885,
+      "heldout_V_share": 0.08394073594340148
+     },
+     {
+      "round": 3,
+      "train_mae": 0.10704667016030378,
+      "heldout_mae": 0.11339922934191003,
+      "heldout_V_share": 0.10856935568483686
+     },
+     {
+      "round": 4,
+      "train_mae": 0.10485320698658072,
+      "heldout_mae": 0.11130568815238692,
+      "heldout_V_share": 0.12864116708860096
+     },
+     {
+      "round": 5,
+      "train_mae": 0.1028532306825945,
+      "heldout_mae": 0.10917119867892504,
+      "heldout_V_share": 0.14504382102569124
+     },
+     {
+      "round": 6,
+      "train_mae": 0.10156343593803788,
+      "heldout_mae": 0.10840973338315532,
+      "heldout_V_share": 0.158512850219892
+     },
+     {
+      "round": 7,
+      "train_mae": 0.10010248910082481,
+      "heldout_mae": 0.10668778292733282,
+      "heldout_V_share": 0.1702724109821461
+     },
+     {
+      "round": 8,
+      "train_mae": 0.0978277127902051,
+      "heldout_mae": 0.10421749493483416,
+      "heldout_V_share": 0.18089038295258003
+     }
+    ]
+   }
+  },
+  "110": {
+   "rounds": 8,
+   "runs": {
+    "V_first": [
+     {
+      "round": 1,
+      "train_mae": 0.00637333270266688,
+      "heldout_mae": 0.006868967871944761,
+      "heldout_V_share": 0.9232374375462329
+     },
+     {
+      "round": 2,
+      "train_mae": 0.005787113414082281,
+      "heldout_mae": 0.006284229660769522,
+      "heldout_V_share": 0.869843181567661
+     },
+     {
+      "round": 3,
+      "train_mae": 0.005608143658492729,
+      "heldout_mae": 0.006049504370780765,
+      "heldout_V_share": 0.8290617480159054
+     },
+     {
+      "round": 4,
+      "train_mae": 0.005268088973578032,
+      "heldout_mae": 0.00563403432544445,
+      "heldout_V_share": 0.7967439174372997
+     },
+     {
+      "round": 5,
+      "train_mae": 0.00522339196650399,
+      "heldout_mae": 0.005574891763807188,
+      "heldout_V_share": 0.7701233312916023
+     },
+     {
+      "round": 6,
+      "train_mae": 0.005136669678322119,
+      "heldout_mae": 0.005489850506043245,
+      "heldout_V_share": 0.7467166627852332
+     },
+     {
+      "round": 7,
+      "train_mae": 0.004946988648977193,
+      "heldout_mae": 0.005281259845368545,
+      "heldout_V_share": 0.726962446132557
+     },
+     {
+      "round": 8,
+      "train_mae": 0.004889379521113576,
+      "heldout_mae": 0.005217650994288978,
+      "heldout_V_share": 0.7092461095648287
+     }
+    ],
+    "M_first": [
+     {
+      "round": 1,
+      "train_mae": 0.003997300104390471,
+      "heldout_mae": 0.004395221452551591,
+      "heldout_V_share": 0.052668531326730834
+     },
+     {
+      "round": 2,
+      "train_mae": 0.0037064895797498288,
+      "heldout_mae": 0.004039382229536644,
+      "heldout_V_share": 0.0914579877193732
+     },
+     {
+      "round": 3,
+      "train_mae": 0.003589756997348751,
+      "heldout_mae": 0.003931513317828576,
+      "heldout_V_share": 0.12084799249393433
+     },
+     {
+      "round": 4,
+      "train_mae": 0.003594026983363709,
+      "heldout_mae": 0.003909795197227502,
+      "heldout_V_share": 0.14591761824716892
+     },
+     {
+      "round": 5,
+      "train_mae": 0.003417261045975459,
+      "heldout_mae": 0.0037191957860420117,
+      "heldout_V_share": 0.16610599971361226
+     },
+     {
+      "round": 6,
+      "train_mae": 0.0034561311196900446,
+      "heldout_mae": 0.0037402447644985393,
+      "heldout_V_share": 0.18355348504106758
+     },
+     {
+      "round": 7,
+      "train_mae": 0.00352824663722382,
+      "heldout_mae": 0.003828671554963953,
+      "heldout_V_share": 0.20076884269881515
+     },
+     {
+      "round": 8,
+      "train_mae": 0.003486568653966248,
+      "heldout_mae": 0.0037056491268944993,
+      "heldout_V_share": 0.21536999092797224
+     }
+    ]
+   }
+  }
+ },
+ "identifiability_note": "The two-driver structure is right in kind (MOVES's own inputs drive starts by population and off-network idle by road activity), and the class-level data agree: diesel trucks are VMT-driven and light-duty gasoline is starts-driven for NOx and PM. But it is not identifiable at the row level from this corpus with these features. Every road-type-1 row is a unique (geoid, year, sourcetype, fueltype, regclass) cell, and r1 and r2 take the same six categoricals, so any split of each row's y between V*r1 and M*r2 fits equally well. Only the trees' pooling across rows separates them, and inside a class x year V and M correlate at 0.69-0.98. The two-start probe shows the consequence: for all three pollutants the population share of the backfit is set by which term is fitted first (0.71-0.83 versus 0.10-0.21), and held-out error does not single out the data-implied share (about 0.50 / 0.73 / 0.66 from class x year NNLS). An identified two-driver model would need a constraint from outside the learner: r1 restricted to features MOVES actually varies starts by (sourcetype, fueltype, regclass, year/age; not geoid), or r1 fixed from MOVES's starts table times a learned per-start rate. With that, it is monotone in every case, costs about 2-3x (a) to predict (two boosters), and the per-mile-first runs suggest it can match or beat (b) on CO2e and PM2.5 but not on NOx."
+}

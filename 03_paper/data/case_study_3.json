@@ -1,0 +1,60 @@
+{
+  "generated": "2026-12-15T20:05:25Z",
+  "fingerprint": "71f85c39bcde9faa",
+  "stage_b_ready": true,
+  "skipped_co2e": false,
+  "by_pollutant": {
+    "98": {
+      "pollutant": "98",
+      "year": 2026,
+      "top5": ["48201", "48113", "48439", "48029", "48453"],
+      "baseline": 60036699.136500001,
+      "scen5": 59279635.6087,
+      "scen10": 58522572.081600003,
+      "diff5": -757063.5278000012,
+      "diff10": -1514127.054899998,
+      "n_pc_rows": 100,
+      "n_rows": 2795,
+      "rmse": 281.7206842285,
+      "pct5": -0.01261001252,
+      "pct10": -0.025220025029,
+      "interval_method": "POST /predict/delta at print time (99_write_macros.R)",
+      "source": "GET /snapshots + /activity/predict + /predict/batch"
+    },
+    "3": {
+      "pollutant": "3",
+      "year": 2026,
+      "top5": ["48201", "48113", "48029", "48439", "48453"],
+      "baseline": 47469.4984,
+      "scen5": 47209.2145,
+      "scen10": 46948.9302,
+      "diff5": -260.2839,
+      "diff10": -520.5682,
+      "n_pc_rows": 100,
+      "n_rows": 2795,
+      "rmse": 1.1134374182,
+      "pct5": -0.0054831820174,
+      "pct10": -0.010966372461,
+      "interval_method": "POST /predict/delta at print time (99_write_macros.R)",
+      "source": "GET /snapshots + /activity/predict + /predict/batch"
+    },
+    "110": {
+      "pollutant": "110",
+      "year": 2026,
+      "top5": ["48201", "48113", "48439", "48029", "48453"],
+      "baseline": 1127.2263395422,
+      "scen5": 1118.5434395422,
+      "scen10": 1109.8602395422,
+      "diff5": -8.6829,
+      "diff10": -17.3661,
+      "n_pc_rows": 100,
+      "n_rows": 2795,
+      "rmse": 0.058249630692,
+      "pct5": -0.0077028895577,
+      "pct10": -0.015406045255,
+      "interval_method": "POST /predict/delta at print time (99_write_macros.R)",
+      "source": "GET /snapshots + /activity/predict + /predict/batch"
+    }
+  },
+  "runtime_s": 85.6663968563
+}

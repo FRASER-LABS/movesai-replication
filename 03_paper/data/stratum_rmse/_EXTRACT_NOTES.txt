@@ -1,0 +1,27 @@
+stratum RMSE extract — lab benchmark.json that match served manifests
+
+P34: these tables are NOT live API /snapshots numbers.
+Do not treat them as /model/summary performance until performance.csv
+is regenerated against the served bundle (Claude local session).
+
+3-way fueltype x sourcetype x roadtype: NOT computed.
+Reason: lab JSON has ft, st, rt, ft x st only. No val prediction
+frame on disk. data/data1_v2.csv is absent; score-only not started.
+
+Live GET /model/summary: saved results/data/model_summary_<code>.json.
+validation.rmse matches the served manifest for all 11 codes.
+performance[] exists ONLY for 98 and is STALE 2025 legacy:
+  Validation RMSE 2711.3034 g on n=13025 (not the 298.38 g / 5,983,617 holdout).
+  Fueltype rows 1/2/3/5/9 on that same small split are not rate-model truth.
+
+   2  trees=300   MATCH  rmse=43.4704170747341  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/2/benchmark.json
+   3  trees=150   MATCH  rmse=1.919949676850959  3way=False  lightGBM_demo/experiments/runs/confirm-3-vmtweight-2026-09-03/benchmark.json
+  31  trees=300   MATCH  rmse=0.00612149207776373  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/31/benchmark.json
+  33  trees=120   MATCH  rmse=0.11792383710956603  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/33/benchmark.json
+  98  trees=86    MATCH  rmse=298.38025874715925  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/98/benchmark.json
+ 100  trees=268   MATCH  rmse=0.07475884732020821  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/100/benchmark.json
+ 106  trees=300   MATCH  rmse=0.015943602032194852  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/106/benchmark.json
+ 107  trees=300   MATCH  rmse=0.008483836808241253  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/107/benchmark.json
+ 110  trees=50    MATCH  rmse=0.05999581919008204  3way=False  lightGBM_demo/experiments/runs/confirm-110-vmtweight-2026-09-03/benchmark.json
+ 116  trees=300   MATCH  rmse=0.007045000921456592  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/116/benchmark.json
+ 117  trees=300   MATCH  rmse=0.004302354051381817  3way=False  lightGBM_demo/experiments/runs/rtw-validate-2026-09-04/117/benchmark.json

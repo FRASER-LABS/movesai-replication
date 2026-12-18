@@ -1,0 +1,19 @@
+{
+  "source": ["verify/v25_verify/rerun10/01_RESULTS.md", "verify/v25_verify/county_state/probe_*.json", "verify/v25_verify/SPEED.md"],
+  "measured_at": "2026-09-25",
+  "country_ms_by_pollutant": {
+    "98": 13558.5,
+    "3": 19865.5,
+    "110": 11795
+  },
+  "county_ms": 77,
+  "county_n": 10,
+  "state_ms": 284.5,
+  "state_n": 10,
+  "state_counties": 62,
+  "country_counties": 3228,
+  "instance": {
+    "vcpu": 4,
+    "gb": 8
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "generated": "2026-10-02T01:58:48+00:00",
+  "snapshot_fingerprint": "e25518bb94195d93",
+  "accessed": "2026-10-01",
+  "sources": {
+    "fhwa_vm1_by_year": {
+      "url": "https://datahub.transportation.gov/d/9ey8-2qc4",
+      "table": "FHWA VM-1 2000-2024 (DataHub 9ey8-2qc4), Total_VMT summed over six vehicle types",
+      "unit": "million vehicle-miles",
+      "values": {
+        "2000": 2746925,
+        "2001": 2795610,
+        "2002": 2855508,
+        "2003": 2890221,
+        "2004": 2964788,
+        "2005": 2989430,
+        "2006": 3014371,
+        "2007": 3031124,
+        "2008": 2976528,
+        "2009": 2956764,
+        "2010": 2967266,
+        "2011": 2950402,
+        "2012": 2969433,
+        "2013": 2988280,
+        "2014": 3025656,
+        "2015": 3095373,
+        "2016": 3174408,
+        "2017": 3212347,
+        "2018": 3240327,
+        "2019": 3261772,
+        "2020": 2903622,
+        "2021": 3132411,
+        "2022": 3196191,
+        "2023": 3246817,
+        "2024": 3294031
+      }
+    },
+    "epa_ghgi_table_3_13": {
+      "url": "https://www.epa.gov/system/files/documents/2024-04/us-ghg-inventory-2024-chapter-3-energy.pdf",
+      "table": "Inventory 1990-2022, Table 3-13, on-road rows excl. electricity",
+      "unit": "MMT CO2",
+      "years": [
+        1990,
+        2005,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "rows": {
+        "gasoline_passenger_cars": [
+          612.8,
+          518.9,
+          382.5,
+          380.0,
+          328.0,
+          360.5,
+          356.0
+        ],
+        "gasoline_light_duty_trucks": [
+          283.6,
+          583.4,
+          667.6,
+          658.6,
+          565.7,
+          619.9,
+          609.5
+        ],
+        "gasoline_mhd_trucks": [
+          42.8,
+          28.1,
+          26.2,
+          27.0,
+          24.1,
+          27.4,
+          27.9
+        ],
+        "gasoline_buses": [
+          2.1,
+          1.1,
+          2.7,
+          2.8,
+          2.5,
+          2.9,
+          2.9
+        ],
+        "gasoline_motorcycles": [
+          3.4,
+          4.9,
+          7.3,
+          7.4,
+          6.6,
+          7.4,
+          7.4
+        ],
+        "diesel_passenger_cars": [
+          9.4,
+          2.2,
+          2.8,
+          2.7,
+          2.5,
+          2.7,
+          2.7
+        ],
+        "diesel_light_duty_trucks": [
+          8.4,
+          30.4,
+          31.2,
+          31.2,
+          30.2,
+          33.3,
+          33.8
+        ],
+        "diesel_mhd_trucks": [
+          189.0,
+          357.2,
+          371.5,
+          373.0,
+          353.5,
+          380.1,
+          375.6
+        ],
+        "diesel_buses": [
+          11.1,
+          15.5,
+          20.4,
+          20.7,
+          19.8,
+          21.4,
+          21.4
+        ],
+        "natgas_mhd_trucks": [
+          0.0,
+          0.0,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ],
+        "natgas_buses": [
+          0.0,
+          0.2,
+          0.5,
+          0.5,
+          0.6,
+          0.6,
+          0.7
+        ],
+        "lpg_light_duty_trucks": [
+          0.1,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lpg_mhd_trucks": [
+          1.3,
+          0.9,
+          0.1,
+          0.1,
+          0.1,
+          0.0,
+          0.0
+        ],
+        "lpg_buses": [
+          0.0,
+          0.7,
+          0.7,
+          0.7,
+          0.5,
+          0.6,
+          0.6
+        ]
+      }
+    },
+    "fhwa_vm2_2023": {
+      "url": "https://www.fhwa.dot.gov/policyinformation/statistics/2023/vm2.cfm",
+      "table": "Highway Statistics 2023, Table VM-2, total rural+urban",
+      "unit": "million vehicle-miles",
+      "values": {
+        "36": 120067,
+        "48": 300338
+      }
+    },
+    "txdot_dvmt": {
+      "url": "https://www.txdot.gov/content/dam/docs/division/tpp/roadway-inventory/2005-to-2025-roadway-data-tables.xlsx",
+      "table": "2005-2025 Roadway Data Tables, sheet 'A5 Total DVMT by CO'",
+      "unit": "daily vehicle-miles (x365 for annual)",
+      "values": {
+        "48029": {
+          "2019": 46798621.595,
+          "2020": 41503829.327,
+          "2021": 46550999.545,
+          "2023": 47871128.923,
+          "2024": 48212648.661,
+          "2025": 49146344.353
+        },
+        "48201": {
+          "2019": 117701190.96,
+          "2020": 106263797.736,
+          "2021": 108674188.246,
+          "2023": 118872699.432,
+          "2024": 119553287.819,
+          "2025": 119872000.287
+        },
+        "48439": {
+          "2019": 48693457.226,
+          "2020": 43835271.584,
+          "2021": 50528373.349,
+          "2023": 53354800.737,
+          "2024": 54542887.148,
+          "2025": 54260212.043
+        },
+        "48113": {
+          "2019": 68081263.952,
+          "2020": 62956283.298,
+          "2021": 67364113.79,
+          "2023": 71403404.872,
+          "2024": 73044318.205,
+          "2025": 71861853.914
+        },
+        "48121": {
+          "2019": 17706742.873,
+          "2020": 16172894.949,
+          "2021": 18130333.637,
+          "2023": 21379642.171,
+          "2024": 20855676.976,
+          "2025": 21396955.534
+        },
+        "48": {
+          "2019": 789662265.626,
+          "2020": 711966640.933,
+          "2021": 780899850.005,
+          "2023": 825354727.6,
+          "2024": 842844006.175,
+          "2025": 850259148.104
+        }
+      }
+    },
+    "new_york_county": "No official Tompkins County (36109) VMT total was found (NYSDOT Highway Data Services, data.ny.gov fsr4-j7q5, ITCTC Statistics all checked 2026-10-01); New York is checked at state level only."
+  },
+  "by_year": [
+    {
+      "year": 2000,
+      "movesai_vmt_bn": 1346.8751542260013,
+      "movesai_co2e_mmt": 822.637473532739,
+      "fhwa_vmt_bn": 2746.925,
+      "vmt_ratio": 0.4903210514397012
+    },
+    {
+      "year": 2001,
+      "movesai_vmt_bn": 1334.3846662491535,
+      "movesai_co2e_mmt": 811.3591741263667,
+      "fhwa_vmt_bn": 2795.61,
+      "vmt_ratio": 0.4773143128866879
+    },
+    {
+      "year": 2002,
+      "movesai_vmt_bn": 1341.6809441220178,
+      "movesai_co2e_mmt": 806.6491269147455,
+      "fhwa_vmt_bn": 2855.508,
+      "vmt_ratio": 0.46985718272266014
+    },
+    {
+      "year": 2003,
+      "movesai_vmt_bn": 1339.3292268569076,
+      "movesai_co2e_mmt": 800.3709806485136,
+      "fhwa_vmt_bn": 2890.221,
+      "vmt_ratio": 0.4634002821434442
+    },
+    {
+      "year": 2004,
+      "movesai_vmt_bn": 1346.592237148484,
+      "movesai_co2e_mmt": 801.0158838715178,
+      "fhwa_vmt_bn": 2964.788,
+      "vmt_ratio": 0.45419511855433975
+    },
+    {
+      "year": 2005,
+      "movesai_vmt_bn": 1354.790736357425,
+      "movesai_co2e_mmt": 802.4988111928016,
+      "fhwa_vmt_bn": 2989.43,
+      "vmt_ratio": 0.45319366446360176,
+      "epa_onroad_co2_mmt": 1543.6,
+      "co2_ratio": 0.5198878020165857
+    },
+    {
+      "year": 2006,
+      "movesai_vmt_bn": 1363.0756673744554,
+      "movesai_co2e_mmt": 804.6723485381244,
+      "fhwa_vmt_bn": 3014.371,
+      "vmt_ratio": 0.45219240344816725
+    },
+    {
+      "year": 2007,
+      "movesai_vmt_bn": 1370.60497507143,
+      "movesai_co2e_mmt": 806.9544508083357,
+      "fhwa_vmt_bn": 3031.124,
+      "vmt_ratio": 0.45217713794336034
+    },
+    {
+      "year": 2008,
+      "movesai_vmt_bn": 1361.8505436207513,
+      "movesai_co2e_mmt": 793.1956635910863,
+      "fhwa_vmt_bn": 2976.528,
+      "vmt_ratio": 0.4575298951062282
+    },
+    {
+      "year": 2009,
+      "movesai_vmt_bn": 1357.9763510643606,
+      "movesai_co2e_mmt": 781.4266775004238,
+      "fhwa_vmt_bn": 2956.764,
+      "vmt_ratio": 0.45927789673587766
+    },
+    {
+      "year": 2010,
+      "movesai_vmt_bn": 1314.7867625956578,
+      "movesai_co2e_mmt": 760.7475596689416,
+      "fhwa_vmt_bn": 2967.266,
+      "vmt_ratio": 0.44309703363151726
+    },
+    {
+      "year": 2011,
+      "movesai_vmt_bn": 1262.8647608928009,
+      "movesai_co2e_mmt": 718.0876282037345,
+      "fhwa_vmt_bn": 2950.402,
+      "vmt_ratio": 0.4280314211055988
+    },
+    {
+      "year": 2012,
+      "movesai_vmt_bn": 1269.6621363033319,
+      "movesai_co2e_mmt": 723.2650480518408,
+      "fhwa_vmt_bn": 2969.433,
+      "vmt_ratio": 0.427577297182099
+    },
+    {
+      "year": 2013,
+      "movesai_vmt_bn": 1266.631179019414,
+      "movesai_co2e_mmt": 716.6220155811922,
+      "fhwa_vmt_bn": 2988.28,
+      "vmt_ratio": 0.4238662973414185
+    },
+    {
+      "year": 2014,
+      "movesai_vmt_bn": 1232.1251645520329,
+      "movesai_co2e_mmt": 687.4193426878691,
+      "fhwa_vmt_bn": 3025.656,
+      "vmt_ratio": 0.4072257932005598
+    },
+    {
+      "year": 2015,
+      "movesai_vmt_bn": 1241.7978241081344,
+      "movesai_co2e_mmt": 692.7757646299633,
+      "fhwa_vmt_bn": 3095.373,
+      "vmt_ratio": 0.4011787348756141
+    },
+    {
+      "year": 2016,
+      "movesai_vmt_bn": 1241.4546959396248,
+      "movesai_co2e_mmt": 681.9967231726458,
+      "fhwa_vmt_bn": 3174.408,
+      "vmt_ratio": 0.39108227295912334
+    },
+    {
+      "year": 2017,
+      "movesai_vmt_bn": 1240.1214319970843,
+      "movesai_co2e_mmt": 671.8741968980048,
+      "fhwa_vmt_bn": 3212.347,
+      "vmt_ratio": 0.3860484038608171
+    },
+    {
+      "year": 2018,
+      "movesai_vmt_bn": 1238.2868689335676,
+      "movesai_co2e_mmt": 659.2386527621701,
+      "fhwa_vmt_bn": 3240.327,
+      "vmt_ratio": 0.3821487365113359,
+      "epa_onroad_co2_mmt": 1513.6,
+      "co2_ratio": 0.43554350737458386
+    },
+    {
+      "year": 2019,
+      "movesai_vmt_bn": 1242.7727289388376,
+      "movesai_co2e_mmt": 651.362829528593,
+      "fhwa_vmt_bn": 3261.772,
+      "vmt_ratio": 0.38101152653797926,
+      "epa_onroad_co2_mmt": 1504.8,
+      "co2_ratio": 0.4328567447691341
+    },
+    {
+      "year": 2020,
+      "movesai_vmt_bn": 1227.0039930036532,
+      "movesai_co2e_mmt": 635.7794100197459,
+      "fhwa_vmt_bn": 2903.622,
+      "vmt_ratio": 0.42257704102106036,
+      "epa_onroad_co2_mmt": 1334.2,
+      "co2_ratio": 0.4765248163841597
+    },
+    {
+      "year": 2021,
+      "movesai_vmt_bn": 1251.8279837265989,
+      "movesai_co2e_mmt": 637.1318575948877,
+      "fhwa_vmt_bn": 3132.411,
+      "vmt_ratio": 0.3996372071629805,
+      "epa_onroad_co2_mmt": 1456.9,
+      "co2_ratio": 0.4373202399580532
+    },
+    {
+      "year": 2022,
+      "movesai_vmt_bn": 1247.5702124469412,
+      "movesai_co2e_mmt": 624.2550927805532,
+      "fhwa_vmt_bn": 3196.191,
+      "vmt_ratio": 0.3903303064325446,
+      "epa_onroad_co2_mmt": 1438.6,
+      "co2_ratio": 0.4339323597807266
+    },
+    {
+      "year": 2023,
+      "movesai_vmt_bn": 1251.2526778929712,
+      "movesai_co2e_mmt": 614.3068494651172,
+      "fhwa_vmt_bn": 3246.817,
+      "vmt_ratio": 0.3853782575035708
+    },
+    {
+      "year": 2024,
+      "movesai_vmt_bn": 1251.0885630334926,
+      "movesai_co2e_mmt": 603.4830041699877,
+      "fhwa_vmt_bn": 3294.031,
+      "vmt_ratio": 0.37980473257036523
+    },
+    {
+      "year": 2025,
+      "movesai_vmt_bn": 1260.076967446802,
+      "movesai_co2e_mmt": 593.7289352843201
+    }
+  ],
+  "sawtooth": [
+    {
+      "year": 2005,
+      "ratio": 0.45319366446360176,
+      "neighbour_mean": 0.4531937610012535,
+      "diff_pts": -9.653765176143025e-06
+    },
+    {
+      "year": 2010,
+      "ratio": 0.44309703363151726,
+      "neighbour_mean": 0.4436546589207382,
+      "diff_pts": -0.0557625289220931
+    },
+    {
+      "year": 2015,
+      "ratio": 0.4011787348756141,
+      "neighbour_mean": 0.39915403307984154,
+      "diff_pts": 0.20247017957725766
+    },
+    {
+      "year": 2020,
+      "ratio": 0.42257704102106036,
+      "neighbour_mean": 0.3903243668504799,
+      "diff_pts": 3.2252674170580473
+    }
+  ],
+  "vmt_ratio_range": [
+    0.37980473257036523,
+    0.4903210514397012
+  ],
+  "trend": {
+    "movesai_vmt_2000_2023": -0.07099579796464561,
+    "fhwa_vmt_2000_2023": 0.18198239850014097,
+    "movesai_co2e_2005_2022": -0.22211088156917524,
+    "epa_onroad_co2_2005_2022": -0.06802280383519044,
+    "movesai_co2e_2000_2022": -0.24115407714196557,
+    "movesai_co2e_2018_2022": -0.05306660923936701,
+    "epa_onroad_co2_2018_2022": -0.04955073995771675,
+    "movesai_vmt_2019_2020": -0.012688350466660725,
+    "fhwa_vmt_2019_2020": -0.10980227925189134
+  },
+  "texas_counties": [
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2019,
+      "movesai_vmt_bn": 2.562709434495271,
+      "txdot_annual_vmt_bn": 17.081496882175,
+      "ratio": 0.15002838756886275
+    },
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2020,
+      "movesai_vmt_bn": 2.5546964774042,
+      "txdot_annual_vmt_bn": 15.148897704354999,
+      "ratio": 0.16863910016830974
+    },
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2021,
+      "movesai_vmt_bn": 2.569478839460773,
+      "txdot_annual_vmt_bn": 16.991114833925,
+      "ratio": 0.15122485278779174
+    },
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2023,
+      "movesai_vmt_bn": 2.5505345867020486,
+      "txdot_annual_vmt_bn": 17.472962056895,
+      "ratio": 0.14597036143025235
+    },
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2024,
+      "movesai_vmt_bn": 2.548190182942002,
+      "txdot_annual_vmt_bn": 17.597616761264998,
+      "ratio": 0.1448031411020924
+    },
+    {
+      "geoid": "48029",
+      "name": "Bexar",
+      "year": 2025,
+      "movesai_vmt_bn": 2.5543273880716,
+      "txdot_annual_vmt_bn": 17.938415688845,
+      "ratio": 0.14239425779724837
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2019,
+      "movesai_vmt_bn": 2.403036213546486,
+      "txdot_annual_vmt_bn": 42.960934700399996,
+      "ratio": 0.055935380137902634
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2020,
+      "movesai_vmt_bn": 2.4379873364434,
+      "txdot_annual_vmt_bn": 38.78628617364,
+      "ratio": 0.06285694189768312
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2021,
+      "movesai_vmt_bn": 2.409588139939343,
+      "txdot_annual_vmt_bn": 39.66607870979,
+      "ratio": 0.060746819910500294
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2023,
+      "movesai_vmt_bn": 2.387900304792276,
+      "txdot_annual_vmt_bn": 43.38853529268,
+      "ratio": 0.05503528267742963
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2024,
+      "movesai_vmt_bn": 2.360184199766841,
+      "txdot_annual_vmt_bn": 43.636950053935,
+      "ratio": 0.05408682771939074
+    },
+    {
+      "geoid": "48201",
+      "name": "Harris",
+      "year": 2025,
+      "movesai_vmt_bn": 2.3661402334959,
+      "txdot_annual_vmt_bn": 43.753280104755,
+      "ratio": 0.054079150816369395
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2019,
+      "movesai_vmt_bn": 2.330598350737687,
+      "txdot_annual_vmt_bn": 17.773111887490003,
+      "ratio": 0.1311305732778361
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2020,
+      "movesai_vmt_bn": 2.2536132650994,
+      "txdot_annual_vmt_bn": 15.99987412816,
+      "ratio": 0.14085193714949354
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2021,
+      "movesai_vmt_bn": 2.3375590141269513,
+      "txdot_annual_vmt_bn": 18.442856272384997,
+      "ratio": 0.12674604083029392
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2023,
+      "movesai_vmt_bn": 2.3121675229515137,
+      "txdot_annual_vmt_bn": 19.474502269005,
+      "ratio": 0.11872793928250922
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2024,
+      "movesai_vmt_bn": 2.310013679173235,
+      "txdot_annual_vmt_bn": 19.90815380902,
+      "ratio": 0.11603354591959263
+    },
+    {
+      "geoid": "48439",
+      "name": "Tarrant",
+      "year": 2025,
+      "movesai_vmt_bn": 2.3161741898753,
+      "txdot_annual_vmt_bn": 19.804977395695,
+      "ratio": 0.11694909535108916
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2019,
+      "movesai_vmt_bn": 2.326396380767402,
+      "txdot_annual_vmt_bn": 24.849661342480005,
+      "ratio": 0.09361883643824448
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2020,
+      "movesai_vmt_bn": 2.2912520275973,
+      "txdot_annual_vmt_bn": 22.97904340377,
+      "ratio": 0.09971050523458219
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2021,
+      "movesai_vmt_bn": 2.333384936578123,
+      "txdot_annual_vmt_bn": 24.587901533350003,
+      "ratio": 0.09489971860401414
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2023,
+      "movesai_vmt_bn": 2.288412226376472,
+      "txdot_annual_vmt_bn": 26.062242778279998,
+      "ratio": 0.087805652255055
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2024,
+      "movesai_vmt_bn": 2.286755311563256,
+      "txdot_annual_vmt_bn": 26.661176144825,
+      "ratio": 0.0857709839634033
+    },
+    {
+      "geoid": "48113",
+      "name": "Dallas",
+      "year": 2025,
+      "movesai_vmt_bn": 2.292892530408,
+      "txdot_annual_vmt_bn": 26.22957667861,
+      "ratio": 0.08741629948903577
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2019,
+      "movesai_vmt_bn": 2.153446041220984,
+      "txdot_annual_vmt_bn": 6.462961148644999,
+      "ratio": 0.33319804833926125
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2020,
+      "movesai_vmt_bn": 2.1216357050822,
+      "txdot_annual_vmt_bn": 5.903106656384999,
+      "ratio": 0.35941002400615063
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2021,
+      "movesai_vmt_bn": 2.281751412184116,
+      "txdot_annual_vmt_bn": 6.617571777504999,
+      "ratio": 0.3448019135871613
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2023,
+      "movesai_vmt_bn": 2.360674522781121,
+      "txdot_annual_vmt_bn": 7.803569392415,
+      "ratio": 0.3025121459258984
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2024,
+      "movesai_vmt_bn": 2.358509441017992,
+      "txdot_annual_vmt_bn": 7.61232209624,
+      "ratio": 0.3098278568878404
+    },
+    {
+      "geoid": "48121",
+      "name": "Denton",
+      "year": 2025,
+      "movesai_vmt_bn": 2.3653762722740996,
+      "txdot_annual_vmt_bn": 7.809888769910001,
+      "ratio": 0.302869393145193
+    }
+  ],
+  "states_2023": [
+    {
+      "state": "Texas",
+      "year": 2023,
+      "movesai_vmt_bn": 93.679396702911,
+      "fhwa_vm2_vmt_bn": 300.338,
+      "ratio": 0.31191323343336846
+    },
+    {
+      "state": "New York",
+      "year": 2023,
+      "movesai_vmt_bn": 45.097446166022756,
+      "fhwa_vm2_vmt_bn": 120.067,
+      "ratio": 0.37560234007698
+    }
+  ],
+  "texas_state_by_year": [
+    {
+      "year": 2019,
+      "ratio_vs_txdot": 0.3172028282761914
+    },
+    {
+      "year": 2020,
+      "ratio_vs_txdot": 0.35125905542152847
+    },
+    {
+      "year": 2021,
+      "ratio_vs_txdot": 0.3250096147156716
+    },
+    {
+      "year": 2023,
+      "ratio_vs_txdot": 0.3109643318142162
+    },
+    {
+      "year": 2024,
+      "ratio_vs_txdot": 0.3054303311471574
+    },
+    {
+      "year": 2025,
+      "ratio_vs_txdot": 0.3057332435127574
+    }
+  ],
+  "tompkins_movesai_vmt": [
+    {
+      "year": 2000,
+      "movesai_vmt_mn": 348.5377613342
+    },
+    {
+      "year": 2001,
+      "movesai_vmt_mn": 342.816685825034
+    },
+    {
+      "year": 2002,
+      "movesai_vmt_mn": 342.895898851894
+    },
+    {
+      "year": 2003,
+      "movesai_vmt_mn": 340.43400146656296
+    },
+    {
+      "year": 2004,
+      "movesai_vmt_mn": 340.664123305999
+    },
+    {
+      "year": 2005,
+      "movesai_vmt_mn": 340.6735715999
+    },
+    {
+      "year": 2006,
+      "movesai_vmt_mn": 340.673759544995
+    },
+    {
+      "year": 2007,
+      "movesai_vmt_mn": 340.672874464229
+    },
+    {
+      "year": 2008,
+      "movesai_vmt_mn": 336.522962832742
+    },
+    {
+      "year": 2009,
+      "movesai_vmt_mn": 333.108982871936
+    },
+    {
+      "year": 2010,
+      "movesai_vmt_mn": 308.5521597841
+    },
+    {
+      "year": 2011,
+      "movesai_vmt_mn": 305.518555721515
+    },
+    {
+      "year": 2012,
+      "movesai_vmt_mn": 298.182917646258
+    },
+    {
+      "year": 2013,
+      "movesai_vmt_mn": 255.41813094664698
+    },
+    {
+      "year": 2014,
+      "movesai_vmt_mn": 259.231002912263
+    },
+    {
+      "year": 2015,
+      "movesai_vmt_mn": 247.2802353163
+    },
+    {
+      "year": 2016,
+      "movesai_vmt_mn": 286.579534477957
+    },
+    {
+      "year": 2017,
+      "movesai_vmt_mn": 285.924322816805
+    },
+    {
+      "year": 2018,
+      "movesai_vmt_mn": 284.473522647058
+    },
+    {
+      "year": 2019,
+      "movesai_vmt_mn": 86.91460307249599
+    },
+    {
+      "year": 2020,
+      "movesai_vmt_mn": 86.89199247740001
+    },
+    {
+      "year": 2021,
+      "movesai_vmt_mn": 344.624616759216
+    },
+    {
+      "year": 2022,
+      "movesai_vmt_mn": 360.099451189444
+    },
+    {
+      "year": 2023,
+      "movesai_vmt_mn": 365.24461375833204
+    },
+    {
+      "year": 2024,
+      "movesai_vmt_mn": 434.21265310350697
+    },
+    {
+      "year": 2025,
+      "movesai_vmt_mn": 441.9703681525
+    }
+  ],
+  "finding": "Nationally, MOVESAI VMT is 38%-49% of FHWA in every year 2000-2024 (0.49 in 2000 falling to 0.39 in 2023), and years ending in 0 or 5 sit within 0.2 points of their neighbours (2020 is +3.2 only because MOVESAI shows no COVID drop: -1% vs FHWA -11%), so there is no VMT sawtooth. The shortfall is not uniform across places: Texas as a whole is at 31% of FHWA and New York at 38%, but the five large Texas case-study counties are far lower, at 6%-30% of TxDOT's 2023 county VMT (Harris 6%), so a large urban county's MOVESAI total can understate its official VMT by an order of magnitude. MOVESAI's trend runs the wrong way on activity: its VMT falls 7% from 2000 to 2023 while FHWA's rises 18%, and its CO2e falls 22% from 2005 to 2022 against EPA's 7%, so the ratio to EPA drifts from 0.52 to 0.43. No official Tompkins County VMT total was found, so a planner in a county like Tompkins cannot yet be told how low their number is.",
+  "proposed_sentences": {
+    "abstract": "County totals are best used to compare places and scenarios, not as inventories: summed nationally they carry about 39% of FHWA's 2023 vehicle-miles, and in large Texas counties as little as 6% of the state DOT's county figure.",
+    "results": "Against official counts, MOVESAI's activity is low in every year (VMT 0.38-0.49 of FHWA, 2000-2024, with no step at the five-year default-settings years) and unevenly low across places (0.31 of FHWA in Texas, 0.38 in New York, 0.06-0.30 of TxDOT county VMT in Bexar, Dallas, Denton, Harris and Tarrant in 2023).",
+    "limitations": "Because the activity shortfall varies by county and grows over time (MOVESAI VMT falls 7% from 2000 to 2023 while FHWA's rises 18%), neither a county's absolute total nor the long-run trend should be read as an inventory value without checking it against that county's official VMT."
+  }
+}

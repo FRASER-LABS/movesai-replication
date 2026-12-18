@@ -1,0 +1,29 @@
+{
+  "measured_at": "2026-09-25",
+  "source": "verify/v25_verify",
+  "image_tag": ":v25",
+  "country_server_s": 13.5585,
+  "country_ms_by_pollutant": {
+    "98": 13558.5,
+    "3": 19865.5,
+    "110": 11795
+  },
+  "compute_final": true,
+  "compute_draft": false,
+  "draft_reason": "Older verify dir; still treat country compute as not-final until a post-lever re-measure lands.",
+  "n_probes": {
+    "co2e": null,
+    "nox": null,
+    "pm25": null
+  },
+  "instance": {
+    "vcpu": 4,
+    "gb": 8
+  },
+  "price_monthly": null,
+  "price_monthly_idle_floor": null,
+  "price_monthly_realistic": null,
+  "price_monthly_always_active_max": null,
+  "base_url": "https://hueptymcna.us-east-1.awsapprunner.com",
+  "note": "Country-tier genuine no-snapshot compute from the named verify dir. DRAFT. Cost fields left null -- P7 is Tim's AWS bill read, not this file."
+}

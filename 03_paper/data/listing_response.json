@@ -1,0 +1,17 @@
+{
+  "by": "overall",
+  "input_rows": 1,
+  "output_rows": 1,
+  "compact": false,
+  "constants": {},
+  "data": [
+    {
+      "geoid": "36109",
+      "year": 2026,
+      "pollutant": "110",
+      "vehicles": 84576.5033,
+      "vmt": 869650136.00590003,
+      "emissions": 9.5985
+    }
+  ]
+}

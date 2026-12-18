@@ -1,0 +1,755 @@
+{
+  "generated": "2026-12-15T21:19:52Z",
+  "snapshot_fingerprint": "71f85c39bcde9faa",
+  "stage_b_ready": true,
+  "scope": {
+    "pollutants": ["2", "3", "31", "33", "98", "100", "106", "107", "110", "116", "117"],
+    "served": ["2", "3", "31", "33", "98", "100", "106", "107", "110", "116", "117"],
+    "validated_not_served": []
+  },
+  "split": {
+    "seed": 42,
+    "fingerprint": "0b570c8c5e33eec1",
+    "n_val": 5964816,
+    "ratio": 0.8
+  },
+  "method": {
+    "objective": "tweedie",
+    "variance_power": 1.1,
+    "n_features": 6,
+    "part_b_trees": 500,
+    "weighting": "sample_weight = vmt on Part A fit and early-stopping holdout",
+    "regularizer": "cat_smooth = cat_l2 = 1.0",
+    "target_scale": "native rate",
+    "per_pollutant_knob": "Part A tree budget",
+    "recipe": "RT-W",
+    "strategy": "rate_v2",
+    "version": "rate_v2.0",
+    "variant": null,
+    "training_weight": null
+  },
+  "pollutants": {
+    "2": {
+      "code": "2",
+      "name": "CO",
+      "label": "CO",
+      "trees": 100,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 12.9148044124,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.37310718298,
+        "rmse": 17.0907284592,
+        "r2": 0.99700836433,
+        "n_negative_preds": 0,
+        "sum_ratio": 1.0009416544,
+        "mae_pct_of_mean": 2.8889882577,
+        "val_mean": 12.9148044124,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 132.3343963523,
+        "calib_error_pct": 0.094165441037,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.29162486304,
+        "mae_pct_of_mean": 2.3460206398,
+        "rmse": 7.4381136635,
+        "r2": 0.99933010881,
+        "totals_ratio": 0.99995793475,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.3792719498,
+        "mae_pct_of_mean": 2.9372761617,
+        "r2": 0.99700836386,
+        "totals_ratio": 1.0011304079
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.76695514857,
+        "totals_ratio": 1.0038717922,
+        "r2": 0.99264438223,
+        "served_v1_mae": 2.5846872448,
+        "served_v1_totals_ratio": 0.98905352226,
+        "lookup_mae": 11.5212038694,
+        "passed": true
+      },
+      "speed_ratio": 0.229,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "3": {
+      "code": "3",
+      "name": "NOx",
+      "label": "NO$_x$",
+      "trees": 100,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 2.5445446431,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.076219567605,
+        "rmse": 1.1134374182,
+        "r2": 0.99935108808,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99965309086,
+        "mae_pct_of_mean": 2.9954109004,
+        "val_mean": 2.5445446431,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 43.7578260318,
+        "calib_error_pct": -0.034690914478,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.06275960908,
+        "mae_pct_of_mean": 2.1255555246,
+        "rmse": 1.0340883032,
+        "r2": 0.99955299833,
+        "totals_ratio": 0.99971439451,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.08248875384,
+        "mae_pct_of_mean": 3.2452147795,
+        "r2": 0.99935090808,
+        "totals_ratio": 1.000709656
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.1423667134,
+        "totals_ratio": 1.0004883204,
+        "r2": 0.99354673612,
+        "served_v1_mae": 0.25589546214,
+        "served_v1_totals_ratio": 0.98670454687,
+        "lookup_mae": 0.76215133858,
+        "passed": true
+      },
+      "speed_ratio": 0.499,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "31": {
+      "code": "31",
+      "name": "SO2",
+      "label": "SO$_2$",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 0.0064498483005,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 8.7356504809e-05,
+        "rmse": 0.0015360689287,
+        "r2": 0.99983849336,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99880877955,
+        "mae_pct_of_mean": 1.3543962701,
+        "val_mean": 0.0064498483005,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 23.8155822769,
+        "calib_error_pct": -0.1191220447,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 6.9048348228e-05,
+        "mae_pct_of_mean": 0.88384101246,
+        "rmse": 0.0013632138488,
+        "r2": 0.99990012224,
+        "totals_ratio": 0.99888276665,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.0016302577589,
+        "mae_pct_of_mean": 29.776367881,
+        "r2": 0.99732728793,
+        "totals_ratio": 1.1766499941
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.00017621592189,
+        "totals_ratio": 0.99804582083,
+        "r2": 0.99626217065,
+        "served_v1_mae": 0.00081656680886,
+        "served_v1_totals_ratio": 0.72286542332,
+        "lookup_mae": 0.00061910723281,
+        "passed": true
+      },
+      "speed_ratio": 0.052,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "33": {
+      "code": "33",
+      "name": "NO2",
+      "label": "NO$_2$",
+      "trees": 100,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 0.19214413949,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.0062037926157,
+        "rmse": 0.081839579246,
+        "r2": 0.99917708821,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99954579425,
+        "mae_pct_of_mean": 3.228718103,
+        "val_mean": 0.19214413949,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 42.592805308,
+        "calib_error_pct": -0.045420575285,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.0050024793168,
+        "mae_pct_of_mean": 2.204175741,
+        "rmse": 0.061979373122,
+        "r2": 0.99963036712,
+        "totals_ratio": 0.99958701466,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.011581631449,
+        "mae_pct_of_mean": 6.1095175535,
+        "r2": 0.99915132462,
+        "totals_ratio": 1.0131342916
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.012092399106,
+        "totals_ratio": 0.99993294923,
+        "r2": 0.96796276867,
+        "served_v1_mae": 0.020822537243,
+        "served_v1_totals_ratio": 0.96056911467,
+        "lookup_mae": 0.034537211,
+        "passed": true
+      },
+      "speed_ratio": 0.891,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "98": {
+      "code": "98",
+      "name": "CO2e",
+      "label": "CO$_2$e",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 1076.1172394762,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 15.4417531469,
+        "rmse": 281.7206842285,
+        "r2": 0.99973326357,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99886308827,
+        "mae_pct_of_mean": 1.4349508195,
+        "val_mean": 1076.1172394762,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 26.1793672561,
+        "calib_error_pct": -0.11369117255,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 10.0006076876,
+        "mae_pct_of_mean": 0.76810751185,
+        "rmse": 175.6431117609,
+        "r2": 0.9999183069,
+        "totals_ratio": 0.99881274475,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 15.4438895804,
+        "mae_pct_of_mean": 1.4351501492,
+        "r2": 0.99973326356,
+        "totals_ratio": 0.99886364366
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 39.9295017429,
+        "totals_ratio": 1.000000892,
+        "r2": 0.9907559718,
+        "served_v1_mae": 46.503167415,
+        "served_v1_totals_ratio": 1.0027092911,
+        "lookup_mae": 111.8756264829,
+        "passed": true
+      },
+      "speed_ratio": 0.533,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "100": {
+      "code": "100",
+      "name": "PM10 exhaust",
+      "label": "PM$_{10}$",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 0.072352776828,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.0036449888235,
+        "rmse": 0.059725651599,
+        "r2": 0.99711670578,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99724778569,
+        "mae_pct_of_mean": 5.0378008742,
+        "val_mean": 0.072352776828,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 82.5478360581,
+        "calib_error_pct": -0.2752214307,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.0023646372573,
+        "mae_pct_of_mean": 2.9372380244,
+        "rmse": 0.031590568067,
+        "r2": 0.99931630763,
+        "totals_ratio": 0.99715320393,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.007437527925,
+        "mae_pct_of_mean": 10.588522754,
+        "r2": 0.99700071052,
+        "totals_ratio": 1.0272237432
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.0093476766169,
+        "totals_ratio": 0.99968919961,
+        "r2": 0.97474300594,
+        "served_v1_mae": 0.012269735514,
+        "served_v1_totals_ratio": 0.953781296,
+        "lookup_mae": 0.034541374214,
+        "passed": true
+      },
+      "speed_ratio": 0.092,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "106": {
+      "code": "106",
+      "name": "PM10 brakewear",
+      "label": "PM$_{10}$ BW",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "constant_zero",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {
+        "violating_cells": 0,
+        "n_cells": 12,
+        "all_pass": true
+      },
+      "val_mean_y": 0.049105217493,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.00061215262482,
+        "rmse": 0.016301377716,
+        "r2": 0.99978536333,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99905118281,
+        "mae_pct_of_mean": 1.2466142216,
+        "val_mean": 0.049105217493,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 33.1968343648,
+        "calib_error_pct": -0.094881719232,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.00079145689941,
+        "mae_pct_of_mean": 1.2435571582,
+        "rmse": 0.018558376883,
+        "r2": 0.99978524739,
+        "totals_ratio": 0.99908210998,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.0042256495968,
+        "mae_pct_of_mean": 8.9585887336,
+        "r2": 0.99969896418,
+        "totals_ratio": 1.0400674279
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": true,
+        "mae": 0,
+        "totals_ratio": null,
+        "r2": null,
+        "served_v1_mae": null,
+        "served_v1_totals_ratio": null,
+        "lookup_mae": 0,
+        "passed": {}
+      },
+      "speed_ratio": 0.076,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "n/a", "PASS", "PASS"]
+    },
+    "107": {
+      "code": "107",
+      "name": "PM10 tirewear",
+      "label": "PM$_{10}$ TW",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "constant_zero",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {
+        "violating_cells": 0,
+        "n_cells": 12,
+        "all_pass": true
+      },
+      "val_mean_y": 0.025679047565,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 4.4862690039e-05,
+        "rmse": 0.00061206167654,
+        "r2": 0.99999807356,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.999925478,
+        "mae_pct_of_mean": 0.17470542833,
+        "val_mean": 0.025679047565,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 2.3835061444,
+        "calib_error_pct": -0.0074522002895,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 5.7616088266e-05,
+        "mae_pct_of_mean": 0.17311092294,
+        "rmse": 0.00069618632354,
+        "r2": 0.99999807511,
+        "totals_ratio": 0.99994144977,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.003208793414,
+        "mae_pct_of_mean": 13.3570017966,
+        "r2": 0.99958253083,
+        "totals_ratio": 1.0688426443
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": true,
+        "mae": 0,
+        "totals_ratio": null,
+        "r2": null,
+        "served_v1_mae": null,
+        "served_v1_totals_ratio": null,
+        "lookup_mae": 0,
+        "passed": {}
+      },
+      "speed_ratio": 0.058,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "n/a", "PASS", "PASS"]
+    },
+    "110": {
+      "code": "110",
+      "name": "PM2.5 exhaust",
+      "label": "PM$_{2.5}$",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "booster",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {},
+      "val_mean_y": 0.065903293963,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.0032587733822,
+        "rmse": 0.058249630692,
+        "r2": 0.99670781012,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99733166097,
+        "mae_pct_of_mean": 4.9447807329,
+        "val_mean": 0.065903293963,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 88.3865239341,
+        "calib_error_pct": -0.2668339029,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.0021085730273,
+        "mae_pct_of_mean": 2.8693586675,
+        "rmse": 0.027327025522,
+        "r2": 0.99938892725,
+        "totals_ratio": 0.9970914184,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.0069748736733,
+        "mae_pct_of_mean": 10.9266717472,
+        "r2": 0.996572957,
+        "totals_ratio": 1.029670519
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": false,
+        "mae": 0.0083771305541,
+        "totals_ratio": 1.0007152123,
+        "r2": 0.96782463746,
+        "served_v1_mae": 0.009384813031,
+        "served_v1_totals_ratio": 0.94145065445,
+        "lookup_mae": 0.031272536764,
+        "passed": true
+      },
+      "speed_ratio": 0.94,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "PASS", "PASS", "PASS"]
+    },
+    "116": {
+      "code": "116",
+      "name": "PM2.5 brakewear",
+      "label": "PM$_{2.5}$ BW",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "constant_zero",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {
+        "violating_cells": 0,
+        "n_cells": 12,
+        "all_pass": true
+      },
+      "val_mean_y": 0.01103635421,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 0.00012397282572,
+        "rmse": 0.0015229765724,
+        "r2": 0.99993471309,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99919544015,
+        "mae_pct_of_mean": 1.1233132188,
+        "val_mean": 0.01103635421,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 13.7996347656,
+        "calib_error_pct": -0.080455985435,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 0.00016037757996,
+        "mae_pct_of_mean": 1.1211920742,
+        "rmse": 0.0017337777675,
+        "r2": 0.99993465381,
+        "totals_ratio": 0.99921687531,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.0022000367313,
+        "mae_pct_of_mean": 22.4176759214,
+        "r2": 0.99844686269,
+        "totals_ratio": 1.1236646772
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": true,
+        "mae": 0,
+        "totals_ratio": null,
+        "r2": null,
+        "served_v1_mae": null,
+        "served_v1_totals_ratio": null,
+        "lookup_mae": 0,
+        "passed": {}
+      },
+      "speed_ratio": 0.077,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "n/a", "PASS", "PASS"]
+    },
+    "117": {
+      "code": "117",
+      "name": "PM2.5 tirewear",
+      "label": "PM$_{2.5}$ TW",
+      "trees": 50,
+      "strategy": "rate_v2",
+      "served": true,
+      "source": "/model/summary + GET /snapshots artifacts.validation",
+      "ft9_hardcoded": true,
+      "partB_strategy": "constant_zero",
+      "gates_passed": 4,
+      "gates_total": 4,
+      "electric_direction": {
+        "violating_cells": 0,
+        "n_cells": 12,
+        "all_pass": true
+      },
+      "val_mean_y": 0.0038509502818,
+      "split": {
+        "seed": 42,
+        "fingerprint": "0b570c8c5e33eec1",
+        "n_val": 5983617
+      },
+      "rate": {
+        "mae": 7.4167315224e-06,
+        "rmse": 0.00020864726981,
+        "r2": 0.99999005037,
+        "n_negative_preds": 0,
+        "sum_ratio": 0.99990061846,
+        "mae_pct_of_mean": 0.19259483971,
+        "val_mean": 0.0038509502818,
+        "mae_pct_source": "served or published artifact",
+        "rmse_pct_of_mean": 5.418072282,
+        "calib_error_pct": -0.0099381539374,
+        "b2_cells": 0
+      },
+      "champion": {},
+      "partA": {
+        "mae": 9.5332775419e-06,
+        "mae_pct_of_mean": 0.19100025231,
+        "rmse": 0.00023749816682,
+        "r2": 0.99999004386,
+        "totals_ratio": 0.99991659352,
+        "n": 4602033
+      },
+      "two_part_1dp_targets": {
+        "mae": 0.001282604332,
+        "mae_pct_of_mean": 41.9343282252,
+        "r2": 0.99333132379,
+        "totals_ratio": 1.2589304451
+      },
+      "offnet": {
+        "n": 1149516,
+        "n_vehicles0": 42589,
+        "constant_zero": true,
+        "mae": 0,
+        "totals_ratio": null,
+        "r2": null,
+        "served_v1_mae": null,
+        "served_v1_totals_ratio": null,
+        "lookup_mae": 0,
+        "passed": {}
+      },
+      "speed_ratio": 0.059,
+      "gate_verdicts": ["PASS", "REPORTED (no threshold; plan D7)", "n/a", "PASS", "PASS"]
+    }
+  },
+  "co_robustness": {
+    "scoped_out_of_main_scenarios": true,
+    "honest_miss": true,
+    "reason": "R2 plateaus below 0.99; calibration/direction/non-negativity pass",
+    "trees": 100,
+    "rate": {
+      "mae": 0.37310718298,
+      "rmse": 17.0907284592,
+      "r2": 0.99700836433,
+      "n_negative_preds": 0,
+      "sum_ratio": 1.0009416544,
+      "mae_pct_of_mean": 2.8889882577,
+      "val_mean": 12.9148044124,
+      "mae_pct_source": "served or published artifact",
+      "rmse_pct_of_mean": 132.3343963523,
+      "calib_error_pct": 0.094165441037,
+      "b2_cells": 0
+    },
+    "gates_passed": 4,
+    "served": true,
+    "source": "/model/summary + GET /snapshots artifacts.validation"
+  },
+  "source_rate_v2": "results/data/rate_v2_validation.json (promoted rate_v2 report.json + manifest)",
+  "note": "Legacy-champion comparison columns are absent: neither /model/summary nor artifacts.validation carries L0 metrics. The paper reports RT-W only for the 11-pollutant table."
+}

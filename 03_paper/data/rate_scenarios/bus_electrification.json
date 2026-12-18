@@ -1,0 +1,24 @@
+{
+  "pollutant": "98",
+  "pollutant_label": "CO2e",
+  "year": 2026,
+  "divert_fraction": 0.1,
+  "n_top_counties": 50,
+  "target": "diesel transit+intercity buses (sourcetype 41,42; fueltype 2) -> electric (fueltype 9)",
+  "country_baseline": 417546504.47280002,
+  "country_scenario": 417269898.097,
+  "country_diff": -276606.3758000135,
+  "pct_change": -0.00066245645177,
+  "n_counties_down": 50,
+  "n_counties_up": 0,
+  "direction": "reduction",
+  "server": {
+    "api_base": "MOVESAI_API_BASE",
+    "arch": "rate",
+    "via": "12_scenarios_api.R"
+  },
+  "provenance": {
+    "method": "API+snapshots",
+    "fingerprint": "71f85c39bcde9faa"
+  }
+}

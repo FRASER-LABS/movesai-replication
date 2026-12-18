@@ -1,0 +1,1175 @@
+{
+ "generated_utc": "2026-10-03T04:10:47Z",
+ "card": "2026-10-02-201, criteria P53, P51",
+ "plan": "docs/PLAN_INTERVALS_R2_2026-10-02.md 2, 3b, 5, A1-A5",
+ "method": {
+  "ladder": [
+   "fueltype_x_sourcetype_x_roadtype",
+   "fueltype_x_sourcetype",
+   "sourcetype",
+   "fueltype",
+   "heldout_cell"
+  ],
+  "floor": 10000,
+  "row": "h = q95_abs_rate x vmt (vmt > 0; finest rung with n_rate >= 10,000) else q95_abs_zero (finest rung with n_zero >= 10,000); interval yhat +/- h",
+  "total": "sum yhat +/- sqrt(sum h^2)",
+  "twofold": "held-out rows split by numpy default_rng(7).permutation, first n//2 = half A; bands recomputed from one half (k = ceil((n+1)*0.95), same floor), evaluated on the other",
+  "change": "unchanged -> 0; travel both sides -> q95_abs_rate x |dvmt|; else sqrt(h_b^2 + h_s^2), a side with vmt == 0 and vehicles == 0 counts as absent",
+  "totals_eligibility": "county-years with >= 50 held-out rows (in the evaluated half for the 2-fold) and positive MOVES total"
+ },
+ "inputs": {
+  "bands": {
+   "98": {
+    "path": "verify/perf_regen_2026-10-02/98/performance.csv",
+    "sha256_16": "f6bcd02557e64203",
+    "band_method": "split_conformal_abs_q95",
+    "report_self_check": "PASS"
+   },
+   "3": {
+    "path": "verify/perf_regen_2026-10-02/3/performance.csv",
+    "sha256_16": "1d5c2b13b7b192a3",
+    "band_method": "split_conformal_abs_q95",
+    "report_self_check": "PASS"
+   },
+   "110": {
+    "path": "verify/perf_regen_2026-10-02/110/performance.csv",
+    "sha256_16": "5fabf54f7452416d",
+    "band_method": "split_conformal_abs_q95",
+    "report_self_check": "PASS"
+   }
+  },
+  "heldout_predictions": "results/data/interval_design_cache/heldout_pred_<code>.parquet (card 200; untracked)",
+  "rmse_reference": "results/data/interval_design.json (card 170)"
+ },
+ "a_rows": {
+  "98": {
+   "coverage": 0.960867816238907,
+   "coverage_vmt_positive": 0.9595087625874367,
+   "coverage_vmt_zero": 0.9653736225932569,
+   "share_vmt_zero": 0.23172823394278078,
+   "coverage_rounding_aware": 0.9845511502490885,
+   "unresolved_rows": 0,
+   "rung_share": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9618643706640984,
+    "fueltype_x_sourcetype": 0.037206592601097294,
+    "sourcetype": 0.0009290367348043834,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_positive": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9930524919926805,
+    "fueltype_x_sourcetype": 0.006947508007319486,
+    "sourcetype": 0.0,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_zero": {
+    "fueltype_x_sourcetype_x_roadtype": 0.8584632760049417,
+    "fueltype_x_sourcetype": 0.13752755895290042,
+    "sourcetype": 0.0040091650421578955,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "coverage_by_rung": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9594570551486353,
+    "fueltype_x_sourcetype": 0.9963616763239456,
+    "sourcetype": 1.0,
+    "fueltype": null,
+    "heldout_cell": null
+   },
+   "by_decile": [
+    {
+     "decile": 1,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9499767699152019,
+     "median_h_over_pred": 1.5597293378044026
+    },
+    {
+     "decile": 2,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9503678375297897,
+     "median_h_over_pred": 1.5403235353803666
+    },
+    {
+     "decile": 3,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.9492864675338132,
+     "median_h_over_pred": 1.5485098287281247
+    },
+    {
+     "decile": 4,
+     "n": 598362,
+     "moves_median": 0.2,
+     "coverage": 0.9360387190363024,
+     "median_h_over_pred": 1.019043844849016
+    },
+    {
+     "decile": 5,
+     "n": 598362,
+     "moves_median": 2.1,
+     "coverage": 0.9766445730176716,
+     "median_h_over_pred": 0.9163596062432239
+    },
+    {
+     "decile": 6,
+     "n": 598361,
+     "moves_median": 8.4,
+     "coverage": 0.9821763116245878,
+     "median_h_over_pred": 0.6560692565294336
+    },
+    {
+     "decile": 7,
+     "n": 598362,
+     "moves_median": 26.3,
+     "coverage": 0.9779230632961318,
+     "median_h_over_pred": 0.48351783461629144
+    },
+    {
+     "decile": 8,
+     "n": 598361,
+     "moves_median": 78.9,
+     "coverage": 0.971450345192952,
+     "median_h_over_pred": 0.22984816423463836
+    },
+    {
+     "decile": 9,
+     "n": 598362,
+     "moves_median": 269.3,
+     "coverage": 0.961222470678285,
+     "median_h_over_pred": 0.11598774840563801
+    },
+    {
+     "decile": 10,
+     "n": 598362,
+     "moves_median": 2004.0,
+     "coverage": 0.953591638506456,
+     "median_h_over_pred": 0.05046571329143114
+    }
+   ],
+   "largest_decile_coverage": 0.953591638506456
+  },
+  "3": {
+   "coverage": 0.9613148702532265,
+   "coverage_vmt_positive": 0.9601689694508037,
+   "coverage_vmt_zero": 0.9651139896709369,
+   "share_vmt_zero": 0.23172823394278078,
+   "coverage_rounding_aware": 0.9939927639085189,
+   "unresolved_rows": 0,
+   "rung_share": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9618643706640984,
+    "fueltype_x_sourcetype": 0.037206592601097294,
+    "sourcetype": 0.0009290367348043834,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_positive": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9930524919926805,
+    "fueltype_x_sourcetype": 0.006947508007319486,
+    "sourcetype": 0.0,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_zero": {
+    "fueltype_x_sourcetype_x_roadtype": 0.8584632760049417,
+    "fueltype_x_sourcetype": 0.13752755895290042,
+    "sourcetype": 0.0040091650421578955,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "coverage_by_rung": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9599053276315853,
+    "fueltype_x_sourcetype": 0.9967883932982976,
+    "sourcetype": 1.0,
+    "fueltype": null,
+    "heldout_cell": null
+   },
+   "by_decile": [
+    {
+     "decile": 1,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9639248481688343,
+     "median_h_over_pred": 10.690404261975752
+    },
+    {
+     "decile": 2,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.963470273847604,
+     "median_h_over_pred": 10.667367865076919
+    },
+    {
+     "decile": 3,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.9639715823725142,
+     "median_h_over_pred": 10.672277885562394
+    },
+    {
+     "decile": 4,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.963657451509287,
+     "median_h_over_pred": 10.662587451442832
+    },
+    {
+     "decile": 5,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9636591227384091,
+     "median_h_over_pred": 10.707916959401011
+    },
+    {
+     "decile": 6,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.963757664687371,
+     "median_h_over_pred": 10.749110297695701
+    },
+    {
+     "decile": 7,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9551759637142733,
+     "median_h_over_pred": 6.013576554465901
+    },
+    {
+     "decile": 8,
+     "n": 598361,
+     "moves_median": 0.1,
+     "coverage": 0.9446070181713047,
+     "median_h_over_pred": 1.9217444201821847
+    },
+    {
+     "decile": 9,
+     "n": 598362,
+     "moves_median": 0.6,
+     "coverage": 0.9746675089661443,
+     "median_h_over_pred": 1.001217392659087
+    },
+    {
+     "decile": 10,
+     "n": 598362,
+     "moves_median": 4.9,
+     "coverage": 0.9562572489563174,
+     "median_h_over_pred": 0.48451967814701663
+    }
+   ],
+   "largest_decile_coverage": 0.9562572489563174
+  },
+  "110": {
+   "coverage": 0.9622569425817193,
+   "coverage_vmt_positive": 0.961670151514756,
+   "coverage_vmt_zero": 0.9642023896325689,
+   "share_vmt_zero": 0.23172823394278078,
+   "coverage_rounding_aware": 0.9977697436182831,
+   "unresolved_rows": 0,
+   "rung_share": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9618643706640984,
+    "fueltype_x_sourcetype": 0.037206592601097294,
+    "sourcetype": 0.0009290367348043834,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_positive": {
+    "fueltype_x_sourcetype_x_roadtype": 0.9930524919926805,
+    "fueltype_x_sourcetype": 0.006947508007319486,
+    "sourcetype": 0.0,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "rung_share_vmt_zero": {
+    "fueltype_x_sourcetype_x_roadtype": 0.8584632760049417,
+    "fueltype_x_sourcetype": 0.13752755895290042,
+    "sourcetype": 0.0040091650421578955,
+    "fueltype": 0.0,
+    "heldout_cell": 0.0
+   },
+   "coverage_by_rung": {
+    "fueltype_x_sourcetype_x_roadtype": 0.961125045782868,
+    "fueltype_x_sourcetype": 0.9905762925032565,
+    "sourcetype": 1.0,
+    "fueltype": null,
+    "heldout_cell": null
+   },
+   "by_decile": [
+    {
+     "decile": 1,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9671670326658445,
+     "median_h_over_pred": 13.581539443042077
+    },
+    {
+     "decile": 2,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9672689776422968,
+     "median_h_over_pred": 13.488743673188175
+    },
+    {
+     "decile": 3,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.9673157174347927,
+     "median_h_over_pred": 13.507649717145334
+    },
+    {
+     "decile": 4,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9673441829527945,
+     "median_h_over_pred": 13.586780572083848
+    },
+    {
+     "decile": 5,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9677920723575361,
+     "median_h_over_pred": 13.646477720512634
+    },
+    {
+     "decile": 6,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.9671669777943416,
+     "median_h_over_pred": 13.639186055695596
+    },
+    {
+     "decile": 7,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9673876349099709,
+     "median_h_over_pred": 13.530083968168459
+    },
+    {
+     "decile": 8,
+     "n": 598361,
+     "moves_median": 0.0,
+     "coverage": 0.9676533062816594,
+     "median_h_over_pred": 13.745809951234039
+    },
+    {
+     "decile": 9,
+     "n": 598362,
+     "moves_median": 0.0,
+     "coverage": 0.9673224569742063,
+     "median_h_over_pred": 13.637076926962957
+    },
+    {
+     "decile": 10,
+     "n": 598362,
+     "moves_median": 0.1,
+     "coverage": 0.9161510924824772,
+     "median_h_over_pred": 1.2096503478961433
+    }
+   ],
+   "largest_decile_coverage": 0.9161510924824772
+  }
+ },
+ "b_twofold": {
+  "98": {
+   "A_to_B": {
+    "n_fit": 2991808,
+    "n_eval": 2991809,
+    "coverage": 0.9617575854608366,
+    "coverage_vmt_positive": 0.9607640654518027,
+    "coverage_vmt_zero": 0.9650539186255946,
+    "largest_decile_coverage": 0.9517295277155272,
+    "by_decile": [
+     0.9520570609213574,
+     0.9525050989922188,
+     0.9519200916062135,
+     0.9368460825979811,
+     0.9781641839031187,
+     0.9825062346226588,
+     0.9784271951333896,
+     0.9706178688196437,
+     0.9629070555742945,
+     0.9517295277155272
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7441497769409745,
+     "fueltype_x_sourcetype": 0.2121749750736093,
+     "sourcetype": 0.0416082711162377,
+     "fueltype": 0.0020669768691784804,
+     "heldout_cell": 0.0
+    }
+   },
+   "B_to_A": {
+    "n_fit": 2991809,
+    "n_eval": 2991808,
+    "coverage": 0.9615680551693156,
+    "coverage_vmt_positive": 0.9602085346744811,
+    "coverage_vmt_zero": 0.9660721056053466,
+    "largest_decile_coverage": 0.9513556005285253,
+    "by_decile": [
+     0.9518706567771824,
+     0.9524319512170634,
+     0.9505752665502079,
+     0.9361508057160232,
+     0.9783100376955666,
+     0.9828486179437032,
+     0.9777613244485356,
+     0.9709297068859859,
+     0.9633419754118926,
+     0.9513556005285253
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7439909245513081,
+     "fueltype_x_sourcetype": 0.21242205382163562,
+     "sourcetype": 0.04152806597214795,
+     "fueltype": 0.0020589556549083362,
+     "heldout_cell": 0.0
+    }
+   }
+  },
+  "3": {
+   "A_to_B": {
+    "n_fit": 2991808,
+    "n_eval": 2991809,
+    "coverage": 0.9619481056444446,
+    "coverage_vmt_positive": 0.9601516020832455,
+    "coverage_vmt_zero": 0.9679086038886067,
+    "largest_decile_coverage": 0.9543230452193836,
+    "by_decile": [
+     0.9645676930694395,
+     0.9635084978838734,
+     0.9640569252086834,
+     0.9641756252650844,
+     0.9638647627131671,
+     0.9641449960598897,
+     0.9563241377695881,
+     0.9478484079758502,
+     0.9766526818994768,
+     0.9543230452193836
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7441497769409745,
+     "fueltype_x_sourcetype": 0.2121749750736093,
+     "sourcetype": 0.0416082711162377,
+     "fueltype": 0.0020669768691784804,
+     "heldout_cell": 0.0
+    }
+   },
+   "B_to_A": {
+    "n_fit": 2991809,
+    "n_eval": 2991808,
+    "coverage": 0.9618655341519242,
+    "coverage_vmt_positive": 0.9599339637296569,
+    "coverage_vmt_zero": 0.9682647687612534,
+    "largest_decile_coverage": 0.954160325132545,
+    "by_decile": [
+     0.9638375176153934,
+     0.9638101741208603,
+     0.9642236041430923,
+     0.963877710091694,
+     0.9640685332218972,
+     0.9640420641267143,
+     0.9556459021650893,
+     0.948013579962545,
+     0.9769907127364843,
+     0.954160325132545
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7439909245513081,
+     "fueltype_x_sourcetype": 0.21242205382163562,
+     "sourcetype": 0.04152806597214795,
+     "fueltype": 0.0020589556549083362,
+     "heldout_cell": 0.0
+    }
+   }
+  },
+  "110": {
+   "A_to_B": {
+    "n_fit": 2991808,
+    "n_eval": 2991809,
+    "coverage": 0.9637032310551911,
+    "coverage_vmt_positive": 0.9621873468025975,
+    "coverage_vmt_zero": 0.968732681383642,
+    "largest_decile_coverage": 0.9146829836907693,
+    "by_decile": [
+     0.9689262701487444,
+     0.9689507029304091,
+     0.9690673744876878,
+     0.9691576309688298,
+     0.9698017897465919,
+     0.9690387783953237,
+     0.9694818498724929,
+     0.9692234801090391,
+     0.9687418563782516,
+     0.9146829836907693
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7441497769409745,
+     "fueltype_x_sourcetype": 0.2121749750736093,
+     "sourcetype": 0.0416082711162377,
+     "fueltype": 0.0020669768691784804,
+     "heldout_cell": 0.0
+    }
+   },
+   "B_to_A": {
+    "n_fit": 2991809,
+    "n_eval": 2991808,
+    "coverage": 0.9636326930070379,
+    "coverage_vmt_positive": 0.9621009420263684,
+    "coverage_vmt_zero": 0.9687073378532083,
+    "largest_decile_coverage": 0.9145072434197102,
+    "by_decile": [
+     0.9688305616776866,
+     0.9689263743204002,
+     0.9689600203190221,
+     0.969337630027884,
+     0.9691086939823735,
+     0.9689417946969393,
+     0.9690235757764162,
+     0.9694527409828161,
+     0.9691989245873572,
+     0.9145072434197102
+    ],
+    "rung_share": {
+     "fueltype_x_sourcetype_x_roadtype": 0.7439909245513081,
+     "fueltype_x_sourcetype": 0.21242205382163562,
+     "sourcetype": 0.04152806597214795,
+     "fueltype": 0.0020589556549083362,
+     "heldout_cell": 0.0
+    }
+   }
+  }
+ },
+ "c_totals": {
+  "98": {
+   "county_years_total": 61639,
+   "county_years_eligible": 61639,
+   "n_totals": 61616,
+   "median_rows_per_total": 97.0,
+   "coverage": 0.9916417813554921,
+   "median_abs_err_over_halfwidth": 0.049202192699522695,
+   "median_halfwidth_over_pred_total": 0.07151152424884058,
+   "median_full_width_over_moves_total": 0.14288844807063672,
+   "median_abs_rel_error_of_total": 0.0038431001102171036,
+   "by_total_decile": [
+    {
+     "decile": 1,
+     "n": 6162,
+     "moves_total_median": 3736.45,
+     "coverage": 0.9995131450827653,
+     "median_halfwidth_over_pred_total": 0.4740589490020346
+    },
+    {
+     "decile": 2,
+     "n": 6162,
+     "moves_total_median": 8664.1,
+     "coverage": 0.9998377150275884,
+     "median_halfwidth_over_pred_total": 0.19990072356417424
+    },
+    {
+     "decile": 3,
+     "n": 6161,
+     "moves_total_median": 14195.199999999999,
+     "coverage": 0.9993507547476059,
+     "median_halfwidth_over_pred_total": 0.15968648764471238
+    },
+    {
+     "decile": 4,
+     "n": 6162,
+     "moves_total_median": 21063.149999999998,
+     "coverage": 0.9990262901655307,
+     "median_halfwidth_over_pred_total": 0.1151414733230351
+    },
+    {
+     "decile": 5,
+     "n": 6161,
+     "moves_total_median": 30250.9,
+     "coverage": 0.9988638208083104,
+     "median_halfwidth_over_pred_total": 0.08792968310735953
+    },
+    {
+     "decile": 6,
+     "n": 6162,
+     "moves_total_median": 42801.3,
+     "coverage": 0.9983771502758845,
+     "median_halfwidth_over_pred_total": 0.06995806789260531
+    },
+    {
+     "decile": 7,
+     "n": 6161,
+     "moves_total_median": 61227.5,
+     "coverage": 0.995942217172537,
+     "median_halfwidth_over_pred_total": 0.056146004306653084
+    },
+    {
+     "decile": 8,
+     "n": 6162,
+     "moves_total_median": 90965.95000000001,
+     "coverage": 0.99269717624148,
+     "median_halfwidth_over_pred_total": 0.044282066530717853
+    },
+    {
+     "decile": 9,
+     "n": 6161,
+     "moves_total_median": 151860.0,
+     "coverage": 0.9811718876805713,
+     "median_halfwidth_over_pred_total": 0.03386267128932016
+    },
+    {
+     "decile": 10,
+     "n": 6162,
+     "moves_total_median": 382290.30000000005,
+     "coverage": 0.9516390782213567,
+     "median_halfwidth_over_pred_total": 0.02235118985319537
+    }
+   ]
+  },
+  "3": {
+   "county_years_total": 61639,
+   "county_years_eligible": 61639,
+   "n_totals": 61567,
+   "median_rows_per_total": 97.0,
+   "coverage": 0.9981970861013205,
+   "median_abs_err_over_halfwidth": 0.02229421728850218,
+   "median_halfwidth_over_pred_total": 0.7373484777351662,
+   "median_full_width_over_moves_total": 1.4683605939041562,
+   "median_abs_rel_error_of_total": 0.017976409019776055,
+   "by_total_decile": [
+    {
+     "decile": 1,
+     "n": 6157,
+     "moves_total_median": 2.7,
+     "coverage": 1.0,
+     "median_halfwidth_over_pred_total": 4.6434392676620915
+    },
+    {
+     "decile": 2,
+     "n": 6157,
+     "moves_total_median": 8.0,
+     "coverage": 0.9998375832385902,
+     "median_halfwidth_over_pred_total": 2.658773223374093
+    },
+    {
+     "decile": 3,
+     "n": 6156,
+     "moves_total_median": 15.6,
+     "coverage": 1.0,
+     "median_halfwidth_over_pred_total": 1.6921181728017534
+    },
+    {
+     "decile": 4,
+     "n": 6157,
+     "moves_total_median": 26.3,
+     "coverage": 0.9998375832385902,
+     "median_halfwidth_over_pred_total": 1.0632518235614494
+    },
+    {
+     "decile": 5,
+     "n": 6157,
+     "moves_total_median": 42.4,
+     "coverage": 0.9996751664771805,
+     "median_halfwidth_over_pred_total": 0.7192713002385456
+    },
+    {
+     "decile": 6,
+     "n": 6156,
+     "moves_total_median": 66.3,
+     "coverage": 0.9998375568551007,
+     "median_halfwidth_over_pred_total": 0.49975759334247694
+    },
+    {
+     "decile": 7,
+     "n": 6157,
+     "moves_total_median": 105.9,
+     "coverage": 0.9993503329543609,
+     "median_halfwidth_over_pred_total": 0.4050988628230485
+    },
+    {
+     "decile": 8,
+     "n": 6156,
+     "moves_total_median": 180.9,
+     "coverage": 0.9980506822612085,
+     "median_halfwidth_over_pred_total": 0.3182332326179531
+    },
+    {
+     "decile": 9,
+     "n": 6157,
+     "moves_total_median": 343.5,
+     "coverage": 0.9952899139191165,
+     "median_halfwidth_over_pred_total": 0.24661519778113275
+    },
+    {
+     "decile": 10,
+     "n": 6157,
+     "moves_total_median": 974.4,
+     "coverage": 0.9900925775540036,
+     "median_halfwidth_over_pred_total": 0.1648970397783343
+    }
+   ]
+  },
+  "110": {
+   "county_years_total": 61639,
+   "county_years_eligible": 61639,
+   "n_totals": 49021,
+   "median_rows_per_total": 96.0,
+   "coverage": 0.9983272475061709,
+   "median_abs_err_over_halfwidth": 0.04017905357053476,
+   "median_halfwidth_over_pred_total": 1.1916897252034444,
+   "median_full_width_over_moves_total": 2.6466936403016836,
+   "median_abs_rel_error_of_total": 0.0617883166853019,
+   "by_total_decile": [
+    {
+     "decile": 1,
+     "n": 4903,
+     "moves_total_median": 0.1,
+     "coverage": 0.9969406485825005,
+     "median_halfwidth_over_pred_total": 12.540448564112845
+    },
+    {
+     "decile": 2,
+     "n": 4902,
+     "moves_total_median": 0.2,
+     "coverage": 0.9975520195838433,
+     "median_halfwidth_over_pred_total": 5.571062556407647
+    },
+    {
+     "decile": 3,
+     "n": 4902,
+     "moves_total_median": 0.5,
+     "coverage": 0.9975520195838433,
+     "median_halfwidth_over_pred_total": 2.367350568760063
+    },
+    {
+     "decile": 4,
+     "n": 4902,
+     "moves_total_median": 0.8,
+     "coverage": 0.9971440228478172,
+     "median_halfwidth_over_pred_total": 1.5548429440063625
+    },
+    {
+     "decile": 5,
+     "n": 4902,
+     "moves_total_median": 1.4,
+     "coverage": 0.9989800081599347,
+     "median_halfwidth_over_pred_total": 1.1538162091370594
+    },
+    {
+     "decile": 6,
+     "n": 4902,
+     "moves_total_median": 2.2,
+     "coverage": 0.9983680130558955,
+     "median_halfwidth_over_pred_total": 0.9471107291666372
+    },
+    {
+     "decile": 7,
+     "n": 4902,
+     "moves_total_median": 3.6,
+     "coverage": 0.9995920032639739,
+     "median_halfwidth_over_pred_total": 0.7490398367949804
+    },
+    {
+     "decile": 8,
+     "n": 4902,
+     "moves_total_median": 6.1000000000000005,
+     "coverage": 0.9993880048959608,
+     "median_halfwidth_over_pred_total": 0.6380947142587035
+    },
+    {
+     "decile": 9,
+     "n": 4902,
+     "moves_total_median": 11.6,
+     "coverage": 0.9995920032639739,
+     "median_halfwidth_over_pred_total": 0.5001223045210621
+    },
+    {
+     "decile": 10,
+     "n": 4902,
+     "moves_total_median": 31.3,
+     "coverage": 0.9981640146878825,
+     "median_halfwidth_over_pred_total": 0.3446354330853126
+    }
+   ]
+  }
+ },
+ "c_totals_twofold": {
+  "98": {
+   "A_to_B": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27375,
+    "n_totals": 27363,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.9917406717099734,
+    "median_abs_err_over_halfwidth": 0.03656069724634219,
+    "median_halfwidth_over_pred_total": 0.10875967601575554,
+    "median_full_width_over_moves_total": 0.2172337132971002,
+    "median_abs_rel_error_of_total": 0.004100429590838629
+   },
+   "B_to_A": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27611,
+    "n_totals": 27601,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.9890945980218108,
+    "median_abs_err_over_halfwidth": 0.036641149529531805,
+    "median_halfwidth_over_pred_total": 0.10863884085196282,
+    "median_full_width_over_moves_total": 0.2170261749742232,
+    "median_abs_rel_error_of_total": 0.004120350555007273
+   }
+  },
+  "3": {
+   "A_to_B": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27375,
+    "n_totals": 27289,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.9975814430723002,
+    "median_abs_err_over_halfwidth": 0.017588504688631615,
+    "median_halfwidth_over_pred_total": 1.5636937831129119,
+    "median_full_width_over_moves_total": 3.1285870047092468,
+    "median_abs_rel_error_of_total": 0.02677668991872312
+   },
+   "B_to_A": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27611,
+    "n_totals": 27518,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.998401046587688,
+    "median_abs_err_over_halfwidth": 0.017955573090325864,
+    "median_halfwidth_over_pred_total": 1.536160603632452,
+    "median_full_width_over_moves_total": 3.078215676739341,
+    "median_abs_rel_error_of_total": 0.026936823739768787
+   }
+  },
+  "110": {
+   "A_to_B": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27375,
+    "n_totals": 17980,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.9990545050055617,
+    "median_abs_err_over_halfwidth": 0.03070531497155131,
+    "median_halfwidth_over_pred_total": 2.3858413054048517,
+    "median_full_width_over_moves_total": 5.2593251074338205,
+    "median_abs_rel_error_of_total": 0.0991550076501715
+   },
+   "B_to_A": {
+    "county_years_total": 61639,
+    "county_years_eligible": 27611,
+    "n_totals": 18168,
+    "median_rows_per_total": 55.0,
+    "coverage": 0.9983487450462352,
+    "median_abs_err_over_halfwidth": 0.030920151568848954,
+    "median_halfwidth_over_pred_total": 2.3400174965151397,
+    "median_full_width_over_moves_total": 5.213925103746146,
+    "median_abs_rel_error_of_total": 0.0982063235243725
+   }
+  }
+ },
+ "asymmetry": {
+  "98": {
+   "q95_abs_rate": 0.001178952434773466,
+   "q025_rate": -0.0014470765286129855,
+   "q975_rate": 0.0003022230782345605,
+   "q95_abs_zero": 91.59894147487374,
+   "q025_zero": -75.81114457978958,
+   "q975_zero": 111.79660556516745,
+   "q95_abs": 25.906251451197008
+  },
+  "3": {
+   "q95_abs_rate": 6.227737086267958e-06,
+   "q025_rate": -8.087827063034094e-06,
+   "q975_rate": 2.0858042348352815e-06,
+   "q95_abs_zero": 0.5368191342845972,
+   "q025_zero": -0.448855633711399,
+   "q975_zero": 0.6513548211857154,
+   "q95_abs": 0.2103402526189635
+  },
+  "110": {
+   "q95_abs_rate": 2.7961756612352935e-07,
+   "q025_rate": -4.033119427900937e-07,
+   "q975_rate": 4.694330221795024e-08,
+   "q95_abs_zero": 0.033056399741567655,
+   "q025_zero": -0.023174724616873227,
+   "q975_zero": 0.04883052354580908,
+   "q95_abs": 0.035835244326374194
+  }
+ },
+ "perf_files": {
+  "98": {
+   "path": "verify/perf_regen_2026-10-02/98/performance.csv",
+   "sha256_16": "f6bcd02557e64203",
+   "band_method": "split_conformal_abs_q95",
+   "report_self_check": "PASS"
+  },
+  "3": {
+   "path": "verify/perf_regen_2026-10-02/3/performance.csv",
+   "sha256_16": "1d5c2b13b7b192a3",
+   "band_method": "split_conformal_abs_q95",
+   "report_self_check": "PASS"
+  },
+  "110": {
+   "path": "verify/perf_regen_2026-10-02/110/performance.csv",
+   "sha256_16": "5fabf54f7452416d",
+   "band_method": "split_conformal_abs_q95",
+   "report_self_check": "PASS"
+  }
+ },
+ "band_recompute_mismatches_vs_csv": {
+  "98": 0,
+  "3": 0,
+  "110": 0
+ },
+ "n_rows": {
+  "98": 5983617,
+  "3": 5983617,
+  "110": 5983617
+ },
+ "e_width_vs_rmse": {
+  "98": {
+   "rows_n": 15971,
+   "rows_median_ratio": 0.8242313750325313,
+   "rows_median_ratio_vmt_positive": 0.8769591546646256,
+   "rows_median_ratio_vmt_zero": 0.5269097686702796,
+   "rows_median_ratio_largest_decile": 0.8242287441814367,
+   "totals_n": 300,
+   "totals_median_ratio": 0.5246921182224111,
+   "rmse_hybrid_independent_full_width_over_total_note": 0.23472244089962124,
+   "rmse_hybrid_independent_coverage_note": 1.0
+  },
+  "3": {
+   "rows_n": 15496,
+   "rows_median_ratio": 1.0861408966728376,
+   "rows_median_ratio_vmt_positive": 1.134288358435744,
+   "rows_median_ratio_vmt_zero": 0.37829524695752087,
+   "rows_median_ratio_largest_decile": 0.8998137487676268,
+   "totals_n": 300,
+   "totals_median_ratio": 0.9960971819773726,
+   "rmse_hybrid_independent_full_width_over_total_note": 1.6479103478788795,
+   "rmse_hybrid_independent_coverage_note": 0.9966666666666667
+  },
+  "110": {
+   "rows_n": 14688,
+   "rows_median_ratio": 1.0583203126992293,
+   "rows_median_ratio_vmt_positive": 1.1139123563979794,
+   "rows_median_ratio_vmt_zero": 0.4117423856769747,
+   "rows_median_ratio_largest_decile": 1.151890891424925,
+   "totals_n": 243,
+   "totals_median_ratio": 1.1747827602552872,
+   "rmse_hybrid_independent_full_width_over_total_note": 2.285877105216246,
+   "rmse_hybrid_independent_coverage_note": 1.0
+  }
+ },
+ "d_scenarios": {
+  "texas_98_5": {
+   "label": "Texas, cars cut 5%",
+   "pollutant": "98",
+   "cut": 0.05,
+   "n_rows": 80,
+   "rules": {
+    "rate_x_dvmt": 80
+   },
+   "change": -81185.77320000003,
+   "h95_delta_sum": 182.1552574761352,
+   "r2_lo": -81367.92845747616,
+   "r2_hi": -81003.6179425239,
+   "today_lo": -86853.60077442,
+   "today_hi": -75517.94562558,
+   "today_estimate": -81185.7732,
+   "rmse_version_lo": -81378.65704860642,
+   "rmse_version_hi": -80994.93592171853,
+   "rmse_version_source": "interval_design.json d_scenarios.texas.98_5.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 1623715.4573000001,
+   "pct_of_baseline_rows": -0.050000000206316945,
+   "pct_h_of_baseline_rows": 0.00011218422332385294,
+   "ref_total": 5619991.922799999,
+   "ref_total_label": "five-county all-vehicle 2026 total (snapshot)",
+   "pct_of_ref_total": -0.01444588787941737,
+   "pct_h_of_ref_total": 3.2412014105775014e-05
+  },
+  "texas_3_5": {
+   "label": "Texas, cars cut 5%",
+   "pollutant": "3",
+   "cut": 0.05,
+   "n_rows": 80,
+   "rules": {
+    "rate_x_dvmt": 80
+   },
+   "change": -23.329299999999996,
+   "h95_delta_sum": 1.8772884158433247,
+   "r2_lo": -25.20658841584332,
+   "r2_hi": -21.452011584156672,
+   "today_lo": -75.64838261,
+   "today_hi": 28.98978261,
+   "today_estimate": -23.3293,
+   "rmse_version_lo": -26.13083562443877,
+   "rmse_version_hi": -20.594457498680608,
+   "rmse_version_source": "interval_design.json d_scenarios.texas.3_5.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 466.57649999999995,
+   "pct_of_baseline_rows": -0.0500010180538454,
+   "pct_h_of_baseline_rows": 0.004023538296170778,
+   "ref_total": 4287.8581,
+   "ref_total_label": "five-county all-vehicle 2026 total (snapshot)",
+   "pct_of_ref_total": -0.005440781727361732,
+   "pct_h_of_ref_total": 0.00043781495843888226
+  },
+  "texas_110_5": {
+   "label": "Texas, cars cut 5%",
+   "pollutant": "110",
+   "cut": 0.05,
+   "n_rows": 80,
+   "rules": {
+    "rate_x_dvmt": 80
+   },
+   "change": -0.6243000000000002,
+   "h95_delta_sum": 0.2859713499643535,
+   "r2_lo": -0.9102713499643538,
+   "r2_hi": -0.33832865003564666,
+   "today_lo": -1.50393184,
+   "today_hi": 0.25533184,
+   "today_estimate": -0.6243,
+   "rmse_version_lo": -0.9051866028747834,
+   "rmse_version_hi": -0.3508481072662285,
+   "rmse_version_source": "interval_design.json d_scenarios.texas.110_5.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 12.488,
+   "pct_of_baseline_rows": -0.04999199231262013,
+   "pct_h_of_baseline_rows": 0.02289969170118142,
+   "ref_total": 80.7049,
+   "ref_total_label": "five-county all-vehicle 2026 total (snapshot)",
+   "pct_of_ref_total": -0.007735589784511228,
+   "pct_h_of_ref_total": 0.00354341991582114
+  },
+  "texas_3_10": {
+   "label": "Texas, cars cut 10%",
+   "pollutant": "3",
+   "cut": 0.1,
+   "n_rows": 80,
+   "rules": {
+    "rate_x_dvmt": 80
+   },
+   "change": -46.658100000000005,
+   "h95_delta_sum": 3.754576831686645,
+   "r2_lo": -50.41267683168665,
+   "r2_hi": -42.903523168313356,
+   "today_lo": -98.97718261,
+   "today_hi": 5.66098261,
+   "today_estimate": -46.6581,
+   "rmse_version_lo": -52.563976861344386,
+   "rmse_version_hi": -40.702532464319255,
+   "rmse_version_source": "interval_design.json d_scenarios.texas.3_10.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 466.57649999999995,
+   "pct_of_baseline_rows": -0.10000096447206408,
+   "pct_h_of_baseline_rows": 0.008047076592341546,
+   "ref_total": 4287.8581,
+   "ref_total_label": "five-county all-vehicle 2026 total (snapshot)",
+   "pct_of_ref_total": -0.01088144684638701,
+   "pct_h_of_ref_total": 0.0008756299168777634
+  },
+  "bus_3_10": {
+   "label": "Buses 10% electric",
+   "pollutant": "3",
+   "cut": 0.1,
+   "n_rows": 1200,
+   "rules": {
+    "rate_x_dvmt": 1200
+   },
+   "change": -173.04110000000003,
+   "h95_delta_sum": 21.680872325254576,
+   "r2_lo": -194.7219723252546,
+   "r2_hi": -151.36022767474546,
+   "today_lo": -193.35453586,
+   "today_hi": -152.72766414,
+   "today_estimate": -173.0411,
+   "rmse_version_lo": -192.88559132912448,
+   "rmse_version_hi": -154.39759401171594,
+   "rmse_version_source": "interval_design.json d_scenarios.bus.3_10.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 1730.4211,
+   "pct_of_baseline_rows": -0.09999941632704318,
+   "pct_h_of_baseline_rows": 0.012529246392831534,
+   "ref_total": 43237.192411885,
+   "ref_total_label": "50-county cohort baseline (scenarios_api.json country_baseline)",
+   "pct_of_ref_total": -0.004002135438202843,
+   "pct_h_of_ref_total": 0.0005014403367989027
+  },
+  "bus_110_10": {
+   "label": "Buses 10% electric",
+   "pollutant": "110",
+   "cut": 0.1,
+   "n_rows": 1200,
+   "rules": {
+    "rate_x_dvmt": 1200
+   },
+   "change": -2.7505,
+   "h95_delta_sum": 1.3501064947870487,
+   "r2_lo": -4.100606494787049,
+   "r2_hi": -1.4003935052129515,
+   "today_lo": -4.82843207,
+   "today_hi": -0.67256793,
+   "today_estimate": -2.7505,
+   "rmse_version_lo": -3.932889127478279,
+   "rmse_version_hi": -1.6201946516246317,
+   "rmse_version_source": "interval_design.json d_scenarios.bus.110_10.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 27.5217,
+   "pct_of_baseline_rows": -0.09993932060882868,
+   "pct_h_of_baseline_rows": 0.049056071928225684,
+   "ref_total": 798.435733025,
+   "ref_total_label": "50-county cohort baseline (scenarios_api.json country_baseline)",
+   "pct_of_ref_total": -0.0034448608525814548,
+   "pct_h_of_ref_total": 0.0016909394694447815
+  },
+  "bus_98_100": {
+   "label": "Buses 100% electric",
+   "pollutant": "98",
+   "cut": 1.0,
+   "n_rows": 1200,
+   "rules": {
+    "one_side_or_partB": 1200
+   },
+   "change": -710945.4937,
+   "h95_delta_sum": 8416.420370934862,
+   "r2_lo": -719361.9140709349,
+   "r2_hi": -702529.0733290651,
+   "today_lo": -711545.92884961,
+   "today_hi": -710345.05855039,
+   "today_estimate": -710945.4937,
+   "rmse_version_lo": -721108.4195539334,
+   "rmse_version_hi": -700672.5389999324,
+   "rmse_version_source": "interval_design.json d_scenarios.bus.98_100.methods['se_prop|independent|rho_one'] sim_lo/sim_hi",
+   "baseline_rows_total": 712849.5604000001,
+   "pct_of_baseline_rows": -0.9973289361377572,
+   "pct_h_of_baseline_rows": 0.011806727307529194,
+   "ref_total": 54518009.8349,
+   "ref_total_label": "50-county cohort baseline (scenarios_api.json country_baseline)",
+   "pct_of_ref_total": -0.013040562116133674,
+   "pct_h_of_ref_total": 0.00015437871625216673
+  }
+ },
+ "gate": {
+  "rows_overall_ge_095": {
+   "98": true,
+   "3": true,
+   "110": true
+  },
+  "rows_largest_decile_ge_095": {
+   "98": true,
+   "3": true,
+   "110": false
+  },
+  "twofold_rows_ge_094": {
+   "98": true,
+   "3": true,
+   "110": true
+  },
+  "totals_ge_095": {
+   "98": true,
+   "3": true,
+   "110": true
+  },
+  "pass": true,
+  "by_construction_pass": false
+ },
+ "api_calls": {
+  "network": 0,
+  "cache": 103
+ },
+ "runtime_s": 280.225261926651
+}
