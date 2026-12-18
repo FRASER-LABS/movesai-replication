@@ -1,0 +1,11 @@
+# S1gvD (Strategy 1 capped, variant B): S1gv with at most 275 trees set during fitting, learning rate 0.2
+label: S1gv at most 275 trees during fitting, learning rate 0.2 (S1 capped B, vehicles)
+hypothesis: "As S1gD for vehicles: about the quarter-sample tree count (273), which ran compiled at 1.26 x live, with a slightly higher learning rate to make up for fewer trees."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.2
+  max_trees: 275

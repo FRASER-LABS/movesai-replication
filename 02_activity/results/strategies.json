@@ -1,0 +1,40 @@
+{
+  "note": "Run ids per strategy, quarter sample (selection), county fold 1, all fitted 2026-12-14 at commit 1f7bb7c (S1g at baf82a3). Read by compare_strategies.R, speed_strategies.R, summarize_strategies.R. *_cut: tree budget per stage (truncation), as the served finalists are cut.",
+  "baseline": "today",
+  "strategies": {
+    "today": {
+      "vmt": "e47222de2762",
+      "vehicles": "6984ba56b487",
+      "what": "P4f miles (stage 1 C1f 718ded635e29 + NEI correction) and P7 vehicles, refitted on the quarter sample; early-stopped trees"
+    },
+    "today_cut": {
+      "vmt": "e47222de2762",
+      "vehicles": "6984ba56b487",
+      "vmt_cut": 100,
+      "vehicles_cut": 75,
+      "what": "the same runs cut to the served tree budget (100 per miles stage, 75 vehicles)"
+    },
+    "S3": {
+      "vmt": "21682097675d",
+      "vehicles": "c0dcb0ae2c1c",
+      "what": "today's forms plus the county's four density-band shares as inputs (stage 1 S3a e2ab3bb71008); a tract has share 1 in its own band"
+    },
+    "S1": {
+      "vmt": "941180b3149f",
+      "vehicles": "631d8f522e8d",
+      "what": "learning from aggregate outputs: rate model trained on density-band rows against county totals (miles stage 1 S1a 5556c3f05fc9 + the same NEI correction form; vehicles one model)"
+    },
+    "S1g": {
+      "vmt": "e03da0f590ae",
+      "vehicles": "8758a87094eb",
+      "what": "S1 fit 2: as S1, each band represented by its people-weighted geometric mean tract density (miles stage 1 S1ga d3c47448ddbe)"
+    },
+    "S1g_cut": {
+      "vmt": "e03da0f590ae",
+      "vehicles": "8758a87094eb",
+      "vmt_cut": 100,
+      "vehicles_cut": 75,
+      "what": "S1g cut to the served tree budget (100 per miles stage, 75 vehicles), no refit"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# S1gvM (speed lever L1, middle budget): S1gv with at most 100 trees set during fitting, learning rate 0.2
+label: S1gv at most 100 trees, learning rate 0.2 (S1 speed L1 150/100, vehicles)
+hypothesis: "Round 1's 75-tree vehicles model (S1gvT) lost passenger trucks, light commercial trucks, buses and refuse trucks (RMSE 1.1-1.4 x today's served model); 100 trees at learning rate 0.2 recovers them."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.2
+  max_trees: 100

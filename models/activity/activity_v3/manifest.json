@@ -1,0 +1,173 @@
+{
+  "bundle": "activity_v3",
+  "arch": "bands",
+  "schema": 2,
+  "version": "activity_v3-bdc142130eb6",
+  "built_utc": "2026-12-15T15:42:28Z",
+  "source": {
+    "finalists": "replication/activity/runs/light/finalists.json",
+    "finalists_sha256": "c6d58bc38f15cc3a0ae667d367823bee48412baf79e24e93899e05e178624876",
+    "key": "served",
+    "fold": "1",
+    "fit": "finalists.json key served"
+  },
+  "models": {
+    "vmt": {
+      "kind": "nei_correction",
+      "nei_match": "source type x fuel (no road type, no class)",
+      "stage1": {
+        "file": "vmt/stage1.txt",
+        "c_file": "vmt/lgb_stage1.c",
+        "c_symbol": "lgb_stage1",
+        "target": "vmt",
+        "kind": "aggregate_bands",
+        "source_run_id": "dcc264c5f488",
+        "source_model_sha256": "84754fa05cfa3351ff2b51bf1ed7e865d788ca8b26a6cc636f0ef97b2fbfcc63",
+        "trees": 158,
+        "features": [
+          "year",
+          "state",
+          "urban_c",
+          "urban_u",
+          "urban",
+          "sourcetype",
+          "fueltype",
+          "regclass",
+          "roadtype",
+          "log_density"
+        ],
+        "prediction": "rate per 1,000 people of a band row = exp(raw + init_score); raw = sum of leaf values of the first `trees` trees",
+        "init_score": 10.1134334378489
+      },
+      "step2": {
+        "file": "vmt/model.txt",
+        "c_file": "vmt/lgb_vmt.c",
+        "c_symbol": "lgb_vmt",
+        "target": "vmt",
+        "kind": "nei_correction",
+        "source_run_id": "2e27f741b23b",
+        "source_model_sha256": "f460592f20fef7325df717ea334905c7906a6c547d371425c37a7d0c6a4c4929",
+        "trees": 175,
+        "features": [
+          "z",
+          "year",
+          "sourcetype",
+          "fueltype",
+          "regclass",
+          "roadtype"
+        ],
+        "prediction": "correction = exp(raw) (Tweedie log link; the average is inside the first tree, no separate init score)"
+      },
+      "total": "county row rate f = sum over bands of share x stage-1 band rate; exposure = pop / 1000 * f; z = log(nei_rate) - log(sum of f over class and road type in the county x source type x fuel cell), NA where the NEI rate is NA or the sum is 0; total = exposure * max(0, correction(z, year, source type, fuel, class, road type))"
+    },
+    "vehicles": {
+      "file": "vehicles/model.txt",
+      "c_file": "vehicles/lgb_vehicles.c",
+      "c_symbol": "lgb_vehicles",
+      "target": "vehicles",
+      "kind": "aggregate_bands",
+      "source_run_id": "0be8f4e57dbd",
+      "source_model_sha256": "73a4940c7c0ffb8b25a03670beaf6ec88ac252db257e834217d0c4be8400c64f",
+      "trees": 275,
+      "features": [
+        "year",
+        "state",
+        "urban_c",
+        "urban_u",
+        "urban",
+        "sourcetype",
+        "fueltype",
+        "regclass",
+        "log_density",
+        "log_nei_rate"
+      ],
+      "prediction": "rate per 1,000 people of a band row = exp(raw + init_score)",
+      "init_score": 2.17208155515047,
+      "total": "rate = sum over bands of share x band rate; total = pop / 1000 * max(0, rate); log_nei_rate NA where the NEI rate is NA"
+    }
+  },
+  "rules": {
+    "per_people": 1000,
+    "bands": "county_density_bands.csv: one row per county x band with people; band row people = share x pop(year); density_pw = dens_geo x density_pw(year) / dpw_ref (dpw_ref = the county's 2023 density_pw); log_density = log of that; every other feature repeats the county row's",
+    "categorical_encoding": "integer codes; state = as.integer(first two digits of geoid)",
+    "year_support": "rows of the nearest year in year_support.csv; features use the requested year; rows outside the support are served as exactly 0",
+    "nei": "nei_rate NA unless nei_status is ok; never 0; counties absent from nei_rate.csv are no_county, absent cells no_cell",
+    "pop_split": "county_pop_split.csv: a county with no population projection of its own (a code change) takes pop(year) = pop_share x the parent_geoid's pop(year), and its urban flags from this file; its NEI rows in nei_rate.csv are the parent's totals and 2020 population x pop_share",
+    "pop_filled": "county_pop_filled.csv: counties with no population projection under any code take pop(year) from this file (Census PEP Vintage 2024 for 2020-2024; other years carried on the state's projections2 path, pop_source census_pep_v2024_state_path) and its urban flags; their NEI rate uses the filled 2020 population",
+    "road_types": "every road type 2-5 row is predicted; road type 1 rows (off-network) take the class's vehicles, vmt 0",
+    "c_files": "lgb2c.py raw-score kernels: SEXP symbol(SEXP X, SEXP nthreads), X a double matrix in the model's feature order; R side adds init_score and the link"
+  },
+  "files": {
+    "year_support.csv": {
+      "sha256": "0301e22d1fa8aad9f04b561b5e8035c13171695f644a677aa89dc774690cd28e",
+      "bytes": 460693
+    },
+    "county_density_bands.csv": {
+      "sha256": "d892c103c032d9b7dcbe052d666514a0596c949966955e06ccd1b1c6987c44a8",
+      "bytes": 398687
+    },
+    "county_pop_split.csv": {
+      "sha256": "1921f700b0df85a732d286f8b56adf4fb1589d2f24fe721b0364878cdffd0eaf",
+      "bytes": 127
+    },
+    "county_pop_filled.csv": {
+      "sha256": "14fc84d4ac8dc7b0b6caafe77228d714b1de173eda6c1166955044aa4f1d67f2",
+      "bytes": 48812
+    },
+    "vmt/stage1.txt": {
+      "sha256": "84754fa05cfa3351ff2b51bf1ed7e865d788ca8b26a6cc636f0ef97b2fbfcc63",
+      "bytes": 1126263
+    },
+    "vmt/lgb_stage1.c": {
+      "sha256": "a7f6b044a446007b5f49b8de8e8d4fda6291c649acfb532d5d37bae324bc3c65",
+      "bytes": 1191265
+    },
+    "vmt/model.txt": {
+      "sha256": "f460592f20fef7325df717ea334905c7906a6c547d371425c37a7d0c6a4c4929",
+      "bytes": 320486
+    },
+    "vmt/lgb_vmt.c": {
+      "sha256": "4fb511ad586db4732ed0633a585ddf306b5358c9678cb6a7dc875101b0e035f6",
+      "bytes": 289975
+    },
+    "vmt/nei_rate.csv": {
+      "sha256": "eaa5ba38643ff807d249d1f9c89fc855309536ea7bb1612d90e65f13badfafa8",
+      "bytes": 3263968
+    },
+    "vehicles/model.txt": {
+      "sha256": "73a4940c7c0ffb8b25a03670beaf6ec88ac252db257e834217d0c4be8400c64f",
+      "bytes": 1946987
+    },
+    "vehicles/lgb_vehicles.c": {
+      "sha256": "5e295612819614933554772ef09ca422097e50036eabc7c229e4064a0e465ea4",
+      "bytes": 2117200
+    },
+    "vehicles/nei_rate.csv": {
+      "sha256": "8c99aeeb63a52bc23875952062b9833f389014032a1d0388faf6d87029309b14",
+      "bytes": 3184105
+    }
+  },
+  "checks": {
+    "truncation": {
+      "rows": 38025,
+      "max_rel_diff": 0,
+      "tolerance": 1e-12
+    },
+    "bundle_path": {
+      "counties": ["36109", "06037", "48201", "17031", "30001", "02013", "13121", "51013", "38001", "53033"],
+      "years": [2023, 2011],
+      "rows": 9750,
+      "max_rel_diff_rows": 0,
+      "max_rel_diff_county_totals": 0,
+      "tolerance": 1e-12
+    },
+    "fresh_process": {
+      "max_rel_diff": 4.97e-15,
+      "tolerance": 1e-12,
+      "script": "replication/activity/tools/check_bundle_fresh.R"
+    },
+    "c_kernels": {
+      "max_abs_raw_diff": 0
+    }
+  }
+}

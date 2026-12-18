@@ -1,0 +1,15 @@
+# P4f: P4 on the fast stage 1 C1f, correction at learning rate 0.15 -- keeps the density shape (P7 flattens it), fewer trees
+label: C1f shape x NEI correction (source type x fuel), fast
+hypothesis: "P4's form keeps the per-person model's density shape inside a county (the NEI correction is constant per county cell); with stage 1 at a learning rate of 0.15 and truncated, it can approach the live step's speed without P7's flat tract rates."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: C1f
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500
+  learning_rate: 0.15

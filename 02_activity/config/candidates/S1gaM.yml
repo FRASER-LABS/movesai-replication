@@ -1,0 +1,8 @@
+# S1gaM (speed lever L1, middle budget): S1ga with at most 150 trees set during fitting, learning rate 0.2
+label: S1ga at most 150 trees, learning rate 0.2 (S1 speed L1 150/100, miles stage 1)
+hypothesis: "Round 1's 100-tree limit (S1gaT + S1gT) lost combination short-haul truck miles (RMSE 1.08 x today's served model) and one tract cell per four counties; the plan's second budget, 150 trees per miles stage at learning rate 0.2, keeps S1 fit 2's per-vehicle-type accuracy and tract add-up at fewer trees than S1 fit 2 (155 + 171)."
+target_kind: aggregate_bands
+band_density: geometric
+model:
+  learning_rate: 0.2
+  max_trees: 150

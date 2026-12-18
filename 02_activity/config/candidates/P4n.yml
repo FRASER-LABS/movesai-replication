@@ -1,0 +1,17 @@
+# P4n: P4 at class grain on stage 1 C1n, learning rate 0.15 -- speed
+# RULED OUT by Tim (2026-12-13): miles without road type rows "violates the goal of the system". Kept only to reproduce the recorded selection-sample runs.
+label: C1n shape x NEI correction, class grain, fast
+hypothesis: "P4 at class grain (road shares from the MOVES default afterwards) with a learning rate of 0.15 keeps P4's accuracy at a fraction of its prediction time."
+target_kind: nei_correction
+nei_match: no_road
+road_split: default
+stage1_candidate: C1n
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500
+  learning_rate: 0.15

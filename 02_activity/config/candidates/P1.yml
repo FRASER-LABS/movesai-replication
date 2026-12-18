@@ -1,0 +1,5 @@
+# P1: C1 plus the NEI rate as one feature
+label: Rate + NEI rate feature
+hypothesis: "Giving C1 the county cell's NEI rate per 1,000 people as one extra feature (missing cells stay missing) tells the model how the county's own past total sits against its features."
+features:
+  extra: [log_nei_rate]

@@ -1,0 +1,12 @@
+# S1gvDF: S1gvD refit for serving (final fit, no test counties): exactly 275 trees, no early stopping (vehicles)
+label: S1gvD final fit, 275 trees fixed, no test fold (vehicles)
+hypothesis: "Not a trial: the serving refit of S1gvD (docs/ACTIVITY_V3_FINAL_FIT.md) on the 80 percent train counties, the tree count fixed at 275."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.2
+  max_trees: 275
+  fixed_trees: 275

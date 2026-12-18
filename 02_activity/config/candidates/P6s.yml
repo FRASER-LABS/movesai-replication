@@ -1,0 +1,8 @@
+# P6s: P6n at the default learning rate 0.05 -- what the learning rate 0.15 costs in accuracy
+# RULED OUT by Tim (2026-12-13): miles without road type rows "violates the goal of the system". Kept only to reproduce the recorded selection-sample runs.
+label: Rate + NEI rate (no road) feature, class grain, learning rate 0.05
+hypothesis: "P6n at the base learning rate (0.05) measures what the faster learning rate costs in accuracy; it needs about three times the trees."
+road_split: default
+nei_match: no_road
+features:
+  extra: [log_nei_rate]

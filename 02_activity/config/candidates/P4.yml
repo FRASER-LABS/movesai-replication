@@ -1,0 +1,14 @@
+# P4: P3 with the NEI matched by source type x fuel, not road type
+label: C1 shape x NEI correction, no road type in the match
+hypothesis: "The table splits miles between road types by the MOVES national default in every county, so matching the NEI by road type adds noise; matching by source type and fuel only should bring county miles closer."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: C1
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 500

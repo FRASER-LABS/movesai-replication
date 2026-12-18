@@ -1,0 +1,6 @@
+# S1a: stage 1 of S1 miles -- C1f's inputs, trained on density-band rows against county totals (learning from aggregate outputs)
+label: C1f inputs on density-band rows, county-total loss (S1 stage 1)
+hypothesis: "Feeding each county to training as its four national density bands (band people, band density) and scoring the sum over bands against the county total teaches the density curve at tract-like densities, so tract miles add up to the county without an after-the-fact adjustment."
+target_kind: aggregate_bands
+model:
+  learning_rate: 0.15

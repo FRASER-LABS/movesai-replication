@@ -1,0 +1,7 @@
+# B2: winning design plus the NEI prior, to measure what dropping the prior costs (R7)
+label: Winner + NEI prior
+hypothesis: "Adding the NEI prior as a feature shows what dropping it costs the winning design (superseded by P1)."
+features:
+  never: [county, geoid]
+  extra: [nei_prior]
+notes: base_design_is_round1_winner_fill_at_S6

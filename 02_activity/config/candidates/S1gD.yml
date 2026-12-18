@@ -1,0 +1,15 @@
+# S1gD (Strategy 1 capped, variant B): S1g with at most 175 trees set during fitting, learning rate 0.2
+label: S1ga shape x NEI correction, at most 175 trees during fitting, learning rate 0.2 (S1 capped B, miles)
+hypothesis: "The quarter-sample S1 fit 2 models (stage 1 155, miles 171, vehicles 273 trees) ran compiled at 1.26 x live on a quiet machine; capping the full-sample fit at about those counts (175 miles) during fitting, with a slightly higher learning rate to make up for fewer trees, reaches about 1.25 x. Stage 1 S1ga unchanged."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: S1ga
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 175
+  learning_rate: 0.2

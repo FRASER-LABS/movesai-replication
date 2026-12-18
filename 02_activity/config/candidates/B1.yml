@@ -1,0 +1,6 @@
+# B1: lookup, median rate per state x vehicle category, times population
+label: Lookup median rate
+hypothesis: "A lookup of median rate per state and vehicle category, times population, is the simple baseline any trained model must beat."
+model:
+  engine: lookup_median
+  lookup_by: [state, sourcetype, fueltype, regclass, roadtype]

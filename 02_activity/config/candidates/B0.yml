@@ -1,0 +1,7 @@
+# B0: served March 23 activity models, scored only (in-sample, R7)
+label: "served March 2026 (in-sample)"
+hypothesis: "The served March 2026 models, scored on the held-out counties they were trained on, set the in-sample ceiling to compare against."
+model:
+  engine: served_march
+features:
+  extra: [nei_prior]

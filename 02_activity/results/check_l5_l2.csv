@@ -1,0 +1,6 @@
+check,run_id,rows,max_rel_diff,pass,seconds_off_median3,seconds_on_median3,bands_per_county,bands_per_county_unmerged
+L5 distinct rows,e47222de2762,1366860,0,TRUE,10.1660468578339,9.95741701126099,,
+L5 distinct rows,e03da0f590ae,1366860,0,TRUE,18.6418600082397,19.0278091430664,,
+L2 merge below 0.05,,6356,,TRUE,,,1.97268777157045,2.07200496585971
+L2 merge below 0.10,,5896,,TRUE,,,1.82991930477964,2.07200496585971
+L2 merge below 0.20,,5070,,TRUE,,,1.57355679702048,2.07200496585971

@@ -1,0 +1,10 @@
+# Large or regenerable outputs (plan R15)
+data/*
+!data/POINTER.md
+runs/*/model*
+runs/*/cache/
+scratch/
+*.bin
+runs/tract_addup/finals_s1_parts_fold*.rds
+runs/tract_addup/logs/
+runs/tract_addup/finals_*_parts_fold*.rds
