@@ -653,7 +653,7 @@ data/reference/projections.rds,movesai,d2b849c,app/volume/activity/reference/pro
 data/reference/projections2.rds,movesai,d2b849c,app/volume/activity/reference/projections2.rds,6b1605faff8ad80fcb684f069f7d392fe14ca61d6aaa71e31922c5cdcaf53417,verbatim
 data/reference/roadtypedistribution.rds,movesai,d2b849c,data/reference/roadtypedistribution.rds,9f08c9b906b8d6fe5cd7127366142d59536043199e4dead174f9b4eacc8c110b,verbatim
 data/reference/urban_areas.rds,movesai,d2b849c,app/volume/activity/reference/urban_areas.rds,0a0dee2efcdca7d44247afd17f47614799b7dd8fc1bf537c466459c642132baa,verbatim
-data/corpus_v3_sample_manifest.csv,FRASER-LABS/movesai,1dd8542,lightGBM_demo/data/corpus_v3_sample_manifest.csv,4fe3890cfa1dbafb6bdf7432faf59bdaf31a7fc61f7dfe06b36a76e860e86145,verbatim
+data/corpus_v3_sample_manifest.csv,FRASER-LABS/movesai,1dd8542,lightGBM_demo/data/corpus_v3_sample_manifest.csv,bc02937739ef7facf3e5e0e1bbb65265e1f08067cb80110b93cd79024d1a0381,verbatim
 docs/KNOWN_DIFFERENCES.md,,,,,new_doc
 docs/REPLICATION_LEVELS.md,,,,,new_doc
 environment/PACKAGES.md,,,,,new_doc
