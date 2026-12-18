@@ -1,8 +1,12 @@
 file,bytes,sha256,rows,columns,where
 data1_v3.parquet,2393436040,31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844,29918081,24,zenodo
 activity_corpus.parquet,115213943,d920c7836444160cb0f744e22dc1ee478b516fb16d7fe0e366ffbb96791630dc,29918106,8,zenodo
-split_v3_seed42.parquet,pending,pending,29918081,3,zenodo
+split_v3_seed42.parquet,132401054,f34c259a8b748f8ef9cf9776455ba4c31a8f334dc36ff20f0b819017c1044c7d,29918081,3,zenodo
 corpus_v3_sample.parquet,pending,pending,,24,zenodo
-gate_s.json,pending,pending,,,zenodo
-emissions_partB_full.zip,pending,pending,,,zenodo
-activity_splits.zip,pending,pending,,,zenodo
+gate_s.json,101451,3edc6dfd8ed7d123a427d68e605fa6cfe4abddea3e8ce34a9a0b1d435cd1afd1,,,zenodo
+emissions_partB_full.zip,20739051,588da9faeccd37f9641245bfa6abe5b74fdcb74c559eda7dd97d75f1d112633e,,,zenodo
+activity_splits.zip,1321844,291f0989bb8f7f95293da5492bb808051ae121d14f96eb4d8a3f0b24b1f9b225,,,zenodo
+emissions_production_run.zip,134812,f2db1b6daf3ad70cd2b866f06993dd0fe5571a83fa20eb487b45675e4a79ba3a,,,zenodo
+activity_served_runs.zip,2343595,cd46ed96bcaafbcb4c6e9e7788c97831e16f266e7aa24f97b1a4e3752512f15e,,,zenodo
+paper_run_2026-12-15.zip,21640,f9713b884d011b14c0be29a2e7fc15044087cf7c87e476cdc174ee2dd03556ee,,,zenodo
+models.zip,11827198,ee62854a7177aa499866d69ce8f969dd09effc7b76062f7426d6dabf1b6acd29,,,zenodo
