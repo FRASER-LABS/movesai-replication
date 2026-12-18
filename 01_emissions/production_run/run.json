@@ -1,0 +1,15 @@
+{
+  "run_id": "37335170702-1",
+  "commit": "6694d9e9483ab0723c3b912c2c7b675084455c2b",
+  "pollutants": "98 3 110 2 31 33 100 106 107 116 117",
+  "deadline_min": 13,
+  "corpus_key": "corpus/data1_v3.parquet",
+  "corpus_sha256": "31a18bb5d20c54156505e7e7a8020d97640b4b03627516c8cbdee464531e3844",
+  "gate_s_used": true,
+  "instance_id": "i-07bd2b0f1df8c2f5f",
+  "instance_type": "c6i.4xlarge",
+  "threads": 16,
+  "exit_codes": {"98": 0, "3": 0, "110": 0, "2": 0, "31": 0, "33": 0, "100": 0, "106": 0, "107": 0, "116": 0, "117": 0},
+  "started_utc": "2026-10-05T15:45:29Z",
+  "finished_utc": "2026-10-05T16:27:32Z"
+}

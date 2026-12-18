@@ -13,3 +13,4 @@ __pycache__/
 Thumbs.db
 # large data lives on Zenodo, fetched into data/raw/ by data/fetch_data.py
 data/raw/
+out/

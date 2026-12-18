@@ -1,0 +1,16 @@
+- LGBM_DEMO = BENCH_DIR.parents[1]
+- REPO_ROOT = LGBM_DEMO.parent
++ LGBM_DEMO = BENCH_DIR
++ REPO_ROOT = BENCH_DIR.parent
+-             base = LGBM_DEMO / 'experiments' / 'runs' / 'rate-v2-2026-10'
++             base = REPO_ROOT / 'out' / 'emissions_runs'
+-         served_dir = Path(a.served_dir) if a.served_dir else REPO_ROOT / 'app' / 'volume' / 'params' / self.code / 'rate_v1'
++         if a.served_dir and Path(a.served_dir).is_dir():
++             served_dir = Path(a.served_dir)
++         else:
++             served_dir = self.out / '_no_served_bundle'
++             self.log('note: no served rate_v1 bundle (--served-dir absent or missing): gate G3 served comparison skipped; the fit is unaffected')
+-     ap.add_argument('--served-dir', default=None, help='default app/volume/params/<code>/rate_v1 (read-only)')
++     ap.add_argument('--served-dir', default=None, help='folder with a served rate_v1 bundle (read-only); absent = G3 served comparison skipped')
+-     ap.add_argument('--timing-rows', default=str(LGBM_DEMO / 'data' / 'corpus_v3_sample.parquet'), help='with --reselect-from: rows to tile to 100k for the G5 timing')
++     ap.add_argument('--timing-rows', default=str(REPO_ROOT / 'data' / 'corpus_v3_sample.parquet'), help='with --reselect-from: rows to tile to 100k for the G5 timing')
