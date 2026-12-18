@@ -79,6 +79,22 @@ def main(argv):
         bad = 1
     else:
         print("OK: %d _*_rows.tex files identical" % len(rows))
+
+    # paper_stats.json (what the figures read): every macro entry must equal the frozen copy.
+    import json
+    g_js = gen_dir.parent / "data" / "paper_stats.json"
+    r_js = here / "data" / "paper_stats.json"
+    if g_js.is_file() and r_js.is_file():
+        g = json.loads(g_js.read_text(encoding="utf-8"))
+        r = json.loads(r_js.read_text(encoding="utf-8"))
+        g.pop("_meta", None); r.pop("_meta", None)
+        if g == r:
+            print("OK: paper_stats.json identical to the frozen copy (apart from _meta)")
+        else:
+            gm, rm = g.get("macros", {}), r.get("macros", {})
+            diff = sorted(k for k in set(gm) | set(rm) if gm.get(k) != rm.get(k))
+            print("DIFF paper_stats.json: %d macro entries differ, e.g. %s" % (len(diff), ", ".join(diff[:8])))
+            bad = 1
     return bad
 
 

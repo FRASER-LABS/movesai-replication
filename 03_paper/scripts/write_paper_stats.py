@@ -15,7 +15,11 @@ Run after 99_write_macros.R. Exit 1 if a claim in paper_intervals.json has no ma
 import json, os, re, sys, datetime
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')  # 03_paper/
-stats_tex = open(os.path.join(ROOT, 'block', '_stats.tex'), encoding='utf8').read()
+# Offline runs (MOVESAI_OFFLINE=1) read 99's output in 03_paper/out/ and write paper_stats.json there,
+# never into the frozen files; check_stats_equal.py compares it with the frozen copy.
+OFFLINE = os.environ.get('MOVESAI_OFFLINE') == '1'
+OUT = os.path.join(ROOT, 'out') if OFFLINE else ROOT
+stats_tex = open(os.path.join(OUT, 'block', '_stats.tex'), encoding='utf8').read()
 iv = json.load(open(os.path.join(ROOT, 'data', 'paper_intervals.json'), encoding='utf8'))
 
 
@@ -81,7 +85,8 @@ out = {
     'macros': entries,
     'claims': claims,
 }
-path = os.path.join(ROOT, 'data', 'paper_stats.json')
+os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
+path = os.path.join(OUT, 'data', 'paper_stats.json')
 with open(path, 'w', encoding='utf8', newline='\n') as f:
     json.dump(out, f, indent=1, ensure_ascii=False)
 print(f'wrote {path}: {len(entries)} macros, {len(claims)} claims')
