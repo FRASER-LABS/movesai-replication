@@ -18,9 +18,9 @@
         "collapsed": ".panel-collapse-head"
       },
       "settle_ms": 9000,
-      "print_adjustment": "CSS filter brightness(1.6) applied uniformly to both frames in figures/src/fig_animations.html; caption says 'brightened for print'; no content altered (the animation pages expose no exposure or light-theme control)",
-      "http_date_utc": "Fri, 18 Dec 2026 04:00:54 GMT",
-      "file": "assets/anim_a.png"
+      "http_date_utc": "Fri, 02 Oct 2026 01:47:30 GMT",
+      "file": "assets/anim_a.png",
+      "print_adjustment": "CSS filter brightness(1.6) applied uniformly to both frames in figures/src/fig_animations.html; caption says 'brightened for print'; no content altered (the animation pages expose no exposure or light-theme control)"
     },
     "b": {
       "url": "https://movesai.org/#/animations/lightgbm",
@@ -37,9 +37,9 @@
       "frame_method": "LightGBM animation starts paused at its initial year; frame taken a fixed 9 s after the iframe appears, no Play press.",
       "ui_state": {},
       "settle_ms": 9000,
-      "print_adjustment": "CSS filter brightness(1.6) applied uniformly to both frames in figures/src/fig_animations.html; caption says 'brightened for print'; no content altered (the animation pages expose no exposure or light-theme control)",
-      "http_date_utc": "Fri, 18 Dec 2026 04:01:11 GMT",
-      "file": "assets/anim_b.png"
+      "http_date_utc": "Fri, 02 Oct 2026 01:47:45 GMT",
+      "file": "assets/anim_b.png",
+      "print_adjustment": "CSS filter brightness(1.6) applied uniformly to both frames in figures/src/fig_animations.html; caption says 'brightened for print'; no content altered (the animation pages expose no exposure or light-theme control)"
     }
   }
 }

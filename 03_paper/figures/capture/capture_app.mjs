@@ -337,7 +337,7 @@ writeFileSync(resolve(DATA, 'capture_app.json'), JSON.stringify(out, null, 2));
   const ms = /([\d,.]+)\s*ms/.exec(out.calculator.selectors_chosen.unit);
   if (!ms) throw new Error('no "N ms" in the Calculator readout: ' + out.calculator.selectors_chosen.unit);
   const yt = out.timeseries.chart_px.yticks.slice().sort((a, b) => b.cy_px - a.cy_px)[0].label;
-  writeFileSync(resolve(FIG, '..', 'results', 'block', '_app_capture.tex'),
+  writeFileSync(resolve(FIG, '..', 'block', '_app_capture.tex'),
     '% Written by figures/capture/capture_app.mjs: numbers printed in Figure 2 as captured (a: time shown by the app; b: first y tick).\n' +
     '\\newcommand{\\StatAppCalcMs}{' + ms[1].replace(/,/g, '') + '}\n' +
     '\\newcommand{\\StatAppAxisStart}{' + yt + '}\n');

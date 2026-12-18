@@ -3,7 +3,7 @@
   "url": "https://movesai.org/#/scenarios?tab=calculator",
   "base_url": "https://movesai.org/",
   "http_status": 200,
-  "http_date_utc": "Fri, 18 Dec 2026 04:00:05 GMT",
+  "http_date_utc": "Tue, 15 Dec 2026 22:12:50 GMT",
   "viewport": {
     "width": 800,
     "height": 1400
@@ -24,9 +24,9 @@
     ],
     "display_expr": "CO₂ Equivalent (98) · 2026 · 1 county · NY",
     "readout": "411.24K",
-    "unit": "411,236 US tons · 726 ms",
+    "unit": "411,236 US tons · 266 ms",
     "cards": [
-      "Query · 1 county · NY1 counties726 ms2026CO₂eby overallPer-county mean ≈ 411,236 US tons",
+      "Query · 1 county · NY1 counties266 ms2026CO₂eby overallPer-county mean ≈ 411,236 US tons",
       "EMISSIONS · POLLUTANT 98 411.24K 411,236 US tons · CO₂e total",
       "VEHICLES 84.58K 84,577 registered vehicles in scope",
       "VEHICLE-MILES TRAVELED 869.65M 869,650,136 miles · avg 10,282 mi/vehicle"
@@ -34,7 +34,7 @@
   },
   "crop_box_css": {
     "x": 26,
-    "y": 118,
+    "y": 77,
     "width": 748,
     "height": 466
   },
@@ -82,37 +82,37 @@
   "boxes_px": {
     "county_total_card": {
       "left": 27.88,
-      "top": 27.83,
+      "top": 28.61,
       "right": 720.13,
-      "bottom": 153.27
+      "bottom": 154.05
     },
     "vehicle_filters_row": {
       "left": 27.88,
-      "top": 200.11,
+      "top": 200.89,
       "right": 720.13,
-      "bottom": 264.06
+      "bottom": 264.84
     },
     "result_cards": [
       {
         "eyebrow": "Emissions · pollutant 98",
         "left": 6.19,
-        "top": 311.03,
+        "top": 311.81,
         "right": 245.27,
-        "bottom": 459.33
+        "bottom": 460.11
       },
       {
         "eyebrow": "Vehicles",
         "left": 254.45,
-        "top": 311.03,
+        "top": 311.81,
         "right": 493.53,
-        "bottom": 459.33
+        "bottom": 460.11
       },
       {
         "eyebrow": "Vehicle-miles traveled",
         "left": 502.72,
-        "top": 311.03,
+        "top": 311.81,
         "right": 741.8,
-        "bottom": 459.33
+        "bottom": 460.11
       }
     ]
   }
