@@ -1,0 +1,16 @@
+# S1gDF: S1gD refit for serving (final fit, no test counties): exactly 175 trees, no early stopping (miles step 2)
+label: S1gD final fit, 175 trees fixed, no test fold (miles)
+hypothesis: "Not a trial: the serving refit of S1gD (docs/ACTIVITY_V3_FINAL_FIT.md). Trains on the inner 20 percent counties' own 80 percent exactly as county5 does, on the stage 1 model S1gaF; the tree count is fixed at 175."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: S1gaF
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 175
+  fixed_trees: 175
+  learning_rate: 0.2

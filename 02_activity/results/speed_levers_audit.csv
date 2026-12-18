@@ -1,0 +1,3 @@
+target,rows,combinations,rows_combo_exactly_zero_everywhere,rows_combo_max_county_below_1,rows_combo_below_1e6_of_national,rows_combo_below_1e4_of_national,national_share_of_combos_below_1e4,share_rows_combo_exactly_zero_everywhere,share_rows_combo_max_county_below_1,share_rows_combo_below_1e6_of_national,share_rows_combo_below_1e4_of_national
+vmt,1366860,436,0,0,90915,915420,0.00580980096186989,0,0,0.0665137614678899,0.669724770642202
+vehicles,341715,109,0,0,12540,194370,0.00138515426321748,0,0,0.036697247706422,0.568807339449541

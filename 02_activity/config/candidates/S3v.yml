@@ -1,0 +1,8 @@
+# S3v vehicles: P7 (per-person model, NEI rate source type x fuel as a feature, learning rate 0.15) plus the density-band shares
+label: P7 + density-band shares (S3 vehicles)
+hypothesis: "P7 vehicles with the county's four density-band shares as inputs (a tract has share 1 in its own band) keeps county accuracy while tract vehicle sums move toward the county."
+nei_match: no_road
+features:
+  extra: [log_nei_rate, share_b1, share_b2, share_b3, share_b4]
+model:
+  learning_rate: 0.15

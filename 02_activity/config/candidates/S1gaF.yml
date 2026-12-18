@@ -1,0 +1,8 @@
+# S1gaF: S1ga refit for serving (final fit, no test counties): exactly 158 trees, no early stopping (stage 1, miles)
+label: S1ga final fit, 158 trees fixed, no test fold (stage 1, miles)
+hypothesis: "Not a trial: the serving refit of S1ga by the tested recipe (docs/ACTIVITY_V3_FINAL_FIT.md). Every sample county except the 20 tract test counties; 80 percent train, 20 percent inner; the tree count is fixed at the five-round figure (158), so no county is held back for scoring."
+target_kind: aggregate_bands
+band_density: geometric
+model:
+  learning_rate: 0.15
+  fixed_trees: 158

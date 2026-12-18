@@ -1,0 +1,5 @@
+# C1w_sqrt: C1 with weight sqrt(pop), normalized (R5)
+label: Rate, weight sqrt(pop)
+hypothesis: "Weighting training rows by the square root of population instead of population gives small counties more influence and may improve their totals."
+weight:
+  kind: sqrt_pop

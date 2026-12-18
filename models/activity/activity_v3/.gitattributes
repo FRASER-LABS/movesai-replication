@@ -1,0 +1,2 @@
+# Bundle files are hashed in manifest.json: never convert line endings.
+* -text

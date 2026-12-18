@@ -1,0 +1,21 @@
+request,model,seconds_median,seconds_min,seconds_max,rows,ratio_to_live,parity_max_rel_diff,threads,reps
+"whole country, one year",live,6.18,5.97,6.68,1398210,1,,4,7
+"whole country, one year",S1_full compiled,9.5,9.11,10.27,1708575,1.54,0,4,7
+"whole country, one year",S1_capA compiled,7.75,7.46,8.21,1708575,1.25,0,4,7
+"whole country, one year",S1_capA lightgbm,19.91,19.25,22.13,1708575,3.22,,4,7
+"whole country, one year",S1_capB compiled,6.66,6.53,7.05,1708575,1.08,0,4,7
+"whole country, one year",S1_capB lightgbm,17.13,15.94,18.94,1708575,2.77,,4,7
+"one county, one year: 36109",live,0.06,0.04,0.08,446,1,,4,7
+"one county, one year: 36109",S1_full compiled,0.11,0.08,0.12,545,1.83,0,4,7
+all tracts of one county: 36109 (26 tracts),S1_full compiled,0.17,0.12,0.19,13780,,0,4,7
+"one county, one year: 36109",S1_capA compiled,0.09,0.07,0.11,545,1.5,0,4,7
+all tracts of one county: 36109 (26 tracts),S1_capA compiled,0.12,0.11,0.14,13780,,0,4,7
+"one county, one year: 36109",S1_capB compiled,0.08,0.07,0.1,545,1.33,0,4,7
+all tracts of one county: 36109 (26 tracts),S1_capB compiled,0.11,0.1,0.13,13780,,0,4,7
+"one county, one year: 06037",live,0.06,0.05,0.07,446,1,,4,7
+"one county, one year: 06037",S1_full compiled,0.09,0.08,0.11,545,1.5,0,4,7
+all tracts of one county: 06037 (2498 tracts),S1_full compiled,4.33,4.16,4.57,1312810,,0,4,7
+"one county, one year: 06037",S1_capA compiled,0.09,0.07,0.1,545,1.5,0,4,7
+all tracts of one county: 06037 (2498 tracts),S1_capA compiled,3.32,3.23,3.54,1312810,,0,4,7
+"one county, one year: 06037",S1_capB compiled,0.09,0.07,0.1,545,1.5,0,4,7
+all tracts of one county: 06037 (2498 tracts),S1_capB compiled,2.75,2.61,2.81,1312810,,0,4,7

@@ -1,0 +1,133 @@
+# base.yml -- every choice for the per-person activity model.
+# Source: docs/PLAN_ACTIVITY_PER_PERSON_2026-12-11.md (the "Review changes" table R1-R16 overrides earlier text).
+# Candidate files in config/candidates/ override only the keys they name.
+# All paths are relative to 02_activity/.
+
+objective_version: 1          # leaderboard rows of another version are refused (R14)
+
+paths:
+  data_dir: data
+  corpus_dir: data/corpus
+  manifest: data/MANIFEST.csv
+  year_support: data/year_support.csv
+  runs_dir: runs
+  board_csv: LEADERBOARD.csv
+  board_md: LEADERBOARD.md
+  state_yml: state.yml
+  state_md: STATE.md
+  scratch_dir: scratch        # LightGBM dataset caches; deleted at stage close (R13)
+
+corpus:                       # pinned once by S1/S2 (R12); LATEST is never followed after that
+  source: supabase_storage_detail_objects
+  manifest_name: MANIFEST-56467cab.tsv
+  manifest_sha256: 56467cab0b1ff6fdcc9f2a0f6416d3bb36815d195d25a75f70bd174f47ba9c9f
+  corpus_sha: d920c7836444160cb0f744e22dc1ee478b516fb16d7fe0e366ffbb96791630dc
+  storage_key_env: CATPLATFORM_STORAGE_KEY   # read inside R only, GET only, never printed
+  object_prefix: detail/
+  by: 1                       # full cross
+  pollutant: 98               # activity repeats on pollutant rows; take one (claim checked by S1)
+  exclude:                    # R9; listed in the corpus manifest
+    flagged_v3: 199
+    no_population: 114
+    no_area: 11
+  rules:                      # measured by runs/probe_36109 (2026-12-11)
+    by: 1                     # full sourcetype x fueltype x regclass x roadtype cross
+    activity_pollutant: 98    # vehicles and vmt repeat on pollutant rows; 79 and 87 differ; take 98
+    roadtype1_vehicles: class_value   # NULL in the objects; take the class's vehicles from road types 2-5
+    fuel_regclass_swap: unswap_where_fueltype_gt_9   # per row: if fueltype > 9 and regclass <= 9, swap the two. 2026-12-11: 133 county-years in 6 counties (54011, 51015, 19117, 50027, 51021, 54005) store the two swapped; probe_36109 saw none because 36109 is clean. See runs/corpus_build/card.md.
+    zero_fill: year_support   # absent rows are zero only inside the year's support table
+    precision: one_decimal    # vmt DECIMAL(13,1), vehicles DECIMAL(9,1)
+
+seeds:
+  global: 42
+  folds: 42
+  row_split: 42
+  sample_25pct: 42
+  lightgbm: 42
+
+machine:                      # machine rules + R13
+  threads: 4
+  duckdb_memory_gb: 2
+  downloads_parallel: 4
+  fit_time_limit_min: 25
+  fit_memory_guard_gb: 12
+  heavy_jobs_at_once: 1
+
+targets:
+  vmt:
+    grain: [county, year, sourcetype, fueltype, regclass, roadtype]
+    roadtypes: [2, 3, 4, 5]   # road type 1 takes its class's vehicles (fill_offnetwork_activity)
+    target: vmt_per_1000      # R4: per 1,000 people
+  vehicles:
+    grain: [county, year, sourcetype, fueltype, regclass]
+    target: vehicles_per_1000
+  per_people: 1000
+  zero_fill: within_year_support   # R3; outside support served as exactly 0
+  reconstruction: "pop / 1000 * pmax(0, rate); pop 0 gives exactly 0"
+
+target_kind: per_capita       # per_capita | ratio_to_nei | nei_correction (T3: how the exposure is formed; see predict_total())
+
+weight:
+  kind: pop                   # pop | sqrt_pop | log_pop (R5); exposure (P2, P3: proportional to the row's exposure)
+  normalize: mean_1           # R4
+
+features:
+  never: [county, geoid, nei_absolute]   # nei_absolute: no absolute NEI total is ever a feature; the NEI enters only as log_nei_rate
+  always: [year, state, urban_c, urban_u, urban, sourcetype, fueltype, regclass, roadtype, log_density]
+  extra: []
+  density: pop_weighted       # R2: population-weighted mean of tract densities; land_area is candidate C1la
+  categorical_encoding: integer_codes   # R10: as the API's rate path reads them
+
+model:
+  engine: lightgbm
+  objective: tweedie
+  tweedie_variance_power: 1.1
+  max_trees: 2000             # R13
+  learning_rate: 0.05
+  num_leaves: 63
+  min_data_in_leaf: 20
+  tree_budget: truncation     # chosen on the inner holdout, no retraining
+  early_stopping_rounds: 50   # on the inner county-grouped holdout (R8)
+  predict_type: response      # R10: response scale only, never raw
+  record_leaf_hessian: true   # R4/K6: S3 records leaf hessian sums against the regularizers
+
+splits:
+  county_5fold:
+    use: selection
+    k: 5
+    group: county
+    stratify: [state, size_group]   # R8
+    inner_holdout: county_grouped   # B1 medians, early stopping, tree budget
+    inner_holdout_frac: 0.2
+  year_out:
+    use: reported
+    label: interpolation      # R8
+    test_years: [2021, 2022, 2023, 2024, 2025]
+  row_80_20:
+    use: reported
+    test_frac: 0.2
+    seed: 42
+  selection_sample:           # R13: fixed, fingerprinted 25% county sample
+    frac: 0.25
+    stratify: [state, size_group]
+    full_data_top_n: 2
+
+size_groups:                  # county population; reported with log slope
+  breaks: [0, 10000, 50000, 250000, 1000000, .inf]
+  small_county_pop: 10000
+
+selection:
+  metric: R6_median_abs_log_ratio_county_totals   # averaged over size groups and the two targets
+  lower_is_better: true
+  reported_not_selected: [MAE, RMSE, RMSE_rel, R2, totals_ratio]
+
+gates:                        # never edited after S4
+  K1_county_totals: {low: 0.90, high: 1.10, per: size_group}
+  K2_adding_up: {low: 0.80, high: 1.25, stat: median_tract_sum_over_county, test_counties: 20, skip_states: [CT]}
+  K3_plausible: {low: 0.2, high: 1.5, stat: ldv_per_person_middle_90pct_tracts, low_rule: {min_pop: small_county_pop, margin: 0.9}}   # 2026-12-14 (project manager): `low` 0.2 is RETIRED for K3 -- it sat above real counties (Kings County NY 0.18); 06 --tracts uses k3_floor() (margin x lowest county value with pop >= small_county_pop in the training table). `low` stays only so old configs hash the same.
+  K4_structure: {zero_pop_zero: true, doubling_tolerance: 0.01, vehicles_equal_across_roads: true}
+  K5_strata: {n_floor: 10000, worse_than_B0: 0.15}
+  K6_scale: {record: [leaf_count, trees_used], fail_on_stumps: true}
+
+report:
+  cars_per_ton_year: 5        # 5 tons per car-year, winner only

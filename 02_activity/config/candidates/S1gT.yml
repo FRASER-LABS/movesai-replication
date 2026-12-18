@@ -1,0 +1,15 @@
+# S1gT (speed lever L1): S1g's NEI correction on stage 1 S1gaT, at most 100 trees, learning rate 0.3
+label: S1gaT shape x NEI correction (source type x fuel), at most 100 trees, learning rate 0.3 (S1 speed L1, miles)
+hypothesis: "With both miles stages limited to 100 trees during fitting, S1's two-model miles keeps its county accuracy per vehicle type and its tract add-up, at the served tree budget."
+target_kind: nei_correction
+nei_match: no_road
+stage1_candidate: S1gaT
+weight:
+  kind: exposure
+features:
+  only: [z, year, sourcetype, fueltype, regclass, roadtype]
+model:
+  num_leaves: 15
+  min_data_in_leaf: 100
+  max_trees: 100
+  learning_rate: 0.3

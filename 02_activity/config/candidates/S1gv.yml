@@ -1,0 +1,10 @@
+# S1gv: S1v with geometric band densities (S1 fit 2, vehicles)
+label: P7 inputs on density-band rows (geometric band density), county-total loss (S1 fit 2 vehicles)
+hypothesis: "As S1ga, for vehicles: the geometric band density shrinks within-band averaging error at tract level."
+target_kind: aggregate_bands
+band_density: geometric
+nei_match: no_road
+features:
+  extra: [log_nei_rate]
+model:
+  learning_rate: 0.15

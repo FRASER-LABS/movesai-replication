@@ -1,0 +1,7 @@
+# S3a: stage 1 of S3 miles -- C1f (density shape, learning rate 0.15) plus the county's four density-band shares as inputs
+label: C1f + density-band shares (S3 stage 1)
+hypothesis: "Telling the county-trained rate model how the county's people spread over the four national tract-density bands (a tract has share 1 in its own band) lets it separate a county's average density from its spread, so tract rates at the ends of the density range come closer to what the county totals support and tract sums move toward the county."
+features:
+  extra: [share_b1, share_b2, share_b3, share_b4]
+model:
+  learning_rate: 0.15

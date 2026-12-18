@@ -1,0 +1,7 @@
+# S1ga: S1a with each band represented by its people-weighted GEOMETRIC mean tract density (S1 fit 2)
+label: C1f inputs on density-band rows (geometric band density), county-total loss (S1 fit 2 stage 1)
+hypothesis: "S1 fit 1 left tract sums 1.3-1.6 times the county for heavy trucks in counties whose tracts spread widely inside one band (DC, Boston: band 4; Essex VT: band 1). Representing each band by the geometric mean of its tract densities, the centre of the band on the model's log-density scale, shrinks that within-band averaging error."
+target_kind: aggregate_bands
+band_density: geometric
+model:
+  learning_rate: 0.15
