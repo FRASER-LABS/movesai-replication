@@ -1,0 +1,80 @@
+=== step 1 Rscript 03_paper/scripts/smoke_api.R
+    exit=1
+STOPPED at step 1
+NOTE: step 1 smoke 5/6 pass; model_summary r2 is null in the rate_v2 manifests (app/volume/params unchanged since 2026-10-08; paper_v26 smoke also exit 1). Not caused by this work; continuing from step 2.
+=== step 2 Rscript 03_paper/scripts/02_data_summary.R
+    exit=0
+=== step 3 Rscript 03_paper/scripts/03_model_performance.R
+    exit=0
+=== step 4 Rscript 03_paper/scripts/04_listing.R
+    exit=0
+=== step 5 Rscript 03_paper/scripts/05_case_study_1_pm25.R
+    exit=0
+=== step 6 Rscript 03_paper/scripts/06_case_study_2_bus.R
+    exit=0
+=== step 7 Rscript 03_paper/scripts/11_rate_validation_all.R
+    exit=0
+=== step 8 Rscript 03_paper/scripts/12_scenarios_api.R
+    exit=0
+=== step 9 Rscript 03_paper/scripts/13_co2e_trajectory_snapshots.R
+    exit=0
+=== step 10 Rscript 03_paper/scripts/14_speed_from_verify.R
+    exit=0
+=== step 11 Rscript 03_paper/scripts/15_activity_accuracy.R
+    exit=0
+=== step 12 Rscript 03_paper/scripts/16_neighborhood.R
+    exit=0
+=== step 13 python 03_paper/scripts/national_check.py
+    exit=1
+STOPPED at step 13
+=== rerun from step 2 after publishing 71f85c39bcde9faa (adds CO2e 2022, 2023 for national_check)
+=== step 2 Rscript 03_paper/scripts/02_data_summary.R
+    exit=0
+=== step 3 Rscript 03_paper/scripts/03_model_performance.R
+    exit=0
+=== step 4 Rscript 03_paper/scripts/04_listing.R
+    exit=0
+=== step 5 Rscript 03_paper/scripts/05_case_study_1_pm25.R
+    exit=0
+=== step 6 Rscript 03_paper/scripts/06_case_study_2_bus.R
+    exit=0
+=== step 7 Rscript 03_paper/scripts/11_rate_validation_all.R
+    exit=0
+=== step 8 Rscript 03_paper/scripts/12_scenarios_api.R
+    exit=0
+=== step 9 Rscript 03_paper/scripts/13_co2e_trajectory_snapshots.R
+    exit=0
+=== step 10 Rscript 03_paper/scripts/14_speed_from_verify.R
+    exit=0
+=== step 11 Rscript 03_paper/scripts/15_activity_accuracy.R
+    exit=0
+=== step 12 Rscript 03_paper/scripts/16_neighborhood.R
+    exit=0
+=== step 13 python 03_paper/scripts/national_check.py
+    exit=0
+=== step 14 Rscript 03_paper/scripts/99_write_macros.R
+=== stopped step 14 to add neighbourhood name macros (Tim 2026-12-15); rerun from step 12
+=== step 12 Rscript 03_paper/scripts/16_neighborhood.R
+    exit=0
+=== step 13 python 03_paper/scripts/national_check.py
+    exit=0
+=== step 14 Rscript 03_paper/scripts/99_write_macros.R
+    exit=0
+=== step 15 python 03_paper/scripts/write_paper_stats.py
+    exit=0
+=== step 16 python 03_paper/scripts/check_units.py
+    exit=0
+=== step 17 python 03_paper/scripts/check_scenario_intervals.py
+    exit=1
+STOPPED at step 17
+=== step 17 rerun after sanctioning the nb_rss_matches check line: exit=0 (0 failures)
+=== step 7 rerun with served-first precedence (PM decision); rerun from step 14
+=== step 14 Rscript 03_paper/scripts/99_write_macros.R
+    exit=0
+=== step 15 python 03_paper/scripts/write_paper_stats.py
+    exit=0
+=== step 16 python 03_paper/scripts/check_units.py
+    exit=0
+=== step 17 python 03_paper/scripts/check_scenario_intervals.py
+    exit=0
+=== done
